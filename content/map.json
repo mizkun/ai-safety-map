@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "routes": [
     {
       "id": "control",
@@ -664,7 +664,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -769,7 +769,7 @@
         "control-paper"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -805,7 +805,7 @@
         "incident"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -1254,11 +1254,13 @@
       "sources": [
         "finance-survey",
         "fsb-ai",
-        "fsb-monitoring"
+        "fsb-monitoring",
+        "boe-fca-ai-2026",
+        "boe-fsr-nov2026"
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-11-30",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
@@ -1270,7 +1272,9 @@
       "research": [
         "finance-use",
         "finance-risk",
-        "finance-monitor"
+        "finance-monitor",
+        "finance-autonomy-2026",
+        "finance-resilience-nov2026"
       ],
       "current": "利用の調査と脆弱性の原分析があります。各条件の資料を合わせても、AIによる金融全体の危機の実証にはなりません。"
     },
@@ -1623,7 +1627,7 @@
         "horizon"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "能力や対策の変化を一次資料で確認するため。"
       }
@@ -1650,7 +1654,7 @@
         "horizon"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "能力や対策の変化を一次資料で確認するため。"
       }
@@ -1678,7 +1682,7 @@
         "horizon"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "能力や対策の変化を一次資料で確認するため。"
       }
@@ -1707,7 +1711,7 @@
         "frontier-pacing"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "能力や対策の変化を一次資料で確認するため。"
       }

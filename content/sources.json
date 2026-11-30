@@ -319,8 +319,8 @@
     "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html",
     "published": "2026-04",
     "period": "BTOSの2025年11月〜2026年1月調査",
-    "checked": "2026-09-09",
-    "date": "2026-04 公表",
+    "checked": "2026-11-30",
+    "date": "2026-04 / revised 2026-10",
     "primary": "研究・評価の実施者またはデータ収集機関による原報告"
   },
   "vend": {
@@ -2077,5 +2077,23 @@
     "period": "初版は11月6日。11月16日改訂の第3版と11月23日の著者解説を確認。実験日は未記載。大規模な探索実験はGemini 4 Carbonを使用。",
     "primary": "Google DeepMind・Google Quantum AIらの原論文。機械検査可能な証明を伴うが、著者解説を独立した追試とは数えない。",
     "checked": "2026-11-26"
+  },
+  "boe-fca-ai-2026": {
+    "title": "Bank of England・FCA — Artificial intelligence in UK financial services 2026",
+    "period": "2026年調査。回答196社のうち詳細票は105社。調査の開始・終了日は本文に記載なし。",
+    "primary": "当局が集めた企業の自己申告。部門全体の悉皆調査や、自律操作の実地試験ではない。",
+    "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026",
+    "published": "2026-10-26",
+    "date": "2026-10-26",
+    "checked": "2026-11-30"
+  },
+  "boe-fsr-nov2026": {
+    "title": "Bank of England — Financial Stability Report, November 2026",
+    "period": "2026年11月時点の当局の分析。12月の合同演習と2027年のストレステストは計画。",
+    "primary": "金融当局の原分析と対応計画。引用された他機関の実験の独立した追試ではない。",
+    "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "checked": "2026-11-30"
   }
 }

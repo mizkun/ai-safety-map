@@ -198,7 +198,7 @@
         "external-service-boundary"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -364,7 +364,7 @@
         "covert-assistance-defenses"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -412,10 +412,11 @@
       "summary": "金融機関のAI利用や一部の自律的な用途は報告されています。市場に影響する判断と操作を、広くAIに委ねたことまでは示しません。",
       "research": [
         "finance-use",
-        "finance-monitor"
+        "finance-monitor",
+        "finance-autonomy-2026"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -428,7 +429,7 @@
         "eve-market-replay"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -440,7 +441,7 @@
         "vend"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -454,7 +455,7 @@
         "agent-book-exchange"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -468,7 +469,7 @@
         "threat-bio-sep26"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "報告された利用・試験と、カードの条件全体の成立を分けて見直すため。"
       }
@@ -482,7 +483,7 @@
         "physical-software-eval-sep26"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "報告された利用・試験と、カードの条件全体の成立を分けて見直すため。"
       }
@@ -591,7 +592,7 @@
         "employment-workflow-observation"
       ],
       "review": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
