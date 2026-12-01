@@ -22,13 +22,14 @@
     "metr-q4-capabilities",
     "redwood-research-sabotage-audit",
     "aisi-attack-policy-selection",
-    "anthropic-rust-migration"
+    "anthropic-rust-migration",
+    "metr-fixed-task-uplift"
   ],
   "questions": [],
   "related": [],
   "terms": [],
   "review": {
-    "checkedAt": "2026-11-26",
+    "checkedAt": "2026-12-01",
     "intervalDays": 7,
     "reason": "能力・行動・対策の評価は短期間で変わり得るため。"
   },
@@ -56,7 +57,8 @@
     "metr-research-judgment",
     "research-sabotage-audit",
     "monitor-attack-policy-sensitivity",
-    "rust-migration-verification"
+    "rust-migration-verification",
+    "research-score-instruction-gap"
   ],
   "shortTitle": "試験が実際の失敗を捉えない"
 }

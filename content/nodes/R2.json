@@ -17,7 +17,9 @@
     "openai-gpt62-system",
     "openai-rd-jagged-frontier",
     "openai-pretraining-loss",
-    "metr-pretraining-interpretation"
+    "metr-pretraining-interpretation",
+    "metr-fixed-task-uplift",
+    "aisi-rd-automation-primer"
   ],
   "questions": [],
   "related": [],
@@ -26,7 +28,7 @@
     "検証や統合も含めた開発全体の時間が短縮したか。"
   ],
   "review": {
-    "checkedAt": "2026-11-25",
+    "checkedAt": "2026-12-01",
     "intervalDays": 7,
     "reason": "能力・行動・対策の評価は短期間で変わり得るため。"
   },
@@ -49,7 +51,9 @@
     "gpt62-rd-threshold",
     "rd-task-jaggedness",
     "pretraining-loss-trend",
-    "pretraining-acceleration-interpretations"
+    "pretraining-acceleration-interpretations",
+    "fixed-task-research-uplift",
+    "rd-bottlenecks-and-oversight"
   ],
   "shortTitle": "AI開発の工程全体が加速"
 }

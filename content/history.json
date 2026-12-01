@@ -1,5 +1,24 @@
 [
   {
+    "id": "research-uplift-bottlenecks-20261201",
+    "date": "2026-12-01",
+    "nodes": [
+      "R1",
+      "R2",
+      "C3a1"
+    ],
+    "sources": [
+      "metr-fixed-task-uplift",
+      "aisi-rd-automation-primer"
+    ],
+    "kind": "根拠の追加",
+    "title": "研究支援の比較実験と、採点・監督の限界を追加",
+    "summary": "METRの予備実験とAISIの解説を追加し、個別課題の改善、費用、指示遵守、開発全体の制約を分けました。",
+    "before": "研究支援や評価の限界は既存の能力試験と事例を中心に説明していました。",
+    "after": "同じ課題で異なるAIを使う少人数の比較実験を追加。統計的不確かさと採点外の要件を明記し、開発全体への接続に人の判断・実験・検証の制約を補足しました。",
+    "reason": "部分作業の得点を研究全体の加速率に読み替えず、指示遵守の改善と残る失敗、監督の提案と実証を区別するため。"
+  },
+  {
     "id": "financial-autonomy-survey-denominators-20261130",
     "date": "2026-11-30",
     "nodes": [

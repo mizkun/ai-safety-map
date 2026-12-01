@@ -2095,5 +2095,23 @@
     "published": "2026-11-26",
     "date": "2026-11-26",
     "checked": "2026-11-30"
+  },
+  "metr-fixed-task-uplift": {
+    "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+    "published": "2026-11-30",
+    "date": "2026-11-30",
+    "checked": "2026-12-01",
+    "title": "METR — 一つの研究課題でAIの支援効果を測る予備実験",
+    "period": "11月30日公表。付録では2026年5月の質問票から3か月強後に実験したと説明。正確な開始・終了日は未記載。",
+    "primary": "METR研究者による無作為割り当ての予備実験と付録。通常の研究記事より確認の工程が少ない研究ノートで、METR全体の見解とは限らない。"
+  },
+  "aisi-rd-automation-primer": {
+    "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+    "published": "2026-11-30",
+    "date": "2026-11-30",
+    "checked": "2026-12-01",
+    "title": "AISI — AIを使ってAIを開発する仕組みと、確認に必要な情報",
+    "period": "11月30日公表の技術解説。既存研究・企業報告を整理し、今後必要な測定と監督を論じる。新しい比較実験の報告ではない。",
+    "primary": "英国AI Security Instituteによる原解説・政策上の提案。引用された他機関の測定値を独立に再現した報告ではない。"
   }
 }

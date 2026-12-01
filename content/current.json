@@ -306,10 +306,11 @@
         "metr-research-judgment",
         "research-sabotage-audit",
         "monitor-attack-policy-sensitivity",
-        "rust-migration-verification"
+        "rust-migration-verification",
+        "research-score-instruction-gap"
       ],
       "review": {
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-01",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -537,10 +538,12 @@
         "gpt62-rd-threshold",
         "rd-task-jaggedness",
         "pretraining-loss-trend",
-        "pretraining-acceleration-interpretations"
+        "pretraining-acceleration-interpretations",
+        "fixed-task-research-uplift",
+        "rd-bottlenecks-and-oversight"
       ],
       "review": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-12-01",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -623,7 +626,7 @@
         "business-adoption-reorganization"
       ],
       "review": {
-        "checkedAt": "2026-11-24",
+        "checkedAt": "2026-12-01",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }

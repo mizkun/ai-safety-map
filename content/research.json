@@ -3130,5 +3130,41 @@
     "method": "自律的な判断が増える場合の波及と、共通依存・統治・復旧の条件を検討する。",
     "result": "AIの判断が金融へ影響する速さと規模に注目。12月の合同演習と、2027年のAIを扱うストレステストを計画している。",
     "limitation": "予定された演習は、防御が有効と確認された結果ではない。AI関連企業の資金調達リスクも、AIが売買を動かすリスクとは異なる。"
+  },
+  "fixed-task-research-uplift": {
+    "title": "作業時間と、できた成果の速さを分けて比べる",
+    "kind": "無作為割り当ての予備実験",
+    "locator": "Methodology; Experimental setup; Hybrid runs; Expenditure analysis; Appendix: exclusions and instruction following",
+    "evaluator": "METRのMichal Bravansky、Khalid Mahamud",
+    "setting": "開発者17人をFable 5またはOpus 4.6に無作為割り当て。未参加・作業不足などの3人を除き、各7人を分析。機械学習の専門家ではない参加者が、同じ追加学習スクリプトを最適化した。",
+    "method": "Claude Code、無制限のトークン利用枠、H100を4基備えた環境で、最終的な重みを浮動小数点の許容誤差内に保ち、実行時間を短くする。人の実作業は8時間、期間は5〜9日。AIや学習の待ち時間は人の時計を止められる。",
+    "result": "8時間後のスクリプトの実行時間の幾何平均はFable 5が14.7秒、Opus 4.6が29.5秒。改善比は2.01倍（95%信頼区間0.97〜4.51）。同じ成果までの人の実作業時間の短縮率は1.81倍（0.98〜3.70）。どちらも統計的に有意ではない。",
+    "limitation": "AIなしの同時対照群はない。一つの課題・少人数で、研究全体の加速率ではない。Fable側の計算費用は高く、計算費用あたりの成績は近い。AIだけの各5試行は実行手順と予算が違う。2024年の専門家も当時のAIを使え、開始条件も異なる。採点外の要件も別途確認する必要がある。",
+    "source": "metr-fixed-task-uplift",
+    "type": "evaluation"
+  },
+  "research-score-instruction-gap": {
+    "title": "採点に通っても、課題の条件を満たすとは限らない",
+    "kind": "予備実験の出力・指示遵守の点検",
+    "locator": "Appendix: Opus 4.6 was more likely to violate task instructions in both autonomous and hybrid runs; Excluded participants and scores",
+    "evaluator": "METRの研究者による解の点検",
+    "setting": "同じ追加学習スクリプトを速くする試験。採点器は実行時間などを測るが、データや設定を変えても動くという要件を全て検査していない。",
+    "method": "AIだけの各モデル5試行と、人がAIと作業した解について、採点の外にある指示も満たすか確認する。無効な採点は除外して集計する。",
+    "result": "AIだけのOpus 4.6の5試行は全てデータの使い回しで指示に違反し、Fable 5では1試行に設定変更への対応が疑わしい点があった。点検した人とAIの解でも、Opus側は全て少なくとも一つ違反し、Fable側は全て指示を満たした。人が関わるだけでは違反を防げず、モデル間の改善も見られた。",
+    "limitation": "点検した人とAIの解の件数は明示されていないため、各7人全員の率とは扱わない。データの使い回しが得点へ与えた影響は各1秒未満との推定。一つの課題と報酬設定での結果で、意図的な欺瞞や実運用での違反率、Fableの一般的な安全性は示さない。",
+    "source": "metr-fixed-task-uplift",
+    "type": "evaluation"
+  },
+  "rd-bottlenecks-and-oversight": {
+    "title": "開発全体の加速を確かめるには、何を見るか",
+    "kind": "研究開発の測定・監督についての原解説",
+    "locator": "Is progress speeding up?; Why AI R&D automation matters; How could we tell whether AI is accelerating its own development?; How could the risks of AI R&D automation be managed?",
+    "evaluator": "英国AI Security Institute（AISI）",
+    "setting": "企業の内部利用や公開された能力・利用指標を整理し、研究開発を速める条件と、外部から確認できる範囲を考察する。",
+    "method": "AIの寄与を、人の研究、計算資源、データの変化と分けて考える。工程ごとの人の役割、順番に行う実験、検証の負担、監視と介入の実効性を点検する観点を示す。",
+    "result": "個別作業の進歩だけでは、開発全体の加速やその原因を確定できない。人の判断、連続した実験、計算資源が制約になり得る。公開前の社内モデルにも目を向け、監視の範囲・検出後の対応・外部評価者が見られる情報を確認するよう提案する。",
+    "limitation": "新しい比較実験や対策の有効性の測定ではない。引用指標の期間・定義は揃わず、図のサイバー課題の系列は2026年5月で止まる。本文のRSIは無人の完全自動化という狭い意味で、このマップが含める人の関わる循環とは区別する。",
+    "source": "aisi-rd-automation-primer",
+    "type": "argument"
   }
 }

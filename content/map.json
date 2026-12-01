@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "routes": [
     {
       "id": "control",
@@ -660,11 +660,13 @@
         "openai-rd",
         "discovery",
         "anthropic-rsi",
-        "metr-anthropic-rd-assessment"
+        "metr-anthropic-rd-assessment",
+        "metr-fixed-task-uplift",
+        "aisi-rd-automation-primer"
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-01",
         "intervalDays": 7,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -672,9 +674,11 @@
         "rd-use",
         "discoveries",
         "anthropic-rd-progress",
-        "metr-rd-acceleration-october"
+        "metr-rd-acceleration-october",
+        "fixed-task-research-uplift",
+        "rd-bottlenecks-and-oversight"
       ],
-      "current": "開発へのAIの関与に加え、METRはAnthropicの進歩の加速を評価しています。ただし、非公開の根拠やAIの寄与に不確かさがあり、工程全体の難所がどう変わったかを引き続き確かめます。"
+      "current": "開発へのAIの関与に加え、METRはAnthropicの進歩の加速を評価しています。ただし、非公開の根拠やAIの寄与に不確かさがあり、工程全体の難所がどう変わったかを引き続き確かめます。 11月30日のMETRの予備実験は、同じ課題でAIを使う条件を比較しますが、研究全体の加速率は測っていません。AISIの解説も、人の判断や実験・検証が制約になり得ると整理しています。"
     },
     "R2-R3": {
       "id": "R2-R3",
