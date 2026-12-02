@@ -18,13 +18,14 @@
     "openai-gpt6-october",
     "epoch-evaluation-contact",
     "trajectory-argon-stress",
-    "anthropic-siren"
+    "anthropic-siren",
+    "metr-investigation-practice"
   ],
   "questions": [],
   "related": [],
   "terms": [],
   "review": {
-    "checkedAt": "2026-11-26",
+    "checkedAt": "2026-12-02",
     "intervalDays": 7,
     "reason": "能力・行動・対策の評価は短期間で変わり得るため。"
   },
@@ -47,7 +48,8 @@
     "luna-oct29-restriction-tests",
     "epoch-live-site-contact",
     "argon-safeguards-and-isolation",
-    "siren-boundary-propensity"
+    "siren-boundary-propensity",
+    "evaluation-access-boundaries"
   ],
   "shortTitle": "現実への接点・権限"
 }

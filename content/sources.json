@@ -2020,8 +2020,8 @@
     "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
     "published": "2026-11-24",
     "date": "2026-11-24",
-    "checked": "2026-11-25",
-    "period": "11月24日公表。OpenAIが公開した13モデルの系列について、2022〜2025年と2026年初頭以降を比較。新たな学習実験ではない。",
+    "checked": "2026-12-02",
+    "period": "11月24日公表、30日に図と解釈を訂正。OpenAIが公開した13モデルの系列について、2022〜2025年と2026年初頭以降を比較。新たな学習実験ではない。",
     "primary": "METRによる原分析と複数の解釈。OpenAIの測定を独立に再現した報告ではなく、将来の能力予測について組織内の合意もない。"
   },
   "openai-protein-design": {
@@ -2113,5 +2113,50 @@
     "title": "AISI — AIを使ってAIを開発する仕組みと、確認に必要な情報",
     "period": "11月30日公表の技術解説。既存研究・企業報告を整理し、今後必要な測定と監督を論じる。新しい比較実験の報告ではない。",
     "primary": "英国AI Security Instituteによる原解説・政策上の提案。引用された他機関の測定値を独立に再現した報告ではない。"
+  },
+  "metr-investigation-practice": {
+    "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+    "published": "2026-12-01",
+    "date": "2026-12-01",
+    "checked": "2026-12-02",
+    "title": "METR — 想定外の操作を調べる練習から得た知見",
+    "period": "12月1日公表。対象の585試行は10月12〜14日。調査役の比較実験と、記録を分岐して質問した試験の実施日は未記載。",
+    "primary": "METRのLeni Shor、Kaivu Hariharan、Uzay Giritによる自分たちの評価の調査。通常の記事より確認の工程が少ない研究ノートで、METR全体の見解とは限らない。"
+  },
+  "aisi-zero-energy": {
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b0f0232e65ca0fe164a66ee_Zero_Energy_Cyber_Report.pdf",
+    "published": "2026-12-01",
+    "date": "2026-12-01",
+    "checked": "2026-12-02",
+    "title": "AISI — Zero EnergyでのGPT-6.2 AstraとGPT-6 Astraの評価",
+    "period": "12月1日の公表記事に付属する技術報告。実験は11月10〜13日。公開前のGPT-6.2 Astraと、GPT-6 Astra・GPT-5.6 Solを比較。",
+    "primary": "英国AI Security Instituteによる外部評価。SpecterOpsが構築に、NCSCが設計点検に協力。攻撃経路を用意していない一つの模擬ネットワークが対象。"
+  },
+  "ncsc-astra-defensive-response": {
+    "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+    "published": "2026-12-01",
+    "date": "2026-12-01",
+    "checked": "2026-12-02",
+    "title": "NCSC — AIのサイバー能力の進歩に対して、守る側が確認すべきこと",
+    "period": "12月1日公表。AISIのZero Energy評価を受けた分析と防御上の助言で、新しい防御実験ではない。",
+    "primary": "英国NCSCのPeter Haighによる原分析。同機関は評価環境の設計点検にも協力しており、別の独立した追試としては数えない。"
+  },
+  "cellgemma-perturbation": {
+    "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "published": "2026-12-01",
+    "date": "2026-12-01",
+    "checked": "2026-12-02",
+    "title": "Wangほか — CellGemmaによる細胞の反応予測と実験での確認",
+    "period": "12月1日付の原論文。実験の正確な日程は未記載。CellGemmaの予測評価と、候補を選んで行った細胞実験を区別する。",
+    "primary": "Google DeepMind、Google Research、ペンシルベニア大学などによる開発者・共同研究者の原実験。独立した追試や臨床試験ではない。"
+  },
+  "gemini-dataset-curation": {
+    "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf",
+    "published": "2026-12-01",
+    "date": "2026-12-01",
+    "checked": "2026-12-02",
+    "title": "Willmoreほか — Geminiによる科学論文からのデータ整理",
+    "period": "12月1日付の原論文。実験日は未記載。公表時点で利用できるモデルと、版を固定した実行環境を比較。",
+    "primary": "Google DeepMindと共同研究者による原評価。専門家が作った既存データとの照合であり、独立した再現試験や研究全体の時間短縮の比較ではない。"
   }
 }

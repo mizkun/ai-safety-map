@@ -1,5 +1,31 @@
 [
   {
+    "id": "evaluation-boundaries-research-20261202",
+    "date": "2026-12-02",
+    "nodes": [
+      "C2b",
+      "C3a",
+      "M2c1",
+      "M3",
+      "R1",
+      "R3"
+    ],
+    "sources": [
+      "metr-investigation-practice",
+      "aisi-zero-energy",
+      "ncsc-astra-defensive-response",
+      "cellgemma-perturbation",
+      "gemini-dataset-curation",
+      "metr-pretraining-interpretation"
+    ],
+    "kind": "根拠の追加と訂正",
+    "title": "模擬ネットワークと研究支援の評価を追加し、事前学習の指標を訂正",
+    "summary": "AISI・METRの調査と研究支援の実験を追加。METRの11月30日付の訂正も反映し、能力指標と実社会の影響を区別しました。",
+    "before": "サイバー作業と監督、研究支援は11月までの報告を中心に説明し、事前学習の指標の改善速度にはMETRの旧表現「約7倍」を使っていました。",
+    "after": "Zero Energyの成功と開始条件の不備、記録照合と防御上の助言、細胞実験と論文データ整理を追加。事前学習の指標を「推定方法により約4〜10倍」に訂正し、過去の研究成果の一括適用も考慮しました。",
+    "reason": "能力の進歩を反映しつつ、通常提供時の安全対策、動機の判断、実験から実社会への一般化を混同しないため。"
+  },
+  {
     "id": "research-uplift-bottlenecks-20261201",
     "date": "2026-12-01",
     "nodes": [
