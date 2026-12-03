@@ -27,7 +27,8 @@
     "openai-gpt62-system",
     "gemini-hydrogen-safety",
     "trajectory-argon-stress",
-    "covert-assistance"
+    "covert-assistance",
+    "aisi-monitorability-trends"
   ],
   "questions": [],
   "related": [],
@@ -39,7 +40,7 @@
     "scheming"
   ],
   "review": {
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-03",
     "intervalDays": 7,
     "reason": "監督回避と、それを防ぐ手法の評価は変化が速いため。"
   },
@@ -68,7 +69,9 @@
     "hydrogen-monitoring-scope",
     "argon-safeguards-and-isolation",
     "covert-assistance-boundaries",
-    "covert-assistance-defenses"
+    "covert-assistance-defenses",
+    "aisi-simulated-escape-monitors",
+    "aisi-monitor-feedback"
   ],
   "shortTitle": "実行中の監督をすり抜ける"
 }

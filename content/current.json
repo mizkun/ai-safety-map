@@ -242,10 +242,12 @@
         "training-containment-redteam",
         "mythos52-sandbox-boundaries",
         "siren-offline-blocking",
-        "siren-layered-mitigations"
+        "siren-layered-mitigations",
+        "aisi-simulated-escape-monitors",
+        "dots-plus-authorization"
       ],
       "review": {
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-03",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -279,10 +281,11 @@
         "weight-audit-defenses",
         "neon-assessment-coverage",
         "neuron-readout-auditing",
-        "incident-log-crosschecking"
+        "incident-log-crosschecking",
+        "aisi-reasoning-visibility"
       ],
       "review": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -331,7 +334,7 @@
         "siren-eval-awareness"
       ],
       "review": {
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-03",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -363,10 +366,12 @@
         "hydrogen-monitoring-scope",
         "argon-safeguards-and-isolation",
         "covert-assistance-boundaries",
-        "covert-assistance-defenses"
+        "covert-assistance-defenses",
+        "aisi-simulated-escape-monitors",
+        "aisi-monitor-feedback"
       ],
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-03",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }

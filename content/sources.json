@@ -2158,5 +2158,23 @@
     "title": "Willmoreほか — Geminiによる科学論文からのデータ整理",
     "period": "12月1日付の原論文。実験日は未記載。公表時点で利用できるモデルと、版を固定した実行環境を比較。",
     "primary": "Google DeepMindと共同研究者による原評価。専門家が作った既存データとの照合であり、独立した再現試験や研究全体の時間短縮の比較ではない。"
+  },
+  "aisi-monitorability-trends": {
+    "title": "UK AISI — Evidence & Trends in AI Monitorability",
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b103e9e47687edbfa151591_Monitorability%20Trends%20Technical%20Report.pdf",
+    "published": "2026-12-02",
+    "date": "2026-12-02",
+    "checked": "2026-12-03",
+    "period": "12月2日公表。過去6か月の公開前評価をまとめた報告で、個々の実験日は未記載。通常提供時の防御を外し、推論全文を取得。Mythos 5.2は公開前の版で、NCRIだけは公開版Fable 5.2。モデル生成のコードや操作は実行していない。",
+    "primary": "AISIのModel Transparencyチームによる原評価。第三者評価だが、本点検で独立に再現したものではない。他社の結果を引用する節は、新たな独立実験として数えない。"
+  },
+  "openai-dots-plus": {
+    "title": "OpenAI — Expanding Dots to ChatGPT Plus System Card",
+    "url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus/expanding-dots-to-chatgpt-plus.pdf",
+    "published": "2026-12-02",
+    "date": "2026-12-02",
+    "checked": "2026-12-03",
+    "period": "公開ページは12月2日、PDF表紙は12月1日。個々の実験日は未記載。主にGPT-6.2 Solを使うDotsの公開拡大に伴う評価。",
+    "primary": "開発元OpenAIの原評価。通常利用の事故率や、第三者による追試ではない。"
   }
 }
