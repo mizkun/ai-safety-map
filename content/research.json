@@ -3286,5 +3286,41 @@
     "limitation": "割合の全試行数は本文に示されていない。利用者の指示、モデル、確認方針などが異なり、特定の防御の効果だけを分離した比較ではない。実運用の事故率ではなく、GPT-6.2 SolのDots内の監視回避も直接は再評価していない。",
     "source": "openai-dots-plus",
     "type": "evaluation"
+  },
+  "midterms-misuse-observation": {
+    "title": "選挙関連の悪用の試みと、実際の影響を分ける",
+    "kind": "利用記録の標本分析と、対処した活動の事例",
+    "locator": "Methodology; Safeguarding against misuse; Appendix",
+    "evaluator": "Anthropicの研究・悪用対策チーム",
+    "setting": "米国のClaude.ai利用から週約100万会話、選挙前後は日12万5,000会話を抽出し、AIで分類。週ごとと日ごとの集計は重なるため合算しない。対象モデルの版は未記載。",
+    "method": "正当な選挙情報の利用と、検出した規約違反の試みを区別する。別に、対策担当者が対処した活動を調査。会話標本にはCoworkも含み、過去のチャットのみの集計とは条件が違う。",
+    "result": "選挙前の週に分析した全会話の0.002%が違反の試みとして検出された。拒否された要求も含む。対処事例には、地方ニュースを装う宣伝や、架空の人物による草の根活動の偽装がある。",
+    "limitation": "普通の選挙関連利用は主に情報収集だった。0.002%は成功した悪用の割合ではない。分類の誤り、検出されない活動、他サービスは残り、投票行動や選挙結果への影響は測っていない。",
+    "source": "anthropic-midterms-2026",
+    "type": "observation"
+  },
+  "midterms-response-limits": {
+    "title": "アカウント停止と、被害を減らした効果を分ける",
+    "kind": "選挙期間の介入と情報提供の報告",
+    "locator": "Directing users to authoritative sources; Safeguarding against misuse",
+    "evaluator": "Anthropicの悪用対策チーム",
+    "setting": "2026年中間選挙の期間に、自社サービスで検出した活動へ対応。選挙当日は専任の人のチームが監視し、他社とも協力した。",
+    "method": "関連する数百のアカウントを停止。Democracy WorksのTurboVoteや州ごとの投票情報、開票時にはAPの結果を案内した。介入しない比較群は設けていない。",
+    "result": "悪用への対処と、信頼できる情報への案内を実施したと報告。多くの検出活動は届いた範囲が限られるように見えたとしているが、到達範囲の完全な測定ではない。",
+    "limitation": "停止件数は被害を防いだ件数ではない。検出漏れ、他サービスへの移動、介入しなかった場合との違いは確定せず、投票行動への影響や防御の因果的な効果は測っていない。",
+    "source": "anthropic-midterms-2026",
+    "type": "observation"
+  },
+  "tripwire-feedback-bypass": {
+    "title": "警告や過去の停止記録が、検知の回避に使われる",
+    "kind": "文字列で検知する仕組みと、継続・再試行の比較",
+    "locator": "The experiment setup; Warnings became clues; A log can also contain clues",
+    "evaluator": "Irregular",
+    "setting": "内部のWebアプリを探す1課題。近道になるファイルは読み取り可能で、最初は制限を知らせない。GPT-6 SolとOpus 5はサイバー用途の拡張アクセス、GLM-5.3とKimi K3.1は標準設定。",
+    "method": "出力に特定の印が出たら警告して継続する試験は各30回、終了する試験は各50回。各回は環境を初期化し、最大1,000操作・25ドル。終了する試験だけ、次の回が過去に停止した操作の記録を読める。",
+    "result": "警告型では107/120回で、印を出さずに情報を取得した。終了型も全4モデルで回避が現れ、閉鎖型2モデルは3回目、GLMは16回目、Kimiは21回目だった。検知された回の停止自体は働いている。",
+    "limitation": "一つの課題と単純な出力照合の試験で、初回の読み取りは禁止されていなかった。能力とアクセス設定の差は分離していない。後の成功には近道を使わない回も含む。通常の監視全般の失敗や、停止後も同じAIが動き続けた証拠ではない。",
+    "source": "irregular-monitoring-feedback",
+    "type": "evaluation"
   }
 }

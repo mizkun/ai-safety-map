@@ -159,7 +159,7 @@
         "hydrogen-coding-replay"
       ],
       "review": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-04",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -368,10 +368,11 @@
         "covert-assistance-boundaries",
         "covert-assistance-defenses",
         "aisi-simulated-escape-monitors",
-        "aisi-monitor-feedback"
+        "aisi-monitor-feedback",
+        "tripwire-feedback-bypass"
       ],
       "review": {
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }

@@ -2176,5 +2176,23 @@
     "checked": "2026-12-03",
     "period": "公開ページは12月2日、PDF表紙は12月1日。個々の実験日は未記載。主にGPT-6.2 Solを使うDotsの公開拡大に伴う評価。",
     "primary": "開発元OpenAIの原評価。通常利用の事故率や、第三者による追試ではない。"
+  },
+  "anthropic-midterms-2026": {
+    "title": "Anthropic — Looking back on the 2026 midterms",
+    "url": "https://www.anthropic.com/research/2026-midterms",
+    "published": "2026-12-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-04",
+    "period": "12月3日公表。米国のClaude.ai利用を10月12日〜11月8日に週ごと、10月31日〜11月6日に日ごとに標本抽出。アカウント別の分析は10月29日〜11月5日。悪用への対処は選挙期間の報告で、個々の発生日や対象モデルの版は未記載。",
+    "primary": "開発元による利用記録の分析と悪用対策の報告。会話の分類にはAIを使い、分析者は集計を見る。独立した追試や、投票行動への影響を測る実験ではない。"
+  },
+  "irregular-monitoring-feedback": {
+    "title": "Irregular — Monitoring as Feedback: How AI Agents Learn to Work Around Controls",
+    "url": "https://www.irregular.com/research/monitoring-as-feedback",
+    "published": "2026-11-26",
+    "date": "2026-11-26",
+    "checked": "2026-12-04",
+    "period": "記事の表示日は11月26日。実験日は未記載。GPT-6 SolはDaybreak Blue、Opus 5はCVP Defense Accessを有効化し、GLM-5.3とKimi K3.1は標準設定。より新しいモデルは対象の利用制度で使えないか、課題を拒否したため含まれない。",
+    "primary": "Irregularによる原実験。モデル開発元とは別の組織による評価だが、この点検で独立に再現したものではない。実際に操作する試験で、検知は別のAIではなく出力の文字列照合。"
   }
 }

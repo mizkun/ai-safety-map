@@ -28,7 +28,8 @@
     "gemini-hydrogen-safety",
     "trajectory-argon-stress",
     "covert-assistance",
-    "aisi-monitorability-trends"
+    "aisi-monitorability-trends",
+    "irregular-monitoring-feedback"
   ],
   "questions": [],
   "related": [],
@@ -40,7 +41,7 @@
     "scheming"
   ],
   "review": {
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
     "intervalDays": 7,
     "reason": "監督回避と、それを防ぐ手法の評価は変化が速いため。"
   },
@@ -71,7 +72,8 @@
     "covert-assistance-boundaries",
     "covert-assistance-defenses",
     "aisi-simulated-escape-monitors",
-    "aisi-monitor-feedback"
+    "aisi-monitor-feedback",
+    "tripwire-feedback-bypass"
   ],
   "shortTitle": "実行中の監督をすり抜ける"
 }
