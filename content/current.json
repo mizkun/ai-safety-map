@@ -217,10 +217,11 @@
         "electronics-human-build",
         "hydrogen-workflow-scope",
         "neon-workflow-scoring",
-        "metr-th2-horizons"
+        "metr-th2-horizons",
+        "embodied-safety-transfer"
       ],
       "review": {
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-05",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -311,10 +312,12 @@
         "research-sabotage-audit",
         "monitor-attack-policy-sensitivity",
         "rust-migration-verification",
-        "research-score-instruction-gap"
+        "research-score-instruction-gap",
+        "embodied-safety-transfer",
+        "internal-review-monitoring-limits"
       ],
       "review": {
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-05",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -369,10 +372,11 @@
         "covert-assistance-defenses",
         "aisi-simulated-escape-monitors",
         "aisi-monitor-feedback",
-        "tripwire-feedback-bypass"
+        "tripwire-feedback-bypass",
+        "internal-review-monitoring-limits"
       ],
       "review": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-05",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -521,10 +525,11 @@
       "research": [
         "horizon",
         "ordinary-progress",
-        "metr-th2-horizons"
+        "metr-th2-horizons",
+        "pretraining-capability-gap"
       ],
       "review": {
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-05",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -574,7 +579,7 @@
         "openai-reasoning-extraction-defense"
       ],
       "review": {
-        "checkedAt": "2026-11-28",
+        "checkedAt": "2026-12-05",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }

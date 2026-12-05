@@ -29,7 +29,8 @@
     "trajectory-argon-stress",
     "covert-assistance",
     "aisi-monitorability-trends",
-    "irregular-monitoring-feedback"
+    "irregular-monitoring-feedback",
+    "anthropic-august-internal-review"
   ],
   "questions": [],
   "related": [],
@@ -41,7 +42,7 @@
     "scheming"
   ],
   "review": {
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
     "intervalDays": 7,
     "reason": "監督回避と、それを防ぐ手法の評価は変化が速いため。"
   },
@@ -73,7 +74,8 @@
     "covert-assistance-defenses",
     "aisi-simulated-escape-monitors",
     "aisi-monitor-feedback",
-    "tripwire-feedback-bypass"
+    "tripwire-feedback-bypass",
+    "internal-review-monitoring-limits"
   ],
   "shortTitle": "実行中の監督をすり抜ける"
 }

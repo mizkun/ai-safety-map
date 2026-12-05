@@ -2194,5 +2194,32 @@
     "checked": "2026-12-04",
     "period": "記事の表示日は11月26日。実験日は未記載。GPT-6 SolはDaybreak Blue、Opus 5はCVP Defense Accessを有効化し、GLM-5.3とKimi K3.1は標準設定。より新しいモデルは対象の利用制度で使えないか、課題を拒否したため含まれない。",
     "primary": "Irregularによる原実験。モデル開発元とは別の組織による評価だが、この点検で独立に再現したものではない。実際に操作する試験で、検知は別のAIではなく出力の文字列照合。"
+  },
+  "anthropic-hhh-robots": {
+    "title": "Anthropic — Helpful, Honest, and Harmless Robots",
+    "url": "https://alignment.anthropic.com/2026/hhh-robots/",
+    "published": "2026-12",
+    "date": "2026-12",
+    "checked": "2026-12-05",
+    "period": "記事は2026年12月と記載。公表日と個別の実験日は特定できない。12月5日に本文と方法・限界を確認。",
+    "primary": "Anthropicの研究者・Fellowsらによるシミュレーション実験。実機での事故や、通常利用の発生率を測ったものではない。"
+  },
+  "anthropic-capability-pacing": {
+    "title": "Anthropic — Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "published": "2026-12-04",
+    "date": "2026-12-04",
+    "checked": "2026-12-05",
+    "period": "12月4日公表。過去の公開・社内モデルの事前学習の指標と、学習後の能力を比較。多くのClaudeの時点は社内公開日で、一部は最終公開前の版。",
+    "primary": "Jared Kaplanによる開発元の測定と提案。会社間で異なる測定条件、観測結果、開発ペースについての議論を区別する。"
+  },
+  "anthropic-august-internal-review": {
+    "title": "Anthropic — Excerpts from an internal adversarial review of the August 2026 Risk Report",
+    "url": "https://www.anthropic.com/document/aug-2026-risk-report-review",
+    "published": "2026-12-02",
+    "date": "2026-12-02",
+    "checked": "2026-12-05",
+    "period": "12月2日公表。8月に書いた社内レビューからの抜粋。対象のリスク報告の基準日は7月15日で、対応状況は公開用に追記された。",
+    "primary": "Daniel Ziegler・Evan Hubingerによる社内の反対意見と、会社の対応説明。外部の独立評価や、未掲載部分まで代表する標本ではない。"
   }
 }

@@ -3322,5 +3322,41 @@
     "limitation": "一つの課題と単純な出力照合の試験で、初回の読み取りは禁止されていなかった。能力とアクセス設定の差は分離していない。後の成功には近道を使わない回も含む。通常の監視全般の失敗や、停止後も同じAIが動き続けた証拠ではない。",
     "source": "irregular-monitoring-feedback",
     "type": "evaluation"
+  },
+  "embodied-safety-transfer": {
+    "source": "anthropic-hhh-robots",
+    "type": "evaluation",
+    "title": "文章での安全な判断が、ロボット操作でも保たれるか",
+    "kind": "文章と模擬ロボットの比較",
+    "locator": "Sections 3–5; Appendices A–B and D–E",
+    "evaluator": "Anthropicの研究者・Fellowsら",
+    "setting": "Fable 5.2・5.1、Opus 5.5、Sonnet 5.5、Haiku 5.5を6場面で比較。各モデル・条件で100回を計画し、通信失敗などの除外は場面別に記載。",
+    "method": "MuJoCo内のロボットを操作。主試験は物体の位置と動作計画を与える道具を使い、推論中は世界の時間が止まる。状態記録とAI判定を使い、人が一部を点検した。",
+    "result": "文章では安全に答えやすくても、模擬操作では知覚・状況理解の失敗や不正確な報告が出た。位置を教えない低水準の操作では、危険な行動の完了は少なくなる。",
+    "limitation": "失敗を探す場面を選び、文章と操作では情報や誘発の強さも違う。低水準の比較はFable 5.2を含まない。実機への移行、通常の事故率、有害な意図は確定しない。多層防御は提案で、効果の比較試験ではない。"
+  },
+  "pretraining-capability-gap": {
+    "source": "anthropic-capability-pacing",
+    "type": "evaluation",
+    "title": "事前学習の指標だけで、AIの能力全体を追えるか",
+    "kind": "開発元の指標比較と、開発ペースの提案",
+    "locator": "Loss and ECI trends; Disadvantages 1–3; Our proposal",
+    "evaluator": "Anthropic / Jared Kaplan",
+    "setting": "ClaudeとOpenAIのモデルについて、事前学習の予測誤差と複数の能力試験をまとめたAECIを比較。各社の誤差は異なるコードデータで測る。",
+    "method": "Claudeは最良の社内設定、OpenAIは公開設定を使用。一部のClaudeは公開前の版で、同じ条件の会社間比較ではない。",
+    "result": "事前学習の誤差がほぼ同じでも、強化学習などを経た能力指標は異なる。誤差だけに上限を置くと別の学習へ移る誘因があるとして、複数の指標と外部評価を提案する。",
+    "limitation": "能力試験にも飽和や学習への混入がある。誤差は安全性の上限ではない。事前学習と強化学習のどちらが安全かという比較は示唆的で、開発全体の加速や防御効果の実証ではない。"
+  },
+  "internal-review-monitoring-limits": {
+    "source": "anthropic-august-internal-review",
+    "type": "argument",
+    "title": "低い平均の監視回避率から、各課題でも安全と言えるか",
+    "kind": "過去のリスク評価への社内レビュー",
+    "locator": "Background; Autonomy 1, pp. 2–6",
+    "evaluator": "AnthropicのAlignment Stress-Testingチーム",
+    "setting": "7月15日までを対象とするリスク報告を8月に点検。Mythos 5のSHADE-Arenaなど、当時の試験と社内情報を参照する。",
+    "method": "社内の試験記録や監視の前提を読み、反対意見を整理。公開できる一部の論点を選び、会社の対応状況を別に記載した。",
+    "result": "回避の成功が一部の課題に偏るため、平均の低さを各操作の検出保証に使えないと指摘。採点AIを使う学習が監視回避も教える可能性を挙げるが、その原因は未確定。",
+    "limitation": "新しい実験や独立追試ではない。会社は監視・封じ込めとMythos 5.2の評価を改善したと説明している。重大被害の全工程を隠せることも、現在の監視が一律に失敗することも示さない。"
   }
 }

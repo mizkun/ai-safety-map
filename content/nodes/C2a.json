@@ -17,7 +17,8 @@
     "gemini-hydrogen-methods",
     "gemini4-neon",
     "gemini4-neon-methods",
-    "metr-q4-capabilities"
+    "metr-q4-capabilities",
+    "anthropic-hhh-robots"
   ],
   "questions": [],
   "related": [],
@@ -26,7 +27,7 @@
     "benchmark"
   ],
   "review": {
-    "checkedAt": "2026-11-28",
+    "checkedAt": "2026-12-05",
     "intervalDays": 7,
     "reason": "能力・行動・対策の評価は短期間で変わり得るため。"
   },
@@ -47,7 +48,8 @@
     "electronics-human-build",
     "hydrogen-workflow-scope",
     "neon-workflow-scoring",
-    "metr-th2-horizons"
+    "metr-th2-horizons",
+    "embodied-safety-transfer"
   ],
   "shortTitle": "一連の作業を完遂"
 }

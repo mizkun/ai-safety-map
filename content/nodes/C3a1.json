@@ -23,13 +23,15 @@
     "redwood-research-sabotage-audit",
     "aisi-attack-policy-selection",
     "anthropic-rust-migration",
-    "metr-fixed-task-uplift"
+    "metr-fixed-task-uplift",
+    "anthropic-hhh-robots",
+    "anthropic-august-internal-review"
   ],
   "questions": [],
   "related": [],
   "terms": [],
   "review": {
-    "checkedAt": "2026-12-01",
+    "checkedAt": "2026-12-05",
     "intervalDays": 7,
     "reason": "能力・行動・対策の評価は短期間で変わり得るため。"
   },
@@ -58,7 +60,9 @@
     "research-sabotage-audit",
     "monitor-attack-policy-sensitivity",
     "rust-migration-verification",
-    "research-score-instruction-gap"
+    "research-score-instruction-gap",
+    "embodied-safety-transfer",
+    "internal-review-monitoring-limits"
   ],
   "shortTitle": "試験が実際の失敗を捉えない"
 }

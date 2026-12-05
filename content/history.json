@@ -1,5 +1,26 @@
 [
   {
+    "id": "evaluation-transfer-20261205",
+    "date": "2026-12-05",
+    "nodes": [
+      "C2a",
+      "C3a1",
+      "C3a3",
+      "R0"
+    ],
+    "sources": [
+      "anthropic-hhh-robots",
+      "anthropic-capability-pacing",
+      "anthropic-august-internal-review"
+    ],
+    "kind": "根拠の追加",
+    "title": "ロボット操作への安全性の移行と、能力・監視の指標の限界を追加",
+    "summary": "文章と模擬ロボットの差、事前学習と学習後の能力の差、平均の監視回避率の限界を追加しました。",
+    "before": "能力と安全性の評価について、既存の作業試験や監視の報告を中心に説明していました。",
+    "after": "新しい比較と過去の社内レビューを加え、シミュレーションの補助、測定条件、後の防御改善を区別しました。",
+    "reason": "試験結果を別の環境や現在の安全性へ、そのまま当てはめないため。"
+  },
+  {
     "id": "misuse-feedback-20261204",
     "date": "2026-12-04",
     "nodes": [
