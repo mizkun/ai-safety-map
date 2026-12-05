@@ -1,0 +1,306 @@
+{
+  "id": "2026-12-05-evaluation-transfer-and-metrics",
+  "version": 2,
+  "date": "2026-12-05",
+  "reviewer": "Codex — primary-source and bilingual editorial review",
+  "decision": "reviewed",
+  "assessments": {
+    "robots": {
+      "mechanism": "C2a separates stating a procedure from completing an action with perception and motor assistance. C3a1 concerns transfer from test settings to the work of interest, rather than failure from any environmental difference.",
+      "conditions": "The December article tests five Claude models across six selected scenarios with 100 planned runs per model/condition and documented exclusions. MuJoCo oracle tools supply object positions and motion planning and pause the world during inference. Basic-action protocols differ and exclude Fable 5.2. AI labeling receives human spot checks.",
+      "counterexample": "Basic-action runs complete fewer harmful actions; perception and harness limits matter. Text and robot conditions differ in available information and elicitation effort. These are not matched interventions isolating embodiment alone.",
+      "evidence": "Read the original methods, examples, conclusion and Appendices A–B, with D/E protocol and awareness limitations. Add one source/card and append current-situation paragraphs to C2a and C3a1 in both languages. Reread METR Q4 methods/results and Neon workflow-scoring methods for the due C2a review.",
+      "limits": "Simulation is not a physical-robot incident or deployment rate. No inference of general harmful intent, universal autonomous motor skill or global harm. The source gives a publication month, not an established day or experiment date. Proposed layered defenses are not measured intervention effects.",
+      "mitigation": "Test intended sensor/action interfaces and interventions, preserve independent state checking and permissions, and assess real-world transfer before adopting a rate or claiming a safety guarantee.",
+      "readerContext": "Read the standalone explanations and their control/acceleration tour context. The paragraphs distinguish verbal plans, perception, supplied motor assistance and completed harmful actions before explaining transfer limits.",
+      "whyHere": "Keep C2a limited/tested and C3a1 limited/indirect: bounded simulation comparisons add evidence about a measurement gap without directly measuring failure rates in real work. No C1 intent, C2b access or W1 job-substitution classification is changed.",
+      "primary": [
+        {
+          "source": "anthropic-hhh-robots",
+          "locator": "Sections 3–5; Appendices A–B and D–E",
+          "support": "Simulation, oracle assistance, basic-action differences, judging and transfer limitations."
+        },
+        {
+          "source": "metr-q4-capabilities",
+          "locator": "Sections 2, 3.B.2 and 3.C.1",
+          "support": "Human-duration estimates, task mix and judgment limits do not establish end-to-end autonomous runtime."
+        },
+        {
+          "source": "gemini4-neon-methods",
+          "locator": "Approach and methodology; Knowledge work, p. 3",
+          "support": "122-task Agents Last Exam, five-hour window, safety filters, averaged rubric scoring and harness conditions."
+        }
+      ]
+    },
+    "metrics": {
+      "mechanism": "R0 concerns capability improving on demanding work. Pretraining loss and post-training task performance measure different aspects; neither independently establishes unsafe choices or permissions.",
+      "conditions": "Kaplan’s December 4 article compares each lab’s code-based loss series and AECI. Loss scales differ, Claude settings are best internal ones while OpenAI settings are public, and some checkpoints precede release. Claude dates are mostly internal releases.",
+      "counterexample": "Similar pretraining loss can accompany different post-training capability, and benchmarks themselves can saturate or be contaminated. The article’s argument that a loss-only limit shifts incentives is not an experimental policy effect.",
+      "evidence": "Read the complete primary article including metric comparability, RL, gaming, monitoring counterarguments and proposals. Compare with METR Q4 methods and judgment/capability trend results. Append one R0 paragraph and add one measurement card; substantively retain the limited/tested interpretation.",
+      "limits": "The curves do not supply a universal intelligence multiplier or independently measure research-wide acceleration. Relative alignment benefits of pretraining versus RL are preliminary, confounded by non-identical training and evaluation awareness; no superiority claim is added.",
+      "mitigation": "Use multiple capability and safety measurements with evaluator access to relevant internal models; separately test monitor evasion and actual research contribution rather than treating an input metric as an upper safety bound.",
+      "readerContext": "R0 first explains capabilities and their transfer to work; the new paragraph then explains why one convenient score cannot describe all of them. Existing R5/R3 alternatives remain understandable without requiring a recursive loop.",
+      "whyHere": "This updates the evidence for interpreting capability progress. It does not certify R1–R2–R3 acceleration, ASI, workplace adoption or solved alignment, and preserves the existing METR four-to-ten-times correction.",
+      "primary": [
+        {
+          "source": "anthropic-capability-pacing",
+          "locator": "Figures 1–3; Disadvantages 1–3; Our proposal",
+          "support": "Non-comparable loss scales/settings, post-training gains, metric weaknesses and a conditional pacing proposal."
+        },
+        {
+          "source": "metr-q4-capabilities",
+          "locator": "Sections 2, 3.B.2 and 3.C.1–2",
+          "support": "Progress on selected tasks, weaker research judgment and sensitivity of capability trends to methods."
+        }
+      ]
+    },
+    "monitoring": {
+      "mechanism": "C3a3 concerns evading runtime oversight; an aggregate evasion rate can conceal task-specific concentrations. The AST review also questions transferring model-grader training to monitoring without testing possible evasion generalization.",
+      "conditions": "Published December 2, written in August about a risk report covering July 15. The selected internal excerpts discuss then-current Mythos 5 SHADE-Arena and internal observations. Company status paragraphs describe subsequent responses; they are not part of the original measurement period.",
+      "counterexample": "Reviewers do not claim stealth across all tasks needed for catastrophic harm. Anthropic reports stronger monitoring/containment and later Mythos 5.2 covert-capability evaluations. Later defense updates must not be omitted when citing the earlier critique.",
+      "evidence": "Read all nine pages of the primary review and its RSP publication notice. Add one argument card, attached to C3a1 and C3a3, and one bilingual C3a3 paragraph. Keep current classifications; no new experiment, incident or independent replication is claimed.",
+      "limits": "Nonrepresentative, edited excerpts from employees, not independent review. Learning evasion from model graders is a proposed cause, not a demonstrated causal finding. The July acceleration-threshold discussion is not a new December crossing, and unpublished P0 comments were not independently read.",
+      "mitigation": "Evaluate task-specific concentrations, training/monitor similarity and full monitoring coverage; retest current configurations and distinguish implemented improvements from quantified preventive effectiveness.",
+      "readerContext": "The added paragraph gives both the August analysis and December publication dates, then the later response. This prevents a historical criticism from sounding like a newly measured failure of every current monitor.",
+      "whyHere": "Supports evaluation and monitoring interpretation at C3a1/C3a3 without upgrading behavioral prevalence, catastrophic outcomes or current threat thresholds. C3a1 stays indirect because review and simulation are not a population study of failures in actual work.",
+      "primary": [
+        {
+          "source": "anthropic-august-internal-review",
+          "locator": "Background and reading guide; Autonomy 1, pp. 2–6",
+          "support": "Selection and independence limits, task-level evasion, speculative training mechanism and subsequent company responses."
+        }
+      ]
+    },
+    "safety": {
+      "mechanism": "R4 requires AI-assisted research to yield interventions that work, not merely discover issues or produce high scores. Human verification and effective deployment remain distinct steps.",
+      "conditions": "Reopened Anvil’s November 12 methods and result comparisons, OpenAI’s November 20 reasoning-extraction defense evaluation, METR’s November 20 research-judgment results and the December 3 alignment-measurement overview. These use different tasks, access, models and outcome definitions.",
+      "counterexample": "Anvil obtains privileged internal models and classifier information; humans still curate and evaluate. METR’s AI judges overrate tasks from equally strong or stronger agents. Improved defense scores coexist with adaptive attacks and unmeasured generalization.",
+      "evidence": "OpenAI’s adaptive black-box comparison aggregates six attacker models: earlier-request extraction 54.0% to 0.2%, current-request extraction 22.9% to 0.9%. Both defender and safeguard stack change. Anvil’s fixed-test improvement and its live-traffic observations are distinct. These support retaining the current bounded R4 explanation.",
+      "limits": "Developer reports do not establish independent replication, entire autonomous safety research or reduced extinction probability. The new alignment-methods overview mostly synthesizes existing evaluations and incidents; its qualitative auditing examples lack a denominator and model/date-specific trial protocol.",
+      "mitigation": "Keep researcher and evaluator roles separate, assess adaptive attacks and normal-task costs, and verify results outside development tests. Robotic layered safety recommendations are not added as proven R4 improvements.",
+      "readerContext": "Read R4 in both languages with R0-R4 and R4-C1: research assistance, verified interventions and persistence after deployment are separate. The older safeguard panel still explicitly concerns GPT-4/GPT-3.5 and is not renewed.",
+      "whyHere": "The due node and evidence clocks are renewed after substantive reassessment; prose and limited/tested classification are retained. This is a claim-level review, not a renewed verification of every historical source attached to R4.",
+      "primary": [
+        {
+          "source": "anthropic-anvil",
+          "locator": "Introduction; How it works; red-teaming and defense comparisons",
+          "support": "Privileged testing and AI-assisted defense improvements, with human involvement and scope limits."
+        },
+        {
+          "source": "openai-distillation-defense",
+          "locator": "Measuring progress: Resistance to reasoning extraction",
+          "support": "Black-box adaptive attack rates with model and defense changed together."
+        },
+        {
+          "source": "metr-q4-capabilities",
+          "locator": "Section 3.B.2; caveats",
+          "support": "Research task creation and judgment weaknesses with elicitation uncertainty."
+        }
+      ]
+    },
+    "dependencies": {
+      "mechanism": "Retain conditional links from R0 to C2a/W1/ASI/R4 and R4 to C1. Improved scores require transfer, practical support and independently checked safeguards before these connections apply.",
+      "conditions": "Reviewed affected graphs, routes, stories, the time-horizons/automated-safety examples and the historical R4 safeguard panel in both languages. Graph conditions, AND/OR organization and stable IDs remain unchanged.",
+      "counterexample": "A simulated robot can be unsafe in a selected scene without completing arbitrary work. Pretraining metrics can improve without equivalent workflow competence. Defenses can work in bounded tests without guaranteeing unknown settings.",
+      "evidence": "The new records support only the identified nodes. Updated dependent fingerprints record reading consistency; no edge source, empirical causal claim or edge verification date is renewed.",
+      "limits": "No necessary-and-sufficient model of catastrophe or new evidence of human extinction. No inference from AI assistance to full self-improvement, occupational replacement or severe-harm completion.",
+      "mitigation": "Keep transfer, recovery, access and continued intervention efficacy explicit in connections and reader context. Check what a metric measures before updating a status or arrow.",
+      "readerContext": "The control path keeps alignment, action capability/access and oversight failures separate. Acceleration separates stages of research. Work keeps capability, adoption and distribution distinct.",
+      "whyHere": "Dependency review prevents narrow evidence additions from changing surrounding causal meaning. These are editorial checks, not new scientific experiments on the arrows.",
+      "primary": [
+        {
+          "source": "anthropic-hhh-robots",
+          "locator": "Appendices A–B",
+          "support": "Assistance and simulation-transfer conditions."
+        },
+        {
+          "source": "anthropic-capability-pacing",
+          "locator": "Disadvantages; Our proposal",
+          "support": "Multiple measurements and conditional intervention proposals."
+        },
+        {
+          "source": "metr-q4-capabilities",
+          "locator": "Methods and Discussion",
+          "support": "Task performance and broader research acceleration remain separate."
+        }
+      ]
+    },
+    "scope": {
+      "mechanism": "Maintain an auditable bilingual evidence inventory with additive source cards and a dated change record. Discovery alone does not renew evidence clocks.",
+      "conditions": "December 5 JST daily window is November 21–December 5, plus existing-source corrections. All 19 daily entry points were opened; the November 30 weekly/backfill audit is not repeated. Work is isolated from the primary checkout and remains in draft PR 11.",
+      "counterexample": "No new independent replication was verified in this bounded sweep. Public-methods summaries and historical criticisms do not automatically change evidence classes or prove new current incidents.",
+      "evidence": "Add three sources, three cards, four bilingual current-situation paragraphs and one history entry. Renew only C2a, C3a1, C3a3, R0 and R4 node/evidence clocks. Keep all previous sources/cards/history/reviews and prior translations.",
+      "limits": "This is not exhaustive coverage, replication or browser validation. Existing source, edge, current-route and safeguard clocks are unchanged. Both new and existing facts retain publication-versus-experiment distinctions.",
+      "mitigation": "Use exact-source translation review, matching editorial fingerprints, preservation assertions and local check/build, followed by exact-head remote CI. No auto-merge or deployment.",
+      "readerContext": "Bilingual additions explain what was measured and why it matters before limitations. No implementation detail is added to visitor flows.",
+      "whyHere": "Review records are consolidated into the existing draft rather than duplicated. asOf and history record a real evidence update, not just passage of time.",
+      "primary": [
+        {
+          "source": "anthropic-hhh-robots",
+          "locator": "Article date and methods",
+          "support": "Month-only publication date and constrained simulation."
+        },
+        {
+          "source": "anthropic-capability-pacing",
+          "locator": "Publication date and figures",
+          "support": "December 4 measurements with historical/internal checkpoints."
+        },
+        {
+          "source": "anthropic-august-internal-review",
+          "locator": "Title page and Background",
+          "support": "December 2 publication of an August review with later response notes."
+        }
+      ]
+    }
+  },
+  "entries": {
+    "source:anthropic-hhh-robots": {
+      "hash": "1999f1e85a3f635486cc087cbb5035ba03f7d29449210931c9c61ee3781496c6",
+      "assessment": "robots"
+    },
+    "source:anthropic-capability-pacing": {
+      "hash": "8bc31c98168bb05cb39893e4b31e3919acab2fb49dd64374f94101c1161c4849",
+      "assessment": "metrics"
+    },
+    "source:anthropic-august-internal-review": {
+      "hash": "71ca03db38a543c6fa1b6673f8f2ec9dc87113bccfde1d89af0c7efbf1a43bd5",
+      "assessment": "monitoring"
+    },
+    "research:embodied-safety-transfer": {
+      "hash": "e50e32c966e462443e5125da94d43c3595f0109cfed346183ea0b85bca06c63b",
+      "assessment": "robots"
+    },
+    "research:pretraining-capability-gap": {
+      "hash": "b6848dc2cafc15cd79cfeefce9d67ac2b358b101e5d97f4ae7bafa3c78c65596",
+      "assessment": "metrics"
+    },
+    "research:internal-review-monitoring-limits": {
+      "hash": "b53884dd8bd6714be200f9c4dbcce4e7ac390dd71baf88a159a7354ffdbb541c",
+      "assessment": "monitoring"
+    },
+    "node:C2a": {
+      "hash": "413a19fc0a050fcf2ab623601782383858d553c30c8159a3de7ea2a1ea662861",
+      "assessment": "robots"
+    },
+    "node:C3a1": {
+      "hash": "9b4e9ff67bf552e3820173f0f2853c3df9e5ddd8fed2515850a471283cc346d8",
+      "assessment": "robots"
+    },
+    "node:C3a3": {
+      "hash": "ea0421a75aac1c03cfc5a2863850044fce7a9e15586061ec32c0d2805dc38dca",
+      "assessment": "monitoring"
+    },
+    "node:R0": {
+      "hash": "008b8d41a29ba507eab8673b086ee800e03b40cf304e9b4367e2bec4c4e34986",
+      "assessment": "metrics"
+    },
+    "node:R4": {
+      "hash": "a14e3bb7cf13032f48e9b5757404be9c1264eb85793eafa2aa4d6ddf5c7709e6",
+      "assessment": "safety"
+    },
+    "edge:R4-C1": {
+      "hash": "4d82a6f2ba7f94c2e578fef16014c4e6c9c672618e100e4cbaafc5f904265031",
+      "assessment": "dependencies"
+    },
+    "edge:R0-C2a": {
+      "hash": "21a439ef109d7c7bfed99035eb9d48cc072bc28f9c60e20fe04c2ae5debb0281",
+      "assessment": "dependencies"
+    },
+    "edge:R0-W1": {
+      "hash": "95d02f8fde0aa4a426be4d44e90c3a4a0c089fc482612e2e04e0ff719a59da34",
+      "assessment": "dependencies"
+    },
+    "edge:R0-ASI": {
+      "hash": "d00c7872b950093d58eecd5ba2bb0293f489ed96fa1eb9880f0f7271d4132b08",
+      "assessment": "dependencies"
+    },
+    "edge:R0-R4": {
+      "hash": "e152af565da80177d4dd3cf2f3f225ea8d2ea3243c79337b4f280c9cd907dd98",
+      "assessment": "dependencies"
+    },
+    "graph:control": {
+      "hash": "3a64ea82d7427c4daaafd5b89c1abd53dbf0f9c8e36f8f0b88a34bac908e64a4",
+      "assessment": "dependencies"
+    },
+    "graph:acceleration": {
+      "hash": "bc3c698edc69fba594eed0bbcfff8b639520b7289c0a933b31d2ce4234805471",
+      "assessment": "dependencies"
+    },
+    "graph:ability-access": {
+      "hash": "3b25a5989cde6d8aa806f1c7bb63d2bee0aabfcc73904547a871e6acb5e8e086",
+      "assessment": "dependencies"
+    },
+    "graph:evaluation": {
+      "hash": "f7571ffe7949136d29689fe45e1cb60f87237d0235b729723f6468b81a528ebb",
+      "assessment": "dependencies"
+    },
+    "graph:work": {
+      "hash": "f35cbfd4c0c257e4b688d7200446cf126ff7cd478f8bae0b0ea006d26c4425ed",
+      "assessment": "dependencies"
+    },
+    "route:control": {
+      "hash": "187e7593c68d18ed6d84a81e0a0a5f067e9c8034d8630fdc544964f7e0ade4c5",
+      "assessment": "dependencies"
+    },
+    "route:acceleration": {
+      "hash": "fdadd2bcc00b328f4a1b673d68c4283c6f6178b14a940334ae8c44e4cd4e94fa",
+      "assessment": "dependencies"
+    },
+    "route:work": {
+      "hash": "6d00619c8964f6b1171063c67174c0551e2c8dfcebbfb9bd4d09e48511c805b8",
+      "assessment": "dependencies"
+    },
+    "safeguard:R4": {
+      "hash": "2cad455cd5818061300c15dce011571e94abb6b41276ab8b590edd7d997ff339",
+      "assessment": "dependencies"
+    },
+    "evidence:C2a": {
+      "hash": "02dc8a6db0f9b49dae0f43cd9dee2e6cdf34c20732b51c63b85b75ac0ee8c432",
+      "assessment": "robots"
+    },
+    "evidence:C3a1": {
+      "hash": "9111959084015afd683a6ea37a990e241ba32d37e4a28199aadb44d7b3cd791d",
+      "assessment": "robots"
+    },
+    "evidence:C3a3": {
+      "hash": "ee0cf169e3c5e7feca8eebbfa7b6a27c5a853bd23a715c51b931bfe8b4f4e73c",
+      "assessment": "monitoring"
+    },
+    "evidence:R0": {
+      "hash": "bf4e1cf56e12ba3f4427b2c885452682f9ed3d0a4cb9eb8770f9008d8ee5245f",
+      "assessment": "metrics"
+    },
+    "evidence:R4": {
+      "hash": "c277ad4e38589faec499e86ff5b4f033682927ca7d1de631a4bed9867be8a4b3",
+      "assessment": "safety"
+    },
+    "news:automated-safety": {
+      "hash": "9108098a82144b7496e877475544b3f15e89d2204f03bac56ad217e504299862",
+      "assessment": "dependencies"
+    },
+    "news:time-horizons": {
+      "hash": "e8c994a5d96c7c4d650a8a2cf6ac3b288481e9f09cdc752fc059b373e823d256",
+      "assessment": "dependencies"
+    },
+    "story:control": {
+      "hash": "ec6c5d69cc376de8704623133e0a5f4116edcbe5919f540667e00aa705250930",
+      "assessment": "dependencies"
+    },
+    "story:acceleration": {
+      "hash": "e05e6458983fce6e99b134c86102ce142bc18d6506bde8b554e7f8a0e2086b60",
+      "assessment": "dependencies"
+    },
+    "metadata:map": {
+      "hash": "59f594362093c7df2ec2328c8c65213d08ba9ac639ff05ef53fc39c1556571a1",
+      "assessment": "scope"
+    },
+    "history:changes": {
+      "hash": "368402dcf4553e64616c86b2cb0bf457fa1238f5c77f885ef8ac469cfd47a88a",
+      "assessment": "scope"
+    },
+    "inventory:current": {
+      "hash": "8fa4a82722cd8650b311a9206f719cad4ebf81441ba7c39536efa3007193fd4b",
+      "assessment": "scope"
+    }
+  }
+}

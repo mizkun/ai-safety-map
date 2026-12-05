@@ -10,7 +10,8 @@
   ],
   "sources": [
     "finance-survey",
-    "fsb-monitoring"
+    "fsb-monitoring",
+    "boe-fca-ai-2026"
   ],
   "questions": [],
   "related": [],
@@ -18,14 +19,15 @@
     "導入件数より、任された権限とシステム全体の依存を見る。"
   ],
   "review": {
-    "checkedAt": "2026-09-24",
+    "checkedAt": "2026-11-30",
     "intervalDays": 7,
     "reason": "能力、実運用、経済制度、反証を分けて継続確認するため。"
   },
   "status": "limited",
   "research": [
     "finance-use",
-    "finance-monitor"
+    "finance-monitor",
+    "finance-autonomy-2026"
   ],
   "shortTitle": "金融の判断・操作をAIへ"
 }

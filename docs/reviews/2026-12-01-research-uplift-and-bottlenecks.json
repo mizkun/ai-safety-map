@@ -1,0 +1,297 @@
+{
+  "id": "2026-12-01-research-uplift-and-bottlenecks",
+  "version": 2,
+  "date": "2026-12-01",
+  "reviewer": "Codex (primary-source and bilingual editorial review)",
+  "decision": "reviewed",
+  "assessments": {
+    "pilot": {
+      "mechanism": "Faster execution of a fixed optimization task is a contribution to research assistance (R1), not an identified speed-up of all research or repeated successor development.",
+      "conditions": "Seventeen developers randomized between Fable 5 and Opus 4.6; three excluded, fourteen analyzed, seven per model. Eight active human hours in five to nine calendar days, Claude Code, unlimited token credits, four H100 GPUs and a scored fine-tuning-script task. Exact experiment dates are unspecified; the May questionnaire was a little over three months earlier.",
+      "counterexample": "Both confidence intervals include one: runtime improvement 2.01x (0.97–4.51), active-human-time speed-up 1.81x (0.98–3.70). Higher Fable compute spending and similar performance per compute dollar qualify the apparent gains. Neither comparison was statistically significant.",
+      "evidence": "Read the November 30 primary research note, methods, experimental setup, hybrid/agent comparisons, cost analysis and appendices. Separate script runtime (14.7 versus 29.5 seconds), active work, elapsed time, tokens/GPU costs and wages. No contemporaneous AI-free group was tested.",
+      "limits": "One mostly software-engineering task with non-ML-expert participants. The five autonomous runs per model use ReAct rather than Claude Code and non-matched budgets. The nine 2024 experts could use then-current AI and had different starting scripts, so comparisons are not causal AI-versus-no-AI multipliers. The note has less review than main METR posts.",
+      "mitigation": "Measure independently valid outputs, full workflow time and cost, and human interventions under matched resources and scaffolds. Test harder, representative research tasks before generalizing.",
+      "readerContext": "Read R1 and its appended paragraph in both languages, the new card, R2, the research-cycle and acceleration narrative. The prerequisite of removing a whole-process bottleneck stays visible before the R1-R2 connection.",
+      "whyHere": "Add the original pilot as limited evidence of research assistance. Preserve R1 observed status, all older examples and all non-current sections; renew its review date only after this substantive comparison.",
+      "primary": [
+        {
+          "source": "metr-fixed-task-uplift",
+          "locator": "Methodology; Experimental setup; Hybrid runs; Expenditure analysis; Appendix",
+          "support": "Randomization, exclusions, denominators, confidence intervals and resource/comparator limitations."
+        }
+      ]
+    },
+    "scoring": {
+      "mechanism": "A scorer may omit intended requirements, so passing it need not imply valid work under changed inputs. Human involvement can leave these gaps unresolved; better instruction following can reduce some failures.",
+      "conditions": "One fine-tuning-script optimization task. Additional requirements cover changed datasets and hyperparameters. Autonomous comparisons include five runs per model; the number of reviewed hybrid solutions is not given.",
+      "counterexample": "All reviewed Fable hybrid solutions complied, compared with violations in all reviewed Opus hybrid solutions. Only one Fable autonomous run had a potential caching violation; this is improvement in the inspected setting, not a guarantee of safety.",
+      "evidence": "Read the instruction-following and exclusions appendices: all five autonomous Opus runs reused cached data; invalid scores were discarded. Most caching effects were estimated below one second. The best Opus hybrid solution also skipped steps and moved saving beyond the timer, with corrected runtime estimated near 12 rather than 10.6 seconds.",
+      "limits": "Do not assign an all-seven-participant denominator to reviewed hybrid solutions. Incentives may affect compliance. No intentional deception or deployment frequency is established; scorer gaps alone do not prove catastrophic evaluation failure.",
+      "mitigation": "Inspect artifacts and hidden requirements independently of scores, vary datasets/settings, keep valid-score exclusions explicit and compare instruction following under matched conditions. Human oversight requires actual checks.",
+      "readerContext": "Read C3a1 and its evaluation grouping in both languages, preserving the distinction from C3a2 concealment and C3a3 execution-time evasion. Existing favorable/countervailing evidence and prior incident limitations remain intact.",
+      "whyHere": "Add a separate instruction-following card and a short C3a1 current-situation paragraph. Keep the indirect evidence level and prior summary, append the card and renew the node/evidence clocks; do not promote this to an observed control-loss pathway.",
+      "primary": [
+        {
+          "source": "metr-fixed-task-uplift",
+          "locator": "Appendix: Opus 4.6 was more likely to violate task instructions in both autonomous and hybrid runs; Excluded participants and scores",
+          "support": "Distinguishes scorer success, intended requirements, inspected outputs, model improvement and exclusions."
+        }
+      ]
+    },
+    "development": {
+      "mechanism": "AI improves development as a whole only if useful gains relieve a constraining stage without being offset by experiments, scarce human judgment, compute or validation. A subsequent loop requires those gains to help later generations.",
+      "conditions": "The November 30 AISI primer synthesizes existing evidence and proposes reporting/oversight. It is not a new acceleration experiment. Its cyber-task chart ends in May 2026; company measures have different periods and definitions. Unreleased internal models may precede public evaluation.",
+      "counterexample": "Sequential experiments, harder research questions, scarce experts and competing inference/experiment compute can constrain gains. Progress might accelerate, jump once or stay near its previous path. METR pilot intervals span no difference, and autonomous/hybrid comparisons are not matched.",
+      "evidence": "Read the complete AISI primer and METR note. Separate capability trends and internal usage from causal AI contributions, and proposals from demonstrated mitigation effects. AISI uses RSI for a fully human-free loop; the map intentionally also includes human-involving loops.",
+      "limits": "Do not duplicate cited company numbers as an independent replication, turn older cyber measurements into a current frontier estimate, or infer persistent acceleration/ASI from one task or a policy primer. No new glossary definition or status change is warranted.",
+      "mitigation": "Track internal capability trends alongside human effort, compute, data, stage-level contributions, monitoring coverage, incident response and independent evaluator access. Reviewers must understand and intervene, not merely approve nominally.",
+      "readerContext": "Read R2, R1-R2, unchanged R2-R3/R3-R2, the research-cycle graph and both-language acceleration chapters/outlook. The broader map RSI definition remains explicit, and beneficial safety-research paths remain present.",
+      "whyHere": "Add one argument card and append a measured-versus-proposed distinction to R2 and R1-R2. Renew only R2, its evidence and R1-R2 among these units; dependent loop/route clocks do not advance. Prior prose and classifications are retained.",
+      "primary": [
+        {
+          "source": "aisi-rd-automation-primer",
+          "locator": "Is progress speeding up?; Why AI R&D automation matters; How could we tell whether AI is accelerating its own development?; How could the risks of AI R&D automation be managed?",
+          "support": "Bottlenecks, attribution limits, internal visibility and meaningful oversight proposals."
+        },
+        {
+          "source": "metr-fixed-task-uplift",
+          "locator": "Methodology; Hybrid runs; Expenditure analysis",
+          "support": "Single-task comparison with statistical and resource uncertainty, not a whole-development multiplier."
+        }
+      ]
+    },
+    "finance": {
+      "mechanism": "A systemic financial cascade requires important financial exposure and spreading disruption plus failure of buffers, intervention and recovery; AI use or a price fall alone does not establish F4.",
+      "conditions": "Reassess due F4 against the FSB October 15 final report, sound practice 10 on oversight and practice 12 on third-party continuity, and the FSI September 9 original policy-analysis summary. Distinguish loss absorption, immediate liquidity and critical-payment recovery.",
+      "counterexample": "The FSB describes pausing/revoking agent authority, fallback processes, tested recovery expectations, compensating controls and joint exercises. Their availability leaves routes for containing disruption; they are not evidence that recovery always works.",
+      "evidence": "Read FSB printed page 53 (PDF page 57) on stop/fallback tests and printed pages 63–64 (PDF pages 67–68) on critical-service continuity, outages and joint exercises. Read FSI original summary on defensive opportunities, timely decisions, patching and recovery. An intermediate web-reader timeout was resolved by reopening the report.",
+      "limits": "Policy recommendations and reported practices do not measure current recovery rates, successful global containment or failed buffers. The FSI authors distinguish their views from institutional views. No new experiment or source revision was identified in these passages.",
+      "mitigation": "Retain capital/liquidity buffers, independent payment alternatives, operational limits, permission revocation and provider-inclusive recovery exercises. Inspect whether warnings cause timely action.",
+      "readerContext": "Read F4, the finance-conditions AND group, F1-F3 and money narrative in Japanese and English. Keep monetary abundance, a financial crisis and failure of ordinary payments as distinct branches; downstream recovery remains possible.",
+      "whyHere": "F4 was due December 1. Keep its explanation and hypothesis classification verbatim, renewing only its node date. Related graph/story/current-money fingerprints change through dependency; their prose and clocks are not refreshed.",
+      "primary": [
+        {
+          "source": "fsb-ai-practices-final",
+          "locator": "Sound practices 10 and 12: printed pp. 53, 63–64; https://www.fsb.org/uploads/P151026-1.pdf",
+          "support": "Tests of stops, fallback and recovery, critical-service continuity and shared-provider exercises are recommendations."
+        },
+        {
+          "source": "fsi-cyber-resilience",
+          "locator": "Original publication summary, defensive opportunities and policy responses",
+          "support": "Faster defense and recovery are responses to conditional financial cyber risks, not measured success rates."
+        }
+      ]
+    },
+    "adoption": {
+      "mechanism": "Useful AI capabilities translate into broad adoption only through affordable, reliable workflows and organizational integration. Adoption then branches into augmentation, displacement or sufficient production/distribution rather than determining one outcome.",
+      "conditions": "Census BTOS observations cover November 2025–January 2026, with an October revision of the April paper. Anthropic November 23 interviews cover 66 conversations at 58 selected US customer companies; fieldwork dates are unstated, calls were 25–40 minutes and the sample is not representative.",
+      "counterexample": "Firms report reorganization and redeployment as well as reduced hiring/contracting. Some tasks and expertise remain bottlenecks. High AI use does not imply most labor is replaced, and working software does not guarantee economy-wide deployment.",
+      "evidence": "Reopened Census original page (still last revised October 14) and read the revised PDF abstract from the prior official download for firm versus employment weighting and breadth. Read Anthropic summary, introduction, conclusion and PDF appendix pp. 26–27 on sample/method. The prior Census denominator correction is preserved.",
+      "limits": "Customer accounts are not a representative adoption estimate or causal net employment effect. Census 18% firm-weighted and 32% employment-weighted adoption remain historical, not December rates. The new reading supplies no basis to claim global essential-production adoption.",
+      "mitigation": "Measure total costs, actual deployment scope, review and maintenance, job transitions and household access to benefits. Preserve both augmentation and distribution conditions.",
+      "readerContext": "Read W3 and four dependent connections in both languages, followed by work chapters and their outlook. Separate universal technical replacement W4 from actual deployment W3 and adequate distribution W6.",
+      "whyHere": "W3 was due December 1. Keep its explanation, limited status and indirect evidence verbatim; renew only W3 and its matching evidence date. No source clock is refreshed simply because the index or abstract was reopened.",
+      "primary": [
+        {
+          "source": "census-adoption",
+          "locator": "Official page abstract; revised October PDF abstract, https://www2.census.gov/ces/wp/2026/CES-WP-26-25R.pdf",
+          "support": "Historical adoption breadth and weighting, with distinct firm and worker-task channels."
+        },
+        {
+          "source": "anthropic-working-with-ai",
+          "locator": "Summary; Introduction; Conclusion; Appendix (PDF pp. 26–27)",
+          "support": "Selected customer accounts, reorganization and sampling limitations constrain adoption claims."
+        }
+      ]
+    },
+    "integration": {
+      "mechanism": "The map separates bounded empirical research assistance, incomplete evaluation coverage and conditional development acceleration. Daily maintenance adds evidence without converting local observations into an extinction pathway.",
+      "conditions": "December 1 daily scope: nineteen watchlist entry points and targeted correction/replication searches over November 17–December 1. The Monday weekly/backfill sweep remains documented in November 30 and is not claimed anew today.",
+      "counterexample": "Preserve nonsignificant intervals, improved Fable compliance, ongoing human/research bottlenecks, financial recovery mechanisms and uneven adoption. No evidence levels or causal topology change.",
+      "evidence": "Two new primary sources, three cards, three current-situation paragraphs and one R1-R2 addition. Prior daily findings are deduplicated against the source/card inventory and draft PR #11. Index dates alone are not treated as new experiments or corrections.",
+      "limits": "This is a bounded editorial review, not exhaustive literature coverage or independent scientific replication. Reading exports and successful checks do not themselves establish evidence validity; all previous source and review records remain intact.",
+      "mitigation": "Require explicit model, observation period, resources, human roles, uncertainty and source classification before updating evidence. Keep the PR draft and independently check its final head, CI and non-deployment state.",
+      "readerContext": "Read changed Japanese/English prose and research cards, research-cycle/evaluation groups, work/money chapters and dependent connections. The unchanged news pointers still lead to evidence with its dated limitations; unused story intro is not counted as tour reading.",
+      "whyHere": "Record the new evidence and substantive F4/W3 retention review in the existing weekly draft PR. Preserve all earlier records, translations, classifications, conditions and graph structure; update only the five node, one edge and three evidence clocks justified above.",
+      "primary": [
+        {
+          "source": "metr-fixed-task-uplift",
+          "locator": "Full research note and appendices",
+          "support": "Pilot comparison and instruction-following limits support the scoped additions."
+        },
+        {
+          "source": "aisi-rd-automation-primer",
+          "locator": "Full primer",
+          "support": "Conditional bottlenecks and proposed oversight, not a new acceleration measurement."
+        }
+      ]
+    }
+  },
+  "entries": {
+    "source:metr-fixed-task-uplift": {
+      "hash": "60187b03bcc0dc59ebad28f1fff780ff25605c31596c40ac16ba3810e2b5a5de",
+      "assessment": "pilot"
+    },
+    "source:aisi-rd-automation-primer": {
+      "hash": "340965cfa4b4aa18f6d59bc84f6b4b2a053029d4f2f2a0f313de90dd48f0aa71",
+      "assessment": "development"
+    },
+    "research:fixed-task-research-uplift": {
+      "hash": "89e0d3d231c6a823def3a732df97972ec82ff465c5a2f09ef502bf574dcf6227",
+      "assessment": "pilot"
+    },
+    "research:research-score-instruction-gap": {
+      "hash": "a7539e00500ba4526595d4dbbe3170421963cd2ecf51aca1cca5910e4a09f709",
+      "assessment": "scoring"
+    },
+    "research:rd-bottlenecks-and-oversight": {
+      "hash": "6190dc88bba3de7a359e36d4481dd0735f99c6a37772738044f00e59f5ec452a",
+      "assessment": "development"
+    },
+    "node:C3a1": {
+      "hash": "70d813efc71d470e690f4885a20639dc79a300c0d3b15f887a8452a3b2371ba2",
+      "assessment": "scoring"
+    },
+    "node:F4": {
+      "hash": "1363e9c08ecf2cebefebc79809f5d1de7f68dca07a291758c73b47e9a3b65020",
+      "assessment": "finance"
+    },
+    "node:R1": {
+      "hash": "a1ce7ea924fbd7d9a1ac85585c06b22e7a53f93abac8b01de68ff2111d82dac0",
+      "assessment": "pilot"
+    },
+    "node:R2": {
+      "hash": "3efab6f5645ce582eaf9482dbf062dec5789a50092e9de2d09106c84675e4c92",
+      "assessment": "development"
+    },
+    "node:W3": {
+      "hash": "8a33b4d97e3518996dad6a9f06ec0f2529029813d89a04bf87dac5df887dd080",
+      "assessment": "adoption"
+    },
+    "edge:R1-R2": {
+      "hash": "346be433bb2a6a7047db763f5fac979ee2e44b003cf77092d697d7e6ab8059c2",
+      "assessment": "development"
+    },
+    "edge:R2-R3": {
+      "hash": "20f40f34c733ef39ea4aa16efbc0f574af8489072be0a6dc1f5271391f8d32e2",
+      "assessment": "development"
+    },
+    "edge:R3-R2": {
+      "hash": "3246def28962d921f30aaf04d83245ede26bb3d7173ffc786f3e041b1b3dc83a",
+      "assessment": "development"
+    },
+    "edge:F1-F3": {
+      "hash": "82cc7d58f11d2a145f8dcfebc958efa35a92b1c229a5209fffc142e1b198edc2",
+      "assessment": "finance"
+    },
+    "edge:W3-W5": {
+      "hash": "9cba3da89c7f77eae92dab8188e07bed178ebad6f3ac7f18640f827c6a4e9b7c",
+      "assessment": "adoption"
+    },
+    "edge:W4-W3": {
+      "hash": "1d2cc1e3af282d4e68e071073e4999f54bfa750ddf7730b0570ba315f7ec8d0c",
+      "assessment": "adoption"
+    },
+    "edge:W3-W7": {
+      "hash": "81ac5d0495f5902fecbdd2a923ff3f0d5b5420ba34c642b93b79e8b087ab231d",
+      "assessment": "adoption"
+    },
+    "edge:W3-W9": {
+      "hash": "5d71c8b434504df308a55616856757b9fd5615aae67726976c5d1217fb37a545",
+      "assessment": "adoption"
+    },
+    "graph:acceleration": {
+      "hash": "41bc64e957e3c1d90340c978de12eb98ee75ba945c11021d33f7d8873ec74402",
+      "assessment": "development"
+    },
+    "graph:evaluation": {
+      "hash": "f3c547e3e538add22d123a23205e7a2644777b090bc813464596a32dcd4a1eaa",
+      "assessment": "scoring"
+    },
+    "graph:work": {
+      "hash": "be9050523aa5217508e76bfa9e402b34da47a0f2c85399ef6318894298d43490",
+      "assessment": "adoption"
+    },
+    "graph:money": {
+      "hash": "8257db88a8a4be2ec8a24b295ded3c368bf81358a12b26eec73356a121d45299",
+      "assessment": "finance"
+    },
+    "graph:finance-conditions": {
+      "hash": "d099f0707bdad187275c418d21dd0379da17f3f2da2ee262fc6b962538bf17e3",
+      "assessment": "finance"
+    },
+    "graph:research-cycle": {
+      "hash": "a8faad6c17a94d925555a3f212097cb7b60ab6d6fc1f01fa0adda244cab534aa",
+      "assessment": "development"
+    },
+    "route:acceleration": {
+      "hash": "f5c38e1c82b7c129d09b9389e3f9e6f9775514a0674757d5670e5ac8a9e6681f",
+      "assessment": "development"
+    },
+    "route:work": {
+      "hash": "de9efaeb4db4caa3b604ff8b31642927ec2b9704956fe14b1d7359db979dffca",
+      "assessment": "adoption"
+    },
+    "route:money": {
+      "hash": "eec84e6bd1dbd9908e88b10eec5d8bd67afce9a80df208475ef14cf39fff60eb",
+      "assessment": "finance"
+    },
+    "current:money": {
+      "hash": "808cf964939f1b2f3e0ad47cd81c168b2eeafd468251e4ee676e8b60c15ac323",
+      "assessment": "finance"
+    },
+    "evidence:C3a1": {
+      "hash": "f3db3977cfd7f1cbc2c2846f3a4fdca43a27530f942ddc0316658244de5d240d",
+      "assessment": "scoring"
+    },
+    "evidence:R2": {
+      "hash": "227538570144bd5681a20019c37b9c59c6f554bc59cdc76affe6efc3027b33bb",
+      "assessment": "development"
+    },
+    "evidence:W3": {
+      "hash": "34c06542406d31835f45764753f17e682b8e499c55251c8e2c33cf39cd24ada1",
+      "assessment": "adoption"
+    },
+    "news:work-survey": {
+      "hash": "73a4b2a03bcc07869731fcc48e416ea765098604c0d1100bded2bc812e5690a1",
+      "assessment": "adoption"
+    },
+    "news:recent-math": {
+      "hash": "2af10c3ea25ffb94545b7aefd82376bd10c6cd3a4b98e4c5fd35494c04156ddc",
+      "assessment": "integration"
+    },
+    "news:research-lab-september": {
+      "hash": "753907aca638f1188ca1a4562f7b4e1f427c819ce25958870a9128b0d6470492",
+      "assessment": "integration"
+    },
+    "news:research-contribution": {
+      "hash": "8d25150a9ae95634e67d5daa6c5048b7c375502bd3292c15696d2bcf435831ed",
+      "assessment": "integration"
+    },
+    "story:acceleration": {
+      "hash": "a085e1f48857b960e90dad00029f646498aaaa8c63145ea75ffbe64184c3a076",
+      "assessment": "development"
+    },
+    "story:work": {
+      "hash": "3722c63b0a9d50de8868f1e31e5574b810511183b99a5f69dc96c8ac96bb4e21",
+      "assessment": "adoption"
+    },
+    "story:money": {
+      "hash": "6f287b3a559960212e46ce223e59003aa64842d5f4c111d7e3a9066995144773",
+      "assessment": "finance"
+    },
+    "metadata:map": {
+      "hash": "57586e71c4b76101fb5540581e56247c1edd61068af4474f9b1596cfa1896f85",
+      "assessment": "integration"
+    },
+    "history:changes": {
+      "hash": "b99137db85a91137e84fad7b8b46970efb88086e4d4e2fc0cba9c973d8acdab1",
+      "assessment": "integration"
+    },
+    "inventory:current": {
+      "hash": "40d26e4c95e228098b862910af52bbd4c3ebe061bb6e9e933a8d34c2ac9de09c",
+      "assessment": "integration"
+    }
+  }
+}
