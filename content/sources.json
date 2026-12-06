@@ -2221,5 +2221,23 @@
     "checked": "2026-12-05",
     "period": "12月2日公表。8月に書いた社内レビューからの抜粋。対象のリスク報告の基準日は7月15日で、対応状況は公開用に追記された。",
     "primary": "Daniel Ziegler・Evan Hubingerによる社内の反対意見と、会社の対応説明。外部の独立評価や、未掲載部分まで代表する標本ではない。"
+  },
+  "frontier-cryptography-statement": {
+    "title": "Anthropic / OpenAI — Joint statement on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "published": "2026-12-05",
+    "date": "2026-12-05",
+    "checked": "2026-12-06",
+    "period": "12月5日公表。発見は直近数か月の未公開モデルの試験中とし、正確な時期や手法は非公開。",
+    "primary": "発見した両社の共同声明。モデル名、実験条件、成功率や独立追試は公表していない。"
+  },
+  "nsa-cryptography-transition": {
+    "title": "NSA — Immediate transition to post-quantum cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "published": "2026-12-02",
+    "date": "2026-12-02",
+    "checked": "2026-12-06",
+    "period": "12月2日公表。AI企業からの発見の報告と、以前からの量子計算への懸念を受けた移行の助言。",
+    "primary": "NSAの原発表。国家安全保障システムの所有・運用者と供給者への助言で、防御効果の比較実験ではない。"
   }
 }

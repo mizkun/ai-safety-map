@@ -3358,5 +3358,29 @@
     "method": "社内の試験記録や監視の前提を読み、反対意見を整理。公開できる一部の論点を選び、会社の対応状況を別に記載した。",
     "result": "回避の成功が一部の課題に偏るため、平均の低さを各操作の検出保証に使えないと指摘。採点AIを使う学習が監視回避も教える可能性を挙げるが、その原因は未確定。",
     "limitation": "新しい実験や独立追試ではない。会社は監視・封じ込めとMythos 5.2の評価を改善したと説明している。重大被害の全工程を隠せることも、現在の監視が一律に失敗することも示さない。"
+  },
+  "cryptographic-discovery-boundaries": {
+    "source": "frontier-cryptography-statement",
+    "type": "observation",
+    "title": "暗号の弱点の発見と、実際の攻撃能力を分ける",
+    "kind": "開発元による発見の報告",
+    "locator": "Joint statement, paragraphs 1–6",
+    "evaluator": "AnthropicとOpenAI",
+    "setting": "直近数か月に行った未公開モデルの試験。モデル名、権限、試行数、人の支援量は非公開。",
+    "method": "両社が別々に発見し、米国政府へ報告した経緯を説明。再現に必要な方法は公表していない。",
+    "result": "一部の暗号の数学的な弱点を報告。両社はNISTの耐量子暗号の標準に影響せず、公衆への差し迫った脅威ではないと説明する。",
+    "limitation": "独立に再現できる評価報告ではない。現実の侵入、情報窃取、被害や、公開モデルでも実行できることは示していない。"
+  },
+  "cryptography-migration-readiness": {
+    "source": "nsa-cryptography-transition",
+    "type": "argument",
+    "title": "暗号の切り替えを勧めることと、防御が届くことを分ける",
+    "kind": "政府による防御上の助言",
+    "locator": "NSA press release: What should organizations do now?; Next Steps",
+    "evaluator": "米国NSA",
+    "setting": "国家安全保障システムの移行。特定のAIモデルや被害率を比較する試験ではない。",
+    "method": "依存する暗号の把握、更新しにくい機器の優先、調達と移行計画の見直しを勧告。",
+    "result": "耐量子暗号への移行を急ぐよう求め、機器内部の署名や信頼の基盤は、購入後の更新が難しい場合があると指摘。",
+    "limitation": "助言の公表は、移行の完了や被害低減の実証ではない。対象、導入状況、残る弱点を別に確認する必要がある。"
   }
 }

@@ -31,7 +31,9 @@
     "gao-ai-planning-audit",
     "gemini-neon-safety",
     "ncsc-astra-defensive-response",
-    "anthropic-midterms-2026"
+    "anthropic-midterms-2026",
+    "nsa-cryptography-transition",
+    "frontier-cryptography-statement"
   ],
   "questions": [],
   "related": [],
@@ -40,7 +42,7 @@
     "実害だけでなく、防御と封じ込めが働いた例も報告されたか。"
   ],
   "review": {
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-06",
     "intervalDays": 30,
     "reason": "経路を支える前提、反論、防壁の有効性に変化がないか確認するため。"
   },
@@ -74,7 +76,8 @@
     "neon-patch-validation",
     "neon-adaptive-injection",
     "ncsc-capability-response-gap",
-    "midterms-response-limits"
+    "midterms-response-limits",
+    "cryptography-migration-readiness"
   ],
   "shortTitle": "防止・封じ込めが追いつかない"
 }
