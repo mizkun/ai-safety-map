@@ -1,5 +1,27 @@
 [
   {
+    "id": "metrics-recovery-and-escalation-20261207",
+    "date": "2026-12-07",
+    "nodes": [
+      "R0",
+      "W1",
+      "I1b",
+      "S3"
+    ],
+    "sources": [
+      "metr-capability-metric-discrepancy",
+      "secondchance-recovery",
+      "certified-action-integrity",
+      "sipri-escalation-2026"
+    ],
+    "kind": "根拠の追加",
+    "title": "能力の尺度、誤りからの回復、取引の検証、対立の条件を補足",
+    "summary": "指標の違いを考える分析、作業完了と修復の比較、支払い前の検証、核危機のシナリオ討議を追加しました。",
+    "before": "能力、仕事の自動化、取引の委任、対立の拡大について、既存の評価や観測、シナリオを中心に説明していました。",
+    "after": "測定上の仮説、評価側の修復支援、信頼できる記録への依存、専門家の討議という条件を加えました。状態の分類は維持しています。",
+    "reason": "能力の指標と実務上の信頼性、対策の試験と実際の効果、シナリオと現実の行動を混同しないため。"
+  },
+  {
     "id": "cryptography-disclosure-20261206",
     "date": "2026-12-06",
     "nodes": [

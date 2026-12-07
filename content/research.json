@@ -3382,5 +3382,53 @@
     "method": "依存する暗号の把握、更新しにくい機器の優先、調達と移行計画の見直しを勧告。",
     "result": "耐量子暗号への移行を急ぐよう求め、機器内部の署名や信頼の基盤は、購入後の更新が難しい場合があると指摘。",
     "limitation": "助言の公表は、移行の完了や被害低減の実証ではない。対象、導入状況、残る弱点を別に確認する必要がある。"
+  },
+  "capability-metric-reconciliation": {
+    "source": "metr-capability-metric-discrepancy",
+    "type": "model",
+    "title": "能力の伸びが、測る尺度によって違って見える理由",
+    "kind": "過去の指標を使った探索的なモデル化",
+    "locator": "Possible reconciliation; fitting and held-out models; limitations",
+    "evaluator": "METR / Megan Kinniment, Manish Shetty, Brian Goodrich",
+    "setting": "15のOpenAIモデルについて、予測誤差と複数の能力試験を比較。Anthropicのモデルも補助的に検討する。",
+    "method": "1トークン内の予測の良さと、複数トークンを使う推論を分ける仮説を立てる。平均の出力トークン数を粗い代用として、能力指標への当てはまりを調べる。",
+    "result": "予測誤差の急な改善と、複合課題の能力指標の伸びの違いを説明し得る。どの指標を見るかで、同じモデルの進歩の見え方が変わる。",
+    "limitation": "相関を使った仮説で、予測誤差が下がった原因の特定ではない。トークン数は推論の質を測らず、データの少なさや指標同士の相関もある。将来の加速を否定する結果でもない。"
+  },
+  "recovery-versus-completion": {
+    "source": "secondchance-recovery",
+    "type": "evaluation",
+    "title": "作業の完了と、途中の誤りからの回復を分けて測る",
+    "kind": "失敗後の状態をそろえた模擬環境での評価",
+    "locator": "Sections 3–5; Appendices B–D and G",
+    "evaluator": "Atahan Dokme, Adar Avsian, Larry Heck / Georgia Tech",
+    "setting": "顧客対応、道具の呼び出し、アプリ操作の模擬環境。10の公開重みモデルとGPT-5.4 mini、GPT-6.1-solを評価するが、後者2つはAppWorldを含まない。",
+    "method": "選んだ129の失敗後の状態から再開し、無支援、誤りの通知、場所の特定、修復手順の提示を比較。誤りの修正、他の状態の保全、作業の完了を別に採点する。",
+    "result": "作業に成功しても、先の誤りが残る例があった。修復手順は修正を助けるが、依頼を終え、必要な説明や他の条件まで満たすとは限らない。",
+    "limitation": "修復手順は評価側が与える。選んだ失敗からの再開であり、通常利用の失敗率ではない。環境・モデルの範囲と採点が異なり、意味の評価には自動判定も使う。実業務全体の代替や実際の決済を測っていない。"
+  },
+  "structured-action-certification": {
+    "source": "certified-action-integrity",
+    "type": "evaluation",
+    "title": "支払いの前に、AIとは別の仕組みで値と許可を確かめる",
+    "kind": "構造を定めた操作の検証手法と模擬試験",
+    "locator": "Sections 2–6; Tables 1–4; limitations",
+    "evaluator": "Anmol Pandey, Aditya Jain, Liang Chen, Carsten Maple, Christo Panchev",
+    "setting": "Claude Opus 4.8、GPT-5.5、Gemini 3.1 Pro、Gemini 3.5 Flash、Claude Haiku 4.5を各80回、模擬請求書の支払いで評価。実際の送金ではない。",
+    "method": "許された操作・宛先・金額上限を先に固定し、各資料を分離して読む。同じ出所の写しを独立した証拠に数えず、値の照合と信頼できる記録で操作を検証する。",
+    "result": "1つの資料が改変された試験で、無検証の方式は不正な操作を許す例があったが、提案手法では観測されなかった。根拠が不足すれば実行を見送る。",
+    "limitation": "出所の認証、信頼する記録、改変可能な範囲などの前提がある。実モデルに適応する攻撃を尽くした試験ではなく、契約・配送・紛争処理を含む商取引全体の安全性は示さない。"
+  },
+  "escalation-context-and-communication": {
+    "source": "sipri-escalation-2026",
+    "type": "argument",
+    "title": "AIの性能だけでなく、相手の解釈と意思疎通を見る",
+    "kind": "専門家によるシナリオ討議と対策の検討",
+    "locator": "Chapters 4–6; Appendix A, design and limitations",
+    "evaluator": "SIPRI / Vladislav Chernavskikh, Jules Palayer",
+    "setting": "2025年と2026年の2回の討議。専門家が政治・軍事上の判断を担う役として、軍事AIを概念的に検討した。AIモデルや出力を実際に操作していない。",
+    "method": "複数の仮想状況を、少人数の討議と全体の議論で検討。対抗チーム、正式な勝敗判定、実際の危機の時間制約は設けていない。",
+    "result": "AIが既存の不確かさや脅威認識を増幅し得ると整理する。連絡経路、別の情報源での確認、人間の判断、軍備管理を組み合わせる対策を提案する。",
+    "limitation": "想定や参加者の専門分野に左右される専門家の判断。実際の危機での行動、戦争の確率、対策の効果を測ったものではない。"
   }
 }

@@ -4,7 +4,8 @@
   "explanation": "S3.md",
   "sources": [
     "sipri",
-    "wargames"
+    "wargames",
+    "sipri-escalation-2026"
   ],
   "questions": [],
   "related": [],
@@ -12,7 +13,7 @@
     "escalation"
   ],
   "review": {
-    "checkedAt": "2026-11-09",
+    "checkedAt": "2026-12-07",
     "intervalDays": 30,
     "reason": "経路を支える前提、反論、防壁の有効性に変化がないか確認するため。"
   },
@@ -22,7 +23,8 @@
   "status": "hypothesis",
   "research": [
     "military",
-    "wargames"
+    "wargames",
+    "escalation-context-and-communication"
   ],
   "shortTitle": "反応の連鎖で対立が拡大"
 }

@@ -2239,5 +2239,41 @@
     "checked": "2026-12-06",
     "period": "12月2日公表。AI企業からの発見の報告と、以前からの量子計算への懸念を受けた移行の助言。",
     "primary": "NSAの原発表。国家安全保障システムの所有・運用者と供給者への助言で、防御効果の比較実験ではない。"
+  },
+  "metr-capability-metric-discrepancy": {
+    "title": "METR — A possible reconciliation of capability trend-break discrepancies",
+    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+    "published": "2026-12-05",
+    "date": "2026-12-05",
+    "checked": "2026-12-07",
+    "period": "12月5日公表。過去のモデルの予測誤差、出力トークン数、能力指標を比較する分析。各測定の実施日は明示されていない。",
+    "primary": "METRの研究者による探索的な原分析。通常の研究記事より点検が少ない研究ノートで、組織としての統一見解とは限らない。"
+  },
+  "secondchance-recovery": {
+    "title": "Dokme, Avsian & Heck — SecondChance: Benchmarking Reliable Error Recovery in AI Agents",
+    "url": "https://arxiv.org/abs/2611.31586",
+    "published": "2026-11-23",
+    "date": "2026-11-23",
+    "checked": "2026-12-07",
+    "period": "arXiv v1を11月23日UTCに公開。実験日は未記載。3つの模擬環境の129の失敗後の状態から、12モデルを条件別に再開する。環境ごとに対象モデルは異なる。",
+    "primary": "Georgia Techの研究者による原評価のプレプリント。査読・独立追試は今回確認できていない。"
+  },
+  "certified-action-integrity": {
+    "title": "Pandey et al. — Certified Multi-Source Integrity for Structured Agent Actions",
+    "url": "https://proceedings.mlr.press/v348/pandey26a.html",
+    "published": "2026-09-30",
+    "date": "2026-09-30",
+    "checked": "2026-12-07",
+    "period": "PMLR 348は9月30日刊行。実験日は未記載。5モデルによる模擬支払いと、モデルを使わない攻撃条件の検討を区別する。",
+    "primary": "UK AI Conference 2026の会議録に掲載された原研究。著者の評価であり、実際の決済サービスでの効果や独立追試ではない。"
+  },
+  "sipri-escalation-2026": {
+    "title": "SIPRI — Reducing the Risk of Nuclear Escalation in the Age of Military Artificial Intelligence",
+    "url": "https://www.sipri.org/publications/2026/other-publications/reducing-risk-nuclear-escalation-age-military-artificial-intelligence",
+    "published": "2026-12",
+    "date": "2026-12",
+    "checked": "2026-12-07",
+    "period": "2026年12月公表。2025年のストックホルムと2026年6月のソウルでの専門家討議を含む。前者の月は付録で9月、謝辞で8月と不一致がある。",
+    "primary": "Vladislav ChernavskikhとJules Palayerによる原シナリオ分析。専門家の討議で、AIモデルの実験や実戦の観測ではない。"
   }
 }

@@ -198,7 +198,7 @@
         "external-service-boundary"
       ],
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -428,7 +428,7 @@
         "finance-autonomy-2026"
       ],
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -441,7 +441,7 @@
         "eve-market-replay"
       ],
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -453,7 +453,7 @@
         "vend"
       ],
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -464,10 +464,11 @@
       "research": [
         "payments",
         "vend",
-        "agent-book-exchange"
+        "agent-book-exchange",
+        "structured-action-certification"
       ],
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -481,7 +482,7 @@
         "threat-bio-sep26"
       ],
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "報告された利用・試験と、カードの条件全体の成立を分けて見直すため。"
       }
@@ -495,7 +496,7 @@
         "physical-software-eval-sep26"
       ],
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "報告された利用・試験と、カードの条件全体の成立を分けて見直すため。"
       }
@@ -526,10 +527,11 @@
         "horizon",
         "ordinary-progress",
         "metr-th2-horizons",
-        "pretraining-capability-gap"
+        "pretraining-capability-gap",
+        "capability-metric-reconciliation"
       ],
       "review": {
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -604,10 +606,11 @@
         "horizon",
         "formalization",
         "jobs-exposure",
-        "employment-workflow-observation"
+        "employment-workflow-observation",
+        "recovery-versus-completion"
       ],
       "review": {
-        "checkedAt": "2026-11-30",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
