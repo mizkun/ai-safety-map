@@ -722,10 +722,10 @@
   "anthropic-cvd-dashboard": {
     "url": "https://red.anthropic.com/2026/cvd/",
     "published": null,
-    "date": "2026-11-02",
-    "checked": "2026-11-04",
+    "date": "2026-12-05",
+    "checked": "2026-12-08",
     "title": "Anthropic — 脆弱性の発見・報告・修正を追う公開集計",
-    "period": "2026年11月2日19:30 UTC更新。初期表示の発見期間は2025年11月1日〜2026年11月2日。重複と取り下げを除く訂正を含む。初回公表日は未確認。",
+    "period": "2026年12月5日01:38 UTC更新を12月8日に確認。初期表示の発見期間は2025年11月1日〜2026年12月5日。記録の訂正と振り分け直しを含む。初回公表日は未確認。",
     "primary": "Anthropicによる累積集計。一部の候補は外部のセキュリティ企業が確認するが、全件の独立検証や被害減少の比較ではない。"
   },
   "aisi-monitor-stress-tests": {
@@ -1524,9 +1524,9 @@
     "title": "Anthropic — About the public CVD dashboard",
     "url": "https://red.anthropic.com/2026/cvd/about/",
     "published": null,
-    "date": "2026-11-02",
-    "checked": "2026-11-04",
-    "period": "11月2日の集計訂正を含む方法説明。初回公表日と訂正作業の実施期間は未記載。",
+    "date": "2026-12-05",
+    "checked": "2026-12-08",
+    "period": "12月5日の集計訂正と台帳表示の変更を含む方法説明を12月8日に確認。初回公表日と訂正作業の実施期間は未記載。",
     "primary": "集計を公開するAnthropic自身の方法・変更記録。第三者の再集計ではない。"
   },
   "openai-linux-kernel-pipeline": {
@@ -2275,5 +2275,14 @@
     "checked": "2026-12-07",
     "period": "2026年12月公表。2025年のストックホルムと2026年6月のソウルでの専門家討議を含む。前者の月は付録で9月、謝辞で8月と不一致がある。",
     "primary": "Vladislav ChernavskikhとJules Palayerによる原シナリオ分析。専門家の討議で、AIモデルの実験や実戦の観測ではない。"
+  },
+  "anthropic-social-science-rct": {
+    "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+    "published": "2026-12-07",
+    "date": "2026-12-07",
+    "checked": "2026-12-08",
+    "title": "Lyttelton・Massenkoff・Wilmers — 社会科学者へのコーディングAI提供試験",
+    "period": "12月7日公表のワーキングペーパー。2〜3月に募集・基準調査、3月26日から利用枠を提供。追跡調査は7月10〜24日と9月29日〜10月26日。",
+    "primary": "著者らによる無作為化試験の原論文と付録。Anthropic所属の著者を含み、同社が利用枠を提供。査読と独立した追試は未確認。"
   }
 }

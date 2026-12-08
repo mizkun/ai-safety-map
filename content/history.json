@@ -1,5 +1,25 @@
 [
   {
+    "id": "research-output-and-patch-accounting-20261208",
+    "date": "2026-12-08",
+    "nodes": [
+      "R1",
+      "W3",
+      "M3"
+    ],
+    "sources": [
+      "anthropic-social-science-rct",
+      "anthropic-cvd-dashboard",
+      "anthropic-cvd-methodology"
+    ],
+    "kind": "根拠の追加と更新",
+    "title": "研究の着手と完成、脆弱性の報告と修正を分けて更新",
+    "summary": "社会科学者へのAI利用枠提供試験を追加し、脆弱性の修正公開と集計訂正を反映しました。",
+    "before": "研究支援と企業での導入は既存の事例・評価・聞き取りを中心に説明し、脆弱性の集計は11月2日時点を記載していました。",
+    "after": "新しい研究の着手は増えたが原稿の公開・投稿には明確な増加がない試験を補足し、12月5日の報告5,279件・修正公開1,424件と訂正理由へ更新しました。",
+    "reason": "利用や着手の増加を完成した成果と同一視せず、集計の変化や修正公開を実害の増減と取り違えないため。"
+  },
+  {
     "id": "metrics-recovery-and-escalation-20261207",
     "date": "2026-12-07",
     "nodes": [

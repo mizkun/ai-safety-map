@@ -557,7 +557,7 @@
         "rd-bottlenecks-and-oversight"
       ],
       "review": {
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-08",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -638,10 +638,11 @@
         "robotics",
         "expectations-not-outcomes",
         "women-entrepreneurs-adoption",
-        "business-adoption-reorganization"
+        "business-adoption-reorganization",
+        "coding-agent-field-trial"
       ],
       "review": {
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-08",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
