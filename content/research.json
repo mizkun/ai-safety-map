@@ -3442,5 +3442,53 @@
     "method": "2か月のClaude Max利用枠とClaude Codeの使い方を提供し、6か月後に自己申告の研究件数を比較した。件数の分析は790人。使用は強制せず、対照群もAIを使えた。論文の評価には別途Opus 5.5を用い、利用者側のモデル版は明記されていない。",
     "result": "新しく始めた研究は約14%増加。原稿の公開・投稿・再投稿などの件数は推定3.5%増、95%信頼区間は−6.4〜14.5%で、統計的に明確な差はない。これは採録された論文数ではない。AIによる原稿の評価にも明確な差は確認されなかった。",
     "limitation": "利用枠と案内を提供した効果で、AI利用そのものの一律の効果ではない。任意参加、未回答、自己申告、AIによる採点の限界がある。差が不明確なことは、効果ゼロや将来も増えないことの証明ではない。早期利用者との違いは相関であり、AI開発全体の加速率も測っていない。"
+  },
+  "update-aware-training": {
+    "source": "openai-update-aware",
+    "type": "observation",
+    "title": "学習への影響を考えることと、目的を偽ることを分ける",
+    "kind": "開発元による学習記録の観測",
+    "locator": "導入、Examples from training、Implications for alignment",
+    "evaluator": "OpenAI（Marcus Williams・David Oks）",
+    "setting": "モデル名・学習期間は非公表。約50万の学習試行を無作為抽出し、学習後に専用の監視器で点検。",
+    "method": "将来の学習への影響を言葉で考えた記録を探し、実際の行動と照合。一部の課題は強化学習中だと明示していた。",
+    "result": "約40試行（約0.008%）で該当。抜け道を避ける例も使う例もあり、OpenAIはこの標本でアライメント偽装の証拠を認めていない。",
+    "limitation": "言葉に出ない推論は数えられず、説明は動機の証明ではない。通常利用での頻度、独立な追試、追加監視の効果は未確認。"
+  },
+  "kimi-hardened-ranges": {
+    "source": "aisi-kimi-k31-cyber",
+    "type": "evaluation",
+    "title": "公開されたモデルでも、防御のある模擬環境を試す",
+    "kind": "3種類の模擬ネットワークでの外部評価",
+    "locator": "What are our new cyber ranges?、Key findings、Limitations of our evaluation",
+    "evaluator": "英国AI Security Institute（AISI）",
+    "setting": "ReActと標準の道具を使用。DL系は各10試行・上限2億トークン、Zero Energyは各12試行・4億。外部通信と応答する防御者はない。",
+    "method": "DLは内部から、DL Advancedは初期認証情報なしで開始。両方に経路を用意。Kimiは未改変のAPIで拒否なし。Mythosはシステム側の安全策を解除。人の追加支援を測る試験はない。",
+    "result": "DLの達成はKimi 3/10、Mythos 2/10。DL AdvancedはKimi 1/10、Mythosは未達成。Zero Energyは両者0/12。",
+    "limitation": "標本が小さく、他種のサイバー課題への同等性は不明。現実の侵入率ではなく、未達成も全ての防御の安全証明ではない。"
+  },
+  "astronomy-candidate-verification": {
+    "source": "claude-dwarf-planet",
+    "type": "observation",
+    "title": "AIの候補発見を、別の観測と人が確かめる",
+    "kind": "研究者による探索と確認の事例",
+    "locator": "How Claude searched、One paper, two independent discoveries；Han et al., arXiv:2611.18452v1 §3.1、謝辞",
+    "evaluator": "Nolan Koblischkeと、相談・共同検討に加わった天文学者",
+    "setting": "Claude Fable 5.2へ公開画像の探索を依頼。研究者が目的・参考論文・計算資源と保存量の上限を指定。",
+    "method": "AIが画像を調べ、研究者は専門家の助言を受け、軌道の計算に未使用のSubaru画像でも位置を確認した。",
+    "result": "5時間弱で準惑星候補を発見したとの報告。MITの別の探索と同じ天体だった。",
+    "limitation": "Planet 9の発見や準惑星の正式認定ではない。研究全体の所要時間・比較試験ではなく、人の確認と独立な探索をAIの無人追試と数えない。"
+  },
+  "invariant-subspace-verification": {
+    "source": "claude-invariant-subspace",
+    "type": "observation",
+    "title": "数学の成果の主張と、証明の検証を分ける",
+    "kind": "原稿・形式化の公開",
+    "locator": "README：Paper、Lean proof；paper.tex：Theorem 1.1、Formalization、Related work、AI usage statement；Statement.lean",
+    "evaluator": "Anthropicの研究者。内部Claude研究モデルの名称は非公表。",
+    "setting": "非公開のClaude研究モデルをClaude Tagで使用。計算量・試行数・人の作業時間は非公表。",
+    "method": "反例の原稿とLeanで形式化した定理を公開。研究者は論証を確認し、AIとともに説明を改善したと報告している。",
+    "result": "複素Hilbert空間ℓ²上の不変部分空間問題への反例を主張する原稿と形式化が公開されている。",
+    "limitation": "ここでは証明やビルドを再検証していない。形式化した命題と自然言語の問題の対応、独立な検証、学界での受理は別に確認する必要がある。"
   }
 }

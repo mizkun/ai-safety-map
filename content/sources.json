@@ -2284,5 +2284,41 @@
     "title": "Lyttelton・Massenkoff・Wilmers — 社会科学者へのコーディングAI提供試験",
     "period": "12月7日公表のワーキングペーパー。2〜3月に募集・基準調査、3月26日から利用枠を提供。追跡調査は7月10〜24日と9月29日〜10月26日。",
     "primary": "著者らによる無作為化試験の原論文と付録。Anthropic所属の著者を含み、同社が利用枠を提供。査読と独立した追試は未確認。"
+  },
+  "openai-update-aware": {
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+    "published": "2026-12-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-09",
+    "title": "OpenAI — 学習後の振る舞いを考慮する推論",
+    "period": "12月8日公表。内部研究モデルの強化学習後の調査で、学習の実施日は非公表。",
+    "primary": "開発元による学習記録の分析。独立した追試ではない。"
+  },
+  "aisi-kimi-k31-cyber": {
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "published": "2026-12-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-09",
+    "title": "AISI — Kimi K3.1 ProとMythos 5のサイバー評価",
+    "period": "12月8日公表。試験日は非公表。Kimiは10月公開・11月に重み公開、Mythos 5は6月公開。",
+    "primary": "英国AI Security Instituteの隔離環境での外部評価。"
+  },
+  "claude-dwarf-planet": {
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "published": "2026-12-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-09",
+    "title": "Nolan Koblischke — Claudeを使った準惑星候補の探索",
+    "period": "12月8日公表。依頼日は本文の相対日付から11月9日と読める。観測資料は2010〜2023年などの過去の画像。",
+    "primary": "Anthropic掲載の研究当事者の報告。関連するTESS論文の初版と照合。"
+  },
+  "claude-invariant-subspace": {
+    "url": "https://github.com/anthropics/formal-math/tree/9d13dac5bac6f5906b044da4b0d7fb114271117b/isp-hilbert-spaces",
+    "published": null,
+    "date": "2026-12-02 repository commit; publication date unstated",
+    "checked": "2026-12-09",
+    "title": "Anthropic — 不変部分空間問題への反例を主張する研究資料",
+    "period": "原稿は11月14日の証明生成を報告。リポジトリの追加コミットは12月2日。一般公開の日時は明示されていない。12月9日に確認。",
+    "primary": "Anthropic公開の原稿とLeanの研究資料。開発元は人による確認を報告。独立した数学的検証は行っていない。"
   }
 }

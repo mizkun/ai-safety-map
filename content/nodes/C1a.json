@@ -3,7 +3,8 @@
   "title": "人間が欲しい結果と、評価の数字が食い違う",
   "explanation": "C1a.md",
   "sources": [
-    "specification"
+    "specification",
+    "openai-update-aware"
   ],
   "questions": [],
   "related": [],
@@ -12,7 +13,7 @@
     "reward-hacking"
   ],
   "review": {
-    "checkedAt": "2026-09-10",
+    "checkedAt": "2026-12-09",
     "intervalDays": 90,
     "reason": "主に概念や条件の定義。関連する新証拠があれば期限前でも見直す。"
   },
@@ -22,7 +23,8 @@
   ],
   "status": "limited",
   "research": [
-    "specification"
+    "specification",
+    "update-aware-training"
   ],
   "shortTitle": "評価と目的のズレ"
 }

@@ -1,5 +1,26 @@
 [
   {
+    "id": "training-cyber-research-boundaries-20261209",
+    "date": "2026-12-09",
+    "nodes": [
+      "C1a",
+      "M2c1",
+      "R1"
+    ],
+    "sources": [
+      "openai-update-aware",
+      "aisi-kimi-k31-cyber",
+      "claude-dwarf-planet",
+      "claude-invariant-subspace"
+    ],
+    "kind": "根拠の追加と再点検",
+    "title": "学習中の推論、サイバー評価、研究成果の確認を分けて追加",
+    "summary": "新しい一次資料を補足し、期限に達した31項目と28の矢印を実質的に再点検しました。",
+    "before": "既存の目的と評価のずれ、サイバー能力、研究支援の説明には、今回の新しい報告が含まれていませんでした。",
+    "after": "学習への影響を考える推論、Kimiの模擬環境評価、天体候補の確認、数学の原稿と形式化の公開を、それぞれの限界付きで補足しました。",
+    "reason": "言葉にした推論、限定した課題の成功、成果の主張を、意図や実害、研究全体の加速へ広げて読まないため。"
+  },
+  {
     "id": "research-output-and-patch-accounting-20261208",
     "date": "2026-12-08",
     "nodes": [

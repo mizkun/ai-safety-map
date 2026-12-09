@@ -131,7 +131,7 @@
         "finance-risk"
       ],
       "review": {
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-09",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -171,7 +171,7 @@
         "specification"
       ],
       "review": {
-        "checkedAt": "2026-09-11",
+        "checkedAt": "2026-12-09",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -183,7 +183,7 @@
         "generalization"
       ],
       "review": {
-        "checkedAt": "2026-09-11",
+        "checkedAt": "2026-12-09",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -414,7 +414,7 @@
         "gradual"
       ],
       "review": {
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-09",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -594,7 +594,7 @@
         "wargames"
       ],
       "review": {
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-09",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -625,7 +625,7 @@
         "robotics25-factory-pilot"
       ],
       "review": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-09",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -672,7 +672,7 @@
         "pretraining-acceleration-interpretations"
       ],
       "review": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-09",
         "intervalDays": 7,
         "reason": "限定した反復実験と、開発全体の持続的な加速を区別して点検するため。"
       }
