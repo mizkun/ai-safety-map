@@ -12,7 +12,11 @@
     "census-adoption",
     "robotics-2",
     "imf-distribution",
-    "econ-scenarios"
+    "econ-scenarios",
+    "anthropic-expectations-october",
+    "ilo-women-genai-adoption",
+    "anthropic-working-with-ai",
+    "anthropic-social-science-rct"
   ],
   "questions": [],
   "related": [],
@@ -20,7 +24,7 @@
     "補助金や人の隠れた作業を含めた総費用と、導入の範囲を見る。"
   ],
   "review": {
-    "checkedAt": "2026-09-24",
+    "checkedAt": "2026-12-08",
     "intervalDays": 7,
     "reason": "能力、実運用、経済制度、反証を分けて継続確認するため。"
   },
@@ -29,7 +33,11 @@
     "adoption",
     "robotics",
     "distribution",
-    "econ-scenarios"
+    "econ-scenarios",
+    "expectations-not-outcomes",
+    "women-entrepreneurs-adoption",
+    "business-adoption-reorganization",
+    "coding-agent-field-trial"
   ],
   "shortTitle": "生活を支える生産に広く導入"
 }

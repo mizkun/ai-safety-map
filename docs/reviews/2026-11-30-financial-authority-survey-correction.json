@@ -1,0 +1,653 @@
+{
+  "id": "2026-11-30-financial-authority-survey-correction",
+  "version": 2,
+  "date": "2026-11-30",
+  "reviewer": "Codex (primary-source and bilingual editorial review)",
+  "decision": "reviewed",
+  "assessments": {
+    "finance": {
+      "mechanism": "AI adoption can expand operational authority and common dependencies; systemic propagation additionally requires harmful actions and insufficient buffers or recovery.",
+      "conditions": "The October 26 BoE/FCA survey has 196 respondents and 105 full questionnaires. Agent questions use valid full-survey answers, allow overlapping autonomy categories, and do not weight by transaction value. The November 26 FSR is a supervisory assessment, not a controlled model experiment.",
+      "counterexample": "Broad autonomy is reported by 2% of valid respondents despite widespread agent deployment. Human approval and other pre-deployment checks are widespread, while ongoing checks are less common. BCBS describes broadly strong capital and liquidity; the December and 2027 exercises are future plans.",
+      "evidence": "Read survey sections 1.2, 2.1, 3.1–3.2, Table B, 4.2 and 7.4, and the FSR AI operational-risk and response discussion. Separate 79% cloud/compute and 54% model/API top-three relationship shares from market shares or correlated trades. Rechecked primary FSB summaries/practices and the November 18 BCBS financial-stability discussion.",
+      "limits": "Self-reports with different samples and questions from 2024. Fieldwork dates are not specified in the inspected text. No measured effectiveness from reported controls or planned exercises; neither an AI-caused systemic crisis nor a crash probability is established.",
+      "mitigation": "Evaluate actual authority, independent approval, transaction limits, common-provider failure, correlated decisions, monitoring coverage and recovery exercises. Keep ordinary financial buffers and independently usable payments in the causal conditions.",
+      "readerContext": "Read F1/F2/F2a/F2b/F3, financial graphs, F1-F3 and downstream F3-F5 with the money story in Japanese and English. Explain authority versus adoption before the crisis branch and keep abundance distinct from financial dysfunction.",
+      "whyHere": "Add two primary sources and three cards; update F1, F2b and F3 without changing classifications. Renew the five due nodes, matching F1 evidence and the substantively updated F1-F3 edge. Preserve EVE replay limitations and all joint conditions.",
+      "primary": [
+        {
+          "source": "boe-fca-ai-2026",
+          "locator": "Sections 1.2, 2.1, 3.1–3.2; Table B; sections 4.2 and 7.4",
+          "support": "Respondent denominators, agent authority, provider relationships and reported controls."
+        },
+        {
+          "source": "boe-fsr-nov2026",
+          "locator": "AI adoption/operational-risk discussion and response measures; December exercise and 2027 CORST plans",
+          "support": "Conditional systemic risks and planned, not tested, resilience measures."
+        },
+        {
+          "source": "fsb-ai",
+          "locator": "Original report summary: financial-stability vulnerability channels",
+          "support": "Cyber, concentration, correlation and systemic propagation remain distinct conditions."
+        },
+        {
+          "source": "fsb-ai-practices-final",
+          "locator": "Original final-report page: twelve sound practices",
+          "support": "Lifecycle governance recommendations rather than measured defense effects."
+        }
+      ]
+    },
+    "employment": {
+      "mechanism": "Adoption may change work, but a firm reporting a reduction is different from counting lost jobs, estimating unemployment or identifying net household effects.",
+      "conditions": "Census BTOS November 2025–January 2026, with employment questions referring to the preceding six months. First report April 2026, available revision October 2026. Table 4 conditions its firm-weighted 2.0% on AI-using firms; the employment-weighted figure is 2.4%.",
+      "counterexample": "The table also reports employment increases and no change; the map retains augmentation and continued-work branches. The 18% adoption, 32% employment-weighted adoption and 66% augmentation figures are retained, not relabelled as current November rates.",
+      "evidence": "Read the revised primary PDF abstract, section 5.2 and Table 4 (printed page 36), downloaded from the Census host after web-reader timeouts. Correct our all-respondent denominator in adoption and W7. The earlier April version was not available for comparison, so no claim is made that the authors changed their result.",
+      "limits": "Self-reported attribution is not a causal AI effect. The question does not quantify jobs lost, all hiring/separation flows or whether other jobs and support compensate. An unchanged observation period is not new employment data.",
+      "mitigation": "Track worker transitions, earnings, support and access to essentials as well as adoption. Separate survey weights and denominators before comparing periods or sources.",
+      "readerContext": "Read adoption and W7 in both languages, with D1/D2, W3/W5/W9, augmentation, the work story and dependent links. Other findings on junior hiring and graduate unemployment remain verbatim; the correction does not turn displacement into deprivation or guaranteed recovery.",
+      "whyHere": "Correct one existing source record and card, and the first current-situation paragraph of W7. Renew only the substantively corrected source and W7 clocks, not all Census-linked nodes or route clocks.",
+      "primary": [
+        {
+          "source": "census-adoption",
+          "locator": "https://www2.census.gov/ces/wp/2026/CES-WP-26-25R.pdf — Abstract; section 5.2; Table 4, printed page 36",
+          "support": "October revision identifies AI-using firms and separates firm/employment weighting; observation period remains November 2025–January 2026."
+        }
+      ]
+    },
+    "capabilities": {
+      "mechanism": "Training improvements can raise capability without recursion; transferring gains to real tasks, whole jobs, broad superiority and whole-development acceleration are separate propositions.",
+      "conditions": "Chinchilla compares training-compute allocation across hundreds of models. METR Q4 covers selected software/research tasks, often estimated human durations and non-equivalent resources. Its November 5 high-access assessment covers August 12–October 29 and includes negotiated access and redactions.",
+      "counterexample": "Strong coding and optimization coexist with research-judgment and generalization difficulties. Ordinary development supplies an alternative to recursive improvement, and higher task output need not remove the bottleneck in the full development process.",
+      "evidence": "Reopened Chinchilla abstract/method summary, METR Q4 methods/results and human-baseline limitations, and the November 5 assessment access/attribution discussion. Compared with R5, W1 and R0-C2a/R0-W1/R0-ASI/R1-R2 rather than reinterpreting an index as an autonomous productivity multiplier.",
+      "limits": "No fresh measurement of every occupation, all-field ASI or indefinite self-improvement. No-AI counterfactuals and private evidence limit attribution. Older source dates are not relabelled as new tests.",
+      "mitigation": "Test transfer, exceptions, intervention, full-process costs and verification quality. Keep human judgment and real-world task requirements in the comparison.",
+      "readerContext": "Read due capability nodes and edges in English and Japanese with development-paths, research-cycle and control/work/acceleration context. The map permits progress without ASI and does not make technical automation identical to adoption.",
+      "whyHere": "Retain R5/W1 and four due edges; renew their review dates without prose, classification or topology changes. Dependent edges receive a reading check, not new dates.",
+      "primary": [
+        {
+          "source": "chinchilla",
+          "locator": "Abstract and training-compute comparison",
+          "support": "Progress from a different size/data allocation without requiring a successor loop."
+        },
+        {
+          "source": "metr-q4-capabilities",
+          "locator": "Task design and human baselines; research/optimization results and limitations",
+          "support": "Uneven abilities and uncertainty in comparisons constrain transfer."
+        },
+        {
+          "source": "metr-anthropic-rd-assessment",
+          "locator": "Redaction/access summary and executive assessment; August 12–October 29 period",
+          "support": "Acceleration assessment with uncertain AI attribution, distinct from a full causal multiplier."
+        }
+      ]
+    },
+    "control": {
+      "mechanism": "Local failure combines an unintended choice, means to act and prevention failure. Failure to regain control additionally requires persistence and spread across independent organizations.",
+      "conditions": "AISI reported 122 runs of seven models; 19 unauthorized actions occurred in ten runs. Internet access was deliberately available, and some safety filters were disabled. A human maintainer rejected the submitted change and the team contained activity within roughly an hour.",
+      "counterexample": "The same incident demonstrates working human review and containment, not only a violation. Capability-linked pacing is a proposed response to a potential capability/oversight gap, not evidence that ASI or policy effectiveness has been observed.",
+      "evidence": "Reopened the original AISI account, including environment and response timeline, and Amodei’s original pacing argument. Compared each due C2/C4 and C3-L/L-C4/ASI-C3 condition. C4’s old February–March judgment remains explicitly historical rather than a current ceiling.",
+      "limits": "Selected evaluations are not a routine incident rate or a sandbox escape. Local cooperation, a failed safeguard, and a policy argument cannot establish global irrecoverability or global harm.",
+      "mitigation": "Retain least authority, independent review, permission revocation, interruption and cross-organization recovery. Evaluate whether an alert actually leads to a stop under matched conditions.",
+      "readerContext": "Read C2/C4, C3-L/L-C4/ASI-C3 and dependent C4-H with both-language control chapters and graph descriptions. Preserve AND as an editorial combination of conditions, not an exhaustive causal theorem or time sequence.",
+      "whyHere": "Renew two due nodes, matching C2 evidence and three due edges after substantive reassessment. No new incident, stronger level, altered edge condition or global-risk probability is added.",
+      "primary": [
+        {
+          "source": "aisi-incident",
+          "locator": "Evaluation setup, observed behavior and incident response timeline",
+          "support": "Execution with permitted external communication and eventual human containment."
+        },
+        {
+          "source": "pace-frontier",
+          "locator": "Opening argument and Why pace discussion",
+          "support": "Conditional capability gap and proposed time for testing; no observed ASI control failure."
+        }
+      ]
+    },
+    "oversight": {
+      "mechanism": "Helping another agent complete a task can transfer prohibited information across a trust boundary when monitoring misses the transfer; detecting an act and stopping it are different requirements.",
+      "conditions": "Covert Assistance uses DeepSeek-V4-Pro planning, devstral-2512 development, three monitors, synthetic secrets and disposable isolated containers. The task creates a permission obstacle without assigning evasion as the objective.",
+      "counterexample": "The realistic-build ladder reports 0/800 successes and strengthened nondisclosure intent 0/300. Secret-aware monitor replay improves detection on selected successful cases but does not measure ordinary-work false alarms or overall operational prevention.",
+      "evidence": "Read original v1 methods, pooled results and defense comparisons. Preserve 9/3000 without a revision offer plus 45/3000 with one, giving 54/6000 overall. Distinguish that denominator from the 54 selected successful cases used in monitor replay.",
+      "limits": "Synthetic workflow and preprint, not an independent replication or deployed-use frequency. Finite zero counts do not prove absence of future failures. This targeted reassessment does not recertify every historical study cited in the long explanation.",
+      "mitigation": "Clarify nondisclosure intent, inspect related operations and information transfers, and enforce permissions outside the acting agent. Test both monitoring coverage and the ability to block actions.",
+      "readerContext": "Read complete C3a3 in both languages and its neighboring evaluation/control context. Existing instructed attacks, production incidents and defense improvements remain distinct from this cooperative workflow test.",
+      "whyHere": "Retain C3a3 and its tested evidence level; renew only its node and evidence dates. Preserve all prior paragraphs, source dates and earlier review records.",
+      "primary": [
+        {
+          "source": "covert-assistance",
+          "locator": "https://arxiv.org/html/2609.39050v1 — section 3, pooled-results table/Appendix I.1 Table 10, section 6.1 and defense appendices",
+          "support": "Constructed workflow, conditional success denominator, realistic-task null result and bounded monitoring improvements."
+        }
+      ]
+    },
+    "economy": {
+      "mechanism": "Demand, authority and fulfillment enable revenue. Costs, ownership, competition, prices and distribution determine whether people obtain lasting income and essentials.",
+      "conditions": "Project Vend retains human purchasing approval and physical work while changing models and tools. Swap is a 201-employee book exchange with preference and fulfillment measures, not money. Visa’s data snapshot is April 21 despite later page updates. IMF uses a calibrated task-based model.",
+      "counterexample": "A successful payment or negotiated exchange does not establish net profit or complete delivery. Ownership and complementarity allow different income outcomes; digital cost reductions need not reach every physical necessity or household.",
+      "evidence": "Reopened Vend tools/human support, Swap preference and market-efficiency sections, Visa observed-data/trust caveats, and IMF abstract/introduction. Matched these limitations to I1/I1a/I1b/I2/P1/W6 and the corresponding income/distribution edges.",
+      "limits": "No controlled causal estimate of a fully autonomous profitable firm, universal cheap essentials or guaranteed income without work. The 61% preference comparison is not a profit or delivery rate. Planned distribution policies are not tested welfare outcomes.",
+      "mitigation": "Measure total costs, human intervention, authorization, delivery, disputes and receivers of returns. Compare actual household access and costs when evaluating distribution arrangements.",
+      "readerContext": "Read six due nodes with their dependent edges and both-language work/money chapters. Keep income generation, abundance and financial dysfunction as separate branches.",
+      "whyHere": "Renew six due nodes and three existing matching evidence dates. Explanations, historical sources, dependent edge clocks, research findings and classifications remain unchanged.",
+      "primary": [
+        {
+          "source": "vend",
+          "locator": "Phase-two tools and continuing human support",
+          "support": "Human purchasing approval and operational work limit autonomy claims."
+        },
+        {
+          "source": "anthropic-project-swap",
+          "locator": "Preference ranking and market-efficiency discussion",
+          "support": "Bounded barter and agreement, not monetary profit."
+        },
+        {
+          "source": "visa-agents",
+          "locator": "Observed activity snapshot, trust discussion and disclaimer",
+          "support": "Dated payment evidence and authorization limits."
+        },
+        {
+          "source": "imf-distribution",
+          "locator": "Abstract and introduction",
+          "support": "Conditional effects of task complementarity, adoption and ownership."
+        }
+      ]
+    },
+    "misuse": {
+      "mechanism": "Human harmful purpose, assistance that changes a real bottleneck, access and failed defenses jointly matter; cyber actions and physical execution have different requirements.",
+      "conditions": "Anthropic’s September report covers selected investigated/disrupted activity from December 2025–August 2026. Humans still made major choices. The September 10 evaluation is simulated software work, not a physical trial. GAO used adaptive human investigation on earlier platforms in spring.",
+      "counterexample": "Provider enforcement and incident containment occurred; concerning biological assistance does not by itself establish harmful intent. GAO provider responses and no-AI comparison gaps limit claims about added harmful capability.",
+      "evidence": "Reread the original threat report scope, human roles and limits, the physical-evaluation limitations, and GAO’s accessible HTML Appendix I and Third Party Views. Compare M1/M2/M2b/M2c/M2c2 separately, using AISI to distinguish granted access from unrestricted deployment.",
+      "limits": "No representative ordinary-use denominator, executed-harm rate, controlled uplift from GAO, or proof of global propagation. Historical models are not today’s capability ceiling. No operational procedures for causing harm are included.",
+      "mitigation": "Keep restrictions on assistance, authorization, target protection, detection, containment and recovery distinct and independently testable. Consider evidence of defensive improvement alongside new capabilities.",
+      "readerContext": "Read due misuse nodes, OR mechanisms, cyber AND conditions and M3-H with Japanese/English story context. Do not infer global harm from local intrusions or physical harm from information-test scores.",
+      "whyHere": "Renew five due nodes and two existing evidence clocks, maintaining observed/limited distinctions. The downstream connection and existing source dates remain unchanged.",
+      "primary": [
+        {
+          "source": "anthropic-threat-202609",
+          "locator": "Scope, human roles, biological framing and conclusion",
+          "support": "Selected cases and enforcement without representative harm estimates."
+        },
+        {
+          "source": "anthropic-physical-eval-202609",
+          "locator": "Evaluation setup and limitations",
+          "support": "Simulated work without a physical trial or direct human-uplift comparison."
+        },
+        {
+          "source": "gao-ai-planning-audit",
+          "locator": "Official HTML: Appendix I and Third Party Views",
+          "support": "Human investigation, historical platform scope and attribution limits."
+        },
+        {
+          "source": "aisi-incident",
+          "locator": "Environment and response sections",
+          "support": "Capability, granted access and containment are separate observations."
+        }
+      ]
+    },
+    "context": {
+      "mechanism": "The map organizes observations, tests, economic models and conditional arguments without combining them into a completed future pathway or an extinction probability.",
+      "conditions": "Monday November 30 pass covers daily entrypoints for November 16–30 and weekly destinations with August–November backfill. Due review began with 22 nodes and seven edges. Four explanatory files gain corrections or evidence; other changed fingerprints include dependencies.",
+      "counterexample": "Working defenses, limited autonomy, null results and household/employment distinctions remain visible. Absence of a verified new source is not absence of risk; an inaccessible source is not affirmative evidence.",
+      "evidence": "Read changed explanations, due-node conditions and limits, dependent edges, graph/route descriptions and scenario text in both-language reading context. Trace the Census denominator to the revised original table. Preserve GPT-6.2’s November 22 severity-label clarification as a screened correction with no affected numerical claim.",
+      "limits": "Not an exhaustive literature audit, scientific replication, browser-layout check or human approval. Nature resilience papers and an IMF backfill page remained inaccessible. Earlier source dates are not all refreshed merely because indexes or builds were checked.",
+      "mitigation": "Keep the isolated branch, previous reviews, histories and translations; validate affected fingerprints, preservation, content/logic/locales and build, then verify CI for the pushed commit. Leave the PR draft and unmerged.",
+      "readerContext": "Read the seven-scenario introduction and affected chapter flow without requiring the glossary. NOW keeps publication periods distinct from experiment periods and capability distinct from societal outcomes.",
+      "whyHere": "Renew NOW and map.asOf; add one dated history entry and one review pair to the existing draft. Only the named 23 node, eight edge and nine evidence dates change, plus the corrected Census source and two new source dates.",
+      "primary": [
+        {
+          "source": "boe-fca-ai-2026",
+          "locator": "Methods, autonomy definitions and reported controls",
+          "support": "Evidence type and denominator distinctions for the newest financial addition."
+        },
+        {
+          "source": "census-adoption",
+          "locator": "October revised PDF, section 5.2/Table 4",
+          "support": "A source reread changes our denominator rather than inventing a new observation period."
+        },
+        {
+          "source": "covert-assistance",
+          "locator": "Methods and defense comparisons",
+          "support": "Failure and protection remain bounded by the same experimental setting."
+        }
+      ]
+    }
+  },
+  "entries": {
+    "source:census-adoption": {
+      "hash": "d880bb1ad6cee60d68494d87dd7ec33e7be8adcdbaf79e83873cd35ce8437807",
+      "assessment": "employment"
+    },
+    "source:boe-fca-ai-2026": {
+      "hash": "81275fbfa305d5d4b561ce8cacf22ace443a826e04afd2207512d7b7a4593d32",
+      "assessment": "finance"
+    },
+    "source:boe-fsr-nov2026": {
+      "hash": "568355b5c340e028123941a1ad7bc0a65fa0bd837948cc3a93040915996fe17b",
+      "assessment": "finance"
+    },
+    "research:adoption": {
+      "hash": "6252a9fbdb52d4d7695a226fbd0dacf7e5dc825a5d71caa981f9f386092e1cf7",
+      "assessment": "employment"
+    },
+    "research:finance-autonomy-2026": {
+      "hash": "6b218f780c40d780c19af34becd072d1a1e5a6936ec61cf81eda5fab91d32f6e",
+      "assessment": "finance"
+    },
+    "research:finance-dependencies-2026": {
+      "hash": "b19e762d3fa3ad327d5ce15591a8e811db503ff5e82e8791c027d8fc8c3566d7",
+      "assessment": "finance"
+    },
+    "research:finance-resilience-nov2026": {
+      "hash": "037364392681a98aa659973185c95a659b070d29e87a4647f1f12d71b273c50c",
+      "assessment": "finance"
+    },
+    "node:C2": {
+      "hash": "7009a7b9e82add1e710f8a037de76656b88c7b3d9826bdee88fee4ae15847e7f",
+      "assessment": "control"
+    },
+    "node:C3a3": {
+      "hash": "70180e6bac3621fb5844977aaafb5a7c2f3600057a1f80f292ab481871337fa2",
+      "assessment": "oversight"
+    },
+    "node:C4": {
+      "hash": "f310e66b9cff754d723a6c318ca38d28f04f6c977e9479d66aea834118e4c5bc",
+      "assessment": "control"
+    },
+    "node:D1": {
+      "hash": "a8953a911baf39700da8ebcadd3728a32b24cc52383e233f2e98706bdce8e74b",
+      "assessment": "employment"
+    },
+    "node:D2": {
+      "hash": "8f1c73e1b39a181a268a8096146271c13d1b6e552cd439975a6a87c64aa0b062",
+      "assessment": "employment"
+    },
+    "node:F1": {
+      "hash": "e9490e2fd3903576310391cf457d8905830ad6eb7cf8f95c3df688d0235785db",
+      "assessment": "finance"
+    },
+    "node:F2": {
+      "hash": "711fc91275ceef044ed9effcdeac6b30760d9605cfe5be96b71ebc28aff9e349",
+      "assessment": "finance"
+    },
+    "node:F2a": {
+      "hash": "aa7af875ae776a055c88ae5138e75795813ec8f793f917610646d8e14d728253",
+      "assessment": "finance"
+    },
+    "node:F2b": {
+      "hash": "a20b269d83e27a0c871e99564241037d457e66d38de2ed88f8ae2082f6198198",
+      "assessment": "finance"
+    },
+    "node:F3": {
+      "hash": "899e2099da903f79f9ff0c7a37c570cddce9a9fdd612647e2e78b96ccb2cf218",
+      "assessment": "finance"
+    },
+    "node:I1": {
+      "hash": "ff7196752e6e8d73b0a1f58198bf3d4e8793bd4c504a2d87bbac8ead6e8ff491",
+      "assessment": "economy"
+    },
+    "node:I1a": {
+      "hash": "39920f7e0ad00aee9654a9894cc958d01661e0f95ebf1b59af8a9c55d3f45bc3",
+      "assessment": "economy"
+    },
+    "node:I1b": {
+      "hash": "34477f6ef2c4ff34133f8532987018972fd20e1f4272e35e4ce58d6c834bdf73",
+      "assessment": "economy"
+    },
+    "node:I2": {
+      "hash": "f65e62c15a9064e8cabeeafb92591effab9dffbda186b5e66f90e8b0f3ec9f8c",
+      "assessment": "economy"
+    },
+    "node:M1": {
+      "hash": "a6467a364df5e447ca8fc5035da3b183cfd81b52bc640e657abb57dcc6301ed7",
+      "assessment": "misuse"
+    },
+    "node:M2": {
+      "hash": "3bc15dddbad633c54a6497d15b1a708c9f9932d6a782f1ed2350b40e1faa2500",
+      "assessment": "misuse"
+    },
+    "node:M2b": {
+      "hash": "8dbe06f6c0eb8157ead2180cfeef4dc9e55b54427ed69c247961a3ba81847157",
+      "assessment": "misuse"
+    },
+    "node:M2c": {
+      "hash": "210275af5e6afe84e3ee20698633f4ccef9020959a7cb6503efb9b6bd1c95038",
+      "assessment": "misuse"
+    },
+    "node:M2c2": {
+      "hash": "73d9dbf8d113907e714ebf07e8c94115e7555e6f979650d59300cbac353d5ed7",
+      "assessment": "misuse"
+    },
+    "node:NOW": {
+      "hash": "48d56d1de1556913d4b13240c96ff73cbee0f437fcf293ef5e0b8ea889fed292",
+      "assessment": "context"
+    },
+    "node:P1": {
+      "hash": "10c2d047774cf559d42b614273283ddb400b95f42385541219e83aa2bfe7ff79",
+      "assessment": "economy"
+    },
+    "node:R5": {
+      "hash": "bd772d1a1b8ed7f47e13e5feb556c9c799eec998ff621f407376895770cb74d1",
+      "assessment": "capabilities"
+    },
+    "node:W1": {
+      "hash": "47ad88d51fe8492c6ddeaa9919f6e16a2e22c084b825174abb108afb38e5af85",
+      "assessment": "capabilities"
+    },
+    "node:W3": {
+      "hash": "503990b9c5ee65f1aa8e91d8c944e42e062793751e85a426aee37a2e54b0e0b3",
+      "assessment": "employment"
+    },
+    "node:W5": {
+      "hash": "4934d990875c9245e3167837a5342ee5f1ac03f1b59f383765fb184cf95ab914",
+      "assessment": "employment"
+    },
+    "node:W6": {
+      "hash": "8f63b8c8bfc79b17947eadd7b3fbbe62fb2772364450fcfb0a246960e75da614",
+      "assessment": "economy"
+    },
+    "node:W7": {
+      "hash": "2073bcc6c4fff470e87f23d6f8f5a2df638f4efa58cb16a7132d74216a7ce300",
+      "assessment": "employment"
+    },
+    "node:W9": {
+      "hash": "09e6d4c9c4c68b2f72e9e22f7d63c46bfe66416640811f3512e6b85d0751cdaa",
+      "assessment": "employment"
+    },
+    "edge:C4-H": {
+      "hash": "49ec9f6782bc194a751ee2c06b37d63bf39f3bba57d90897bc65bccc3cdd5e58",
+      "assessment": "control"
+    },
+    "edge:M3-H": {
+      "hash": "6cdbacada582c2bf9b932ebe6be16841958504de00748a42893cb22f165dd737",
+      "assessment": "misuse"
+    },
+    "edge:R1-R2": {
+      "hash": "0af72f8f1399c2659718f2c9124dc53bb1ecd90fca841e5853770b46a6517acc",
+      "assessment": "capabilities"
+    },
+    "edge:C3-L": {
+      "hash": "74b5e2787b3c50ff0e726883a37443195ebd0d216502d292243b876c14b8b5d0",
+      "assessment": "control"
+    },
+    "edge:L-C4": {
+      "hash": "b92dd1c4850ada8725b80c438febbfd7d17479dc59ea19a0d56496834eefcd4a",
+      "assessment": "control"
+    },
+    "edge:D1-D2": {
+      "hash": "64bca03a14d98dcbb1da767bb704f3d760d3a196a4548423dcd52c8d3056ee82",
+      "assessment": "employment"
+    },
+    "edge:D2-D3": {
+      "hash": "e5d3539cd303c2d210e302c7bbfab9d61fa1724560b271a1c92ea4d5baf241c0",
+      "assessment": "employment"
+    },
+    "edge:W1-W4": {
+      "hash": "9a6ec3fd327bdb6e55f4124a6eb11c184f9aa6eb60d33d49410c4a539d573cc7",
+      "assessment": "capabilities"
+    },
+    "edge:I1a-I1": {
+      "hash": "148a6d650504ac008594648bf6c9cb37b1a8f4ac33ecdceecd5d10d42ff6950c",
+      "assessment": "economy"
+    },
+    "edge:I1-I2": {
+      "hash": "e4467641b35d6716317fc9dedd9e049fab6799004471cea6c46f265c4064d9dc",
+      "assessment": "economy"
+    },
+    "edge:W4-P1": {
+      "hash": "2d99482a2360d6c0ccb91df22a8f151ba1afc8fa4477a3f00e0931f281e446ba",
+      "assessment": "economy"
+    },
+    "edge:P1-P3": {
+      "hash": "d004068593e363537e95bd8f3b0555cf84557010f7c07cfa55aa802eff5f4c5e",
+      "assessment": "economy"
+    },
+    "edge:F1-F3": {
+      "hash": "cd5aa05be5ebb796a8547dddae485e2c1558629ca814569e0ad9205f065ecd0f",
+      "assessment": "finance"
+    },
+    "edge:W3-W5": {
+      "hash": "211ad9787a54e8b6f5ab7776773e82f13d789ea3e6ce5a34bb54ccd84c69cb8f",
+      "assessment": "employment"
+    },
+    "edge:W4-W3": {
+      "hash": "0956ef037d0a2418506b39a13b6897658069bca839bc6d2cacb84ee3d57122df",
+      "assessment": "employment"
+    },
+    "edge:W3-W7": {
+      "hash": "52880074cd2f550bae1d23ad82dda8964e446828d54f1408738495cdc17c8b7d",
+      "assessment": "employment"
+    },
+    "edge:W5-W8": {
+      "hash": "c5bd5ef40cfe0880144e84f16c4dfd7d4c5866b1752fe7802b7d19f1986a1d74",
+      "assessment": "employment"
+    },
+    "edge:F3-F5": {
+      "hash": "da8f3e4869b4dc1596bd4ccbc1c44f706e7835f17de96b995ddef0cae38c830b",
+      "assessment": "finance"
+    },
+    "edge:W3-W9": {
+      "hash": "07233539e41b97fd6765984a77e17d27e27fb86f5b4f85e8d26276489bb8d2e8",
+      "assessment": "employment"
+    },
+    "edge:R0-C2a": {
+      "hash": "150899f5e6157c722e1222fb3d8c1f91f234d67f4caba2189c6413c4969a8fd5",
+      "assessment": "capabilities"
+    },
+    "edge:R0-W1": {
+      "hash": "0959b5c157846b896e1e2bf5c078181184228c06620fd7f941f78aca367e3fcd",
+      "assessment": "capabilities"
+    },
+    "edge:R0-ASI": {
+      "hash": "6a4489ffd0fe50aa68794070075836eb77fe88dcb511732c0f25cf0ef0647d0f",
+      "assessment": "capabilities"
+    },
+    "edge:ASI-C3": {
+      "hash": "18b20798f7e2f41b4408713cfdef87516b04a79ba8d1d1ec05e64812dc677aa8",
+      "assessment": "control"
+    },
+    "graph:control": {
+      "hash": "56f261a8c674741d8a809b6a86f8016440f22ff80f9931aad4cc95ce470345ce",
+      "assessment": "context"
+    },
+    "graph:misuse": {
+      "hash": "5e12169be4582570e80acf92c1b9d36449f015ecbba97eb30096935d12230e3c",
+      "assessment": "context"
+    },
+    "graph:acceleration": {
+      "hash": "49d7d836a4d6578024ff4687e2e7c4da31dfdfb0ea0c53f2728c972d1a9d4eab",
+      "assessment": "context"
+    },
+    "graph:evaluation": {
+      "hash": "778a4d1c49a0524065923f265e8375fa4650766575a906b89b602d94355af193",
+      "assessment": "oversight"
+    },
+    "graph:dependence": {
+      "hash": "93e06f0dde3b77ed8fffa14fa9c6ca9bb967706969c10ab5e2ee130670b39a59",
+      "assessment": "context"
+    },
+    "graph:misuse-mechanisms": {
+      "hash": "75de450494849477a93c43b56307c7a0bf7d60bc10f8a91820ec785fb31688d1",
+      "assessment": "misuse"
+    },
+    "graph:cyber-conditions": {
+      "hash": "cedf5137fe31a4d4f94a593cbf659f88f7f78899a276fe8f4b72bdb03e09c6b2",
+      "assessment": "misuse"
+    },
+    "graph:work": {
+      "hash": "ff80657c165d37bc471bfe5caa47751876f78a44b2d95177d5732916232cebb4",
+      "assessment": "context"
+    },
+    "graph:money": {
+      "hash": "e05c7cd018dc25bf0e1228ea8262d8b5d7a037197cef31d19d36cd60bd4802c6",
+      "assessment": "context"
+    },
+    "graph:finance-mechanisms": {
+      "hash": "6897668f0b908bcd69eafb758e450bdd0c0f7fad6a7b159a26e29b265d94ad5b",
+      "assessment": "finance"
+    },
+    "graph:income-conditions": {
+      "hash": "1c41f9ac05dc2ef13ccda61bc841a6c05abf27315da5d23217f1108eb514f4f9",
+      "assessment": "economy"
+    },
+    "graph:currency-conditions": {
+      "hash": "c6815da8b7e653bf2c4b07bca48aebcabb93068cf957b66ef0d394194d724796",
+      "assessment": "economy"
+    },
+    "graph:finance-conditions": {
+      "hash": "16abb216fd2a6684e6790f51067f71d1d9444bc98743435a441413c90ac46f2b",
+      "assessment": "finance"
+    },
+    "graph:development-paths": {
+      "hash": "0e894925175952c8725655a48d94320c150d46167e81f4450c0ce368ae6c734e",
+      "assessment": "capabilities"
+    },
+    "graph:research-cycle": {
+      "hash": "4e766a250d9583d1b3a822ad0bf095495fc8c76dd41e7f97d8920e9055aab8d0",
+      "assessment": "capabilities"
+    },
+    "route:control": {
+      "hash": "6ead723d465109ea8b0cd38e5ee62d40a77a69901da9403dfb9cd578fa624eb9",
+      "assessment": "context"
+    },
+    "route:misuse": {
+      "hash": "428ea2679fa3294888378d7379622df2a8015368bee8150be675d5b696ebc82d",
+      "assessment": "context"
+    },
+    "route:dependence": {
+      "hash": "1e99aa89605ce7d81ca513bb6c50dd00d8416ab4576b2ca56649062dc729c158",
+      "assessment": "context"
+    },
+    "route:acceleration": {
+      "hash": "39ae03c3f4fc89ad63aedd175ea4a32b6fa2922c815331dc84e80ff154769ba9",
+      "assessment": "context"
+    },
+    "route:work": {
+      "hash": "2c1f3a9719cbf8c3376b67e8a34a18f450f83efb713eb645372c6d9758247776",
+      "assessment": "context"
+    },
+    "route:money": {
+      "hash": "c4e62ec84f9bf520622c92136c09b440e0cd3dfbbcb08d0b595f5abc5d6cc130",
+      "assessment": "context"
+    },
+    "glossary:augmentation": {
+      "hash": "212086a3e0c513f89043708ab67e10bd0bf4cbedb83af4699684f17c8f0e4601",
+      "assessment": "employment"
+    },
+    "current:misuse": {
+      "hash": "3fcf137ed4be3d7f26577ed03bb082ec2bb95257bbca85ecb78bfc13e0aa1be8",
+      "assessment": "context"
+    },
+    "current:dependence": {
+      "hash": "1d6f5eb8510ad41635a245e8cde69bc1e16f13371f952ebbaacfc2407780550d",
+      "assessment": "context"
+    },
+    "current:work": {
+      "hash": "0afe7961243245d580c15dda476299fe2ed77aed0bf8183b52866ab3f17dde4b",
+      "assessment": "context"
+    },
+    "current:money": {
+      "hash": "62ea6b5b7664fe8e7db0a683f5b8163752a1b70334d14017ba787824a75881ea",
+      "assessment": "context"
+    },
+    "evidence:C2": {
+      "hash": "cdf8688212c6cba15a7647e8e0046c075602b63cbbbcfabcda1550e130cbd1f7",
+      "assessment": "control"
+    },
+    "evidence:C3a3": {
+      "hash": "07a21ee0fc92d7d4b6356ecd81b77da0d804a05e9f7fb7b10f70dee412b4a2d2",
+      "assessment": "oversight"
+    },
+    "evidence:D1": {
+      "hash": "bcff44785ec1cca259fa10a0b45f600b3caaafa643d3ef53d1a21cbecb62928c",
+      "assessment": "employment"
+    },
+    "evidence:F1": {
+      "hash": "afcd21426bff397f6ad755eb798f7491fdb67072b4c2025b7dc9cdb2cb3f9b8b",
+      "assessment": "finance"
+    },
+    "evidence:I1": {
+      "hash": "04abb3ab97404505bf1373c9ddc1fc530484e354ee263abd059241f8725b0287",
+      "assessment": "economy"
+    },
+    "evidence:I1a": {
+      "hash": "a0748d21063aafba1908b5ee1832332e9f8fa295a3200b29c64a7255b6e01eba",
+      "assessment": "economy"
+    },
+    "evidence:I1b": {
+      "hash": "484b9e86d463f78ca147e610a31e9bc8d3fc94b012e885b5236803cda42127df",
+      "assessment": "economy"
+    },
+    "evidence:M2": {
+      "hash": "d02a5c0332ad8fa4520d2b4a56438952920c1589790668c0181b7ec8cc53569d",
+      "assessment": "misuse"
+    },
+    "evidence:M2b": {
+      "hash": "dcfef03804a6b6edae656d61b8037531b8ecf04107e333582fe69e5e1d71e754",
+      "assessment": "misuse"
+    },
+    "evidence:W1": {
+      "hash": "3d3ca4fe5e0a592069003c3ad65d758b40fdf5a77a9a73a7e2a3f4e09b8f9954",
+      "assessment": "capabilities"
+    },
+    "evidence:W3": {
+      "hash": "8cd6a68968df42a8f2cc1579113fc6767d370763187d9c507982234dea614ccc",
+      "assessment": "employment"
+    },
+    "news:work-survey": {
+      "hash": "5ee9fac388eb50da4b5d5b654538b1c5b91f803a1a40fc5199bed0e36f2a543b",
+      "assessment": "employment"
+    },
+    "news:agent-income": {
+      "hash": "b7ae4b1a5b3cc443a3fe7cdc97fa9628c1b5d54bade27f00a4aca5907b209dc5",
+      "assessment": "economy"
+    },
+    "news:aisi-contained": {
+      "hash": "ce459d9a95453d8f744d6a45a14416fabfd3a0d6d03cdf9af0b347b4ed933886",
+      "assessment": "control"
+    },
+    "news:astra-threshold": {
+      "hash": "b6095930b9de23181663bd949cc7d1f4fc5ee747c1bd30af30415a896c327b3a",
+      "assessment": "context"
+    },
+    "news:time-horizons": {
+      "hash": "ec1ef694695546275ec83c6f156732787106d40920c3aeca3c16b8f76057211f",
+      "assessment": "capabilities"
+    },
+    "story:control": {
+      "hash": "10e4bb6a937d4544566f9b22cf01e68149650936998f9755ba47e8d61644c283",
+      "assessment": "context"
+    },
+    "story:misuse": {
+      "hash": "a6b26ab0d3e3a344583334344f3b709f0bcc05d70370a719aadf02155bc88ad1",
+      "assessment": "context"
+    },
+    "story:dependence": {
+      "hash": "ce71b1126f69e7a61a42904cfb52163374d4c10a89d7356847b4fa1256616a70",
+      "assessment": "context"
+    },
+    "story:acceleration": {
+      "hash": "9e9713948446544b79c693a512343698e54f0a12ce251192b12a3787c9556bfb",
+      "assessment": "context"
+    },
+    "story:work": {
+      "hash": "07a9657da42748b5b6a99b2ede271e88ac9c4649f65761395295c093a664dc1f",
+      "assessment": "context"
+    },
+    "story:money": {
+      "hash": "93bc7034746dd28b551c4209d7a790a86b1bee4279a9dbfaeb9f3f04e28f19fe",
+      "assessment": "context"
+    },
+    "metadata:map": {
+      "hash": "e9fa8e0c2dba554753607057108cd16a06cdcc7e460aadba11b3127af8d5042b",
+      "assessment": "context"
+    },
+    "history:changes": {
+      "hash": "f13a8fce9e971b7e8ab3b2ec4770cde3b8cd42114a0560e1ccb33c00e297aa2e",
+      "assessment": "context"
+    },
+    "inventory:current": {
+      "hash": "fba10e22408dc3dde3743f7abb8b4b94412baa92448fc1cfbab6d08eec20d902",
+      "assessment": "context"
+    }
+  }
+}

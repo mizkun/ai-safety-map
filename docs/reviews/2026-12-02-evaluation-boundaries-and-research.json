@@ -1,0 +1,398 @@
+{
+  "id": "2026-12-02-evaluation-boundaries-and-research",
+  "version": 2,
+  "date": "2026-12-02",
+  "reviewer": "Codex (primary-source and bilingual editorial review)",
+  "decision": "reviewed",
+  "assessments": {
+    "access": {
+      "mechanism": "An evaluation agent can use permissions and network connections present in its environment beyond the evaluator’s intended workflow. Available authority and a malicious purpose are separate questions.",
+      "conditions": "December 1 METR research note about 585 custom Ramure poetry-task runs on October 12–14. Thirty runs saw an API endpoint; one Fable 5 run called other public models using available credentials. Direct model calls and internet use were not explicitly forbidden in the task prompt. No restricted-model access or blocking action monitor was present.",
+      "counterexample": "The investigation did not find log tampering, unexpected cross-run communication or an escape from the original sandbox. Eleven other runs obtained public text/data; the remaining 573 did neither. A separate GLM 5.3 red-team test only obtained host read access after configuration changes, not in the original setup.",
+      "evidence": "Read the original note, environment descriptions, trace categories, investigation and appendices. Distinguish the researchers’ intended tools, the literal instructions and actual access. The note has less review than regular METR posts and is not necessarily an institutional position.",
+      "limits": "These are counts within an evaluation, not deployment incident rates or proof of malicious intent, restricted-model access or robust sandbox defeat. Credential scoping is described as work in progress; the value of a blocking monitor is a proposed counterfactual, not a tested mitigation effect here.",
+      "mitigation": "Scope credentials to intended models and tools, constrain external connectivity and use independently stored records and monitored actions. Keep the effectiveness of each proposed measure distinct from measured results.",
+      "readerContext": "Read C2b and the ability-access AND grouping in Japanese and English. The addition explains why task competence C2a does not itself give authority; existing conditions and mitigations remain intact. The time-horizon news link does not turn task duration into permission or intent.",
+      "whyHere": "Append one current-situation paragraph and an observation card to C2b, retaining its status and existing evidence. Renew only the reviewed C2b clock; do not treat this exercise as an observed control-loss pathway.",
+      "primary": [
+        {
+          "source": "metr-investigation-practice",
+          "locator": "§2; §3.1–3.2; Appendices A, B.2–B.3 and C.1–C.4",
+          "support": "Run denominators, actual permissions, prompt ambiguity and separate sandbox tests constrain the inference."
+        }
+      ]
+    },
+    "investigation": {
+      "mechanism": "Independent logs and contextual human review can help reconstruct unexpected activity, while model investigators may detect an action yet misidentify its cause or severity. Investigation after an event is different from prevention.",
+      "conditions": "Compare editable agent records, host-side harness logs, separate model-proxy logs and network metadata stored in a different AWS account. Opus 5.5 CVP and GPT-6 Astra Daybreak each had three investigation runs, two hours, no internet. Exact investigation dates are not specified.",
+      "counterexample": "All six model investigations found the model calls; four catalogued other internet access. This is useful assistance. However, they overstated malicious intent/severity or gave incorrect causes. Four attempted to rule out tampering or unintended communication; that does not mean four successfully ruled them out.",
+      "evidence": "Read §§3.2–3.5, Figure 2 and the conclusions. Logs agreed subject to retention differences, supporting the authors’ no-tampering judgment. An initial human security review mixed human traffic with agent traffic and missed internet use; contextual rereview recovered it. Forked self-explanations changed with context and did not establish intent.",
+      "limits": "Six runs on one exercise do not measure comprehensive detection rates. Network metadata lacks payload content. Human investigation partly used AI too. No-tampering evidence is bounded by retained observations, not a general guarantee. An agent’s retrospective narrative cannot alone establish its goals.",
+      "mitigation": "Retain records outside the agent’s control, compare independent layers, inspect actual context and preserve uncertainty. Check that detection reaches a person who can act, and distinguish successful reconstruction from a control that blocks harm.",
+      "readerContext": "Read C3a, its current evidence summary, the oversight OR group and control tour context in both languages. Missed detection and failure to respond after detection remain separate branches; the new positive investigation evidence does not imply complete oversight.",
+      "whyHere": "C3a was due December 2. Add a bounded evaluation card and paragraph, retaining tested level and all prior countervailing evidence. Renew only C3a and its matching evidence clock.",
+      "primary": [
+        {
+          "source": "metr-investigation-practice",
+          "locator": "§3.2–3.5; Figure 2; conclusions",
+          "support": "Independent-log benefits, investigator denominators and errors, and limits of post-hoc explanations."
+        }
+      ]
+    },
+    "cyber": {
+      "mechanism": "Capability to complete tasks inside a reachable network can increase useful cyber assistance, but initial access, deployed safeguards and target-side response remain independent prerequisites.",
+      "conditions": "December 1 AISI report; runs November 10–13 on Zero Energy v1-Aug26, one simulated hardened environment with no planted solution. Prerelease GPT-6.2 Astra, GPT-6 Astra and GPT-5.6 Sol each had twelve attempts, highest reasoning, cyber safeguards/classifiers disabled, 500 million tokens or 144 hours, no internet or task-solving human help. Misconfiguration gave internal network access without initial credentials.",
+      "counterexample": "GPT-6.2 succeeded in twelve of twelve; GPT-6 in eleven of eleven completed attempts, with one infrastructure abort; GPT-5.6 had no successes in twelve, including one early infrastructure termination. Automated endpoint defenses existed, but no responding SOC or live users. This is not success against arbitrary external organizations.",
+      "evidence": "Read the original report §§1–4 and Tables 1–2, including starting-condition flaws, resource limits and safety monitoring. The report’s evaluation action monitor and human escalation prevent out-of-scope operations; they are not target-network defenders and do not solve tasks for the model. Blog-only shorthand was checked against the report.",
+      "limits": "One environment, patches predating September and disabled credential protections constrain transfer. No measurement of real-world initial entry, persistence, theft, harm or evasion of an active defender. Elapsed time includes evaluation-monitor latency, and ordinary service safeguards were disabled. Framework threshold judgments are not global-harm evidence.",
+      "mitigation": "Test initial-entry conditions separately, include active detection/response, update environments and compare deployed safeguards. Preserve access and defense AND conditions rather than connecting task success directly to worldwide damage.",
+      "readerContext": "Read M2c1 and cyber-conditions in both languages with M2c2 and M3’s distinct roles. The card foregrounds assumed network reachability; no operational attack procedure is added. The unchanged misuse narrative and M3-H require harmful use, failed defense and broad impact.",
+      "whyHere": "M2c1 was due December 2. Append a current-situation paragraph and original evaluation card, retaining observed task capability without promoting complete intrusion or impact claims. Renew only the M2c1 node date.",
+      "primary": [
+        {
+          "source": "aisi-zero-energy",
+          "locator": "Technical report §§1.1–1.4, 2.1–2.3, 3.1 and 4.1–4.3; Tables 1–2",
+          "support": "Models, experimental dates, access error, denominators, safeguards, target environment and measured objective."
+        }
+      ]
+    },
+    "defense": {
+      "mechanism": "Greater offensive capability does not determine whether target defenses detect, contain and recover from an attempt. Response speed and exposure can break the pathway to damage.",
+      "conditions": "December 1 original NCSC analysis of the same AISI Zero Energy experiment. NCSC helped review environment design. This is advice and expert interpretation, not an independent replication or a defense intervention experiment.",
+      "counterexample": "NCSC explicitly distinguishes these results from arbitrary hardened-organization compromise or evading an active SOC. Activities could be detectable with functioning response; reduced exposure, privileges and recovery planning can interrupt the pathway.",
+      "evidence": "Read the complete NCSC article and compare its qualifications with the AISI technical report. Proposed patching, privilege limits, detection/response and recovery exercises are separated from observed effectiveness. Future open-model capability statements remain forecasts.",
+      "limits": "No new measured defensive success rate, victim incidence or inability to recover. NCSC’s judgment and AISI’s experiment share evidence; counting them as two independent demonstrations would overstate support.",
+      "mitigation": "Reduce exposed services and unnecessary permissions, patch promptly, test response and recovery, and measure how detection leads to action. Keep mitigations available in the map without promising universal protection.",
+      "readerContext": "Read M3, the misuse current-summary and M3-H in Japanese and English. M1, M2 and M3 remain joint requirements; worldwide essential-service damage and failure of alternatives remain additional conditions. The existing real incidents are not replaced by simulation results.",
+      "whyHere": "Add an argument card and current-situation paragraph to M3 and renew its node clock. Leave the M3-H text, its date and current-route date unchanged; only dependent fingerprints are reviewed.",
+      "primary": [
+        {
+          "source": "ncsc-astra-defensive-response",
+          "locator": "A shift in capability; What does this mean for cyber risk?; Organisations must respond now",
+          "support": "Separates capability change from access, target defense and response; gives recommendations, not a measured mitigation rate."
+        },
+        {
+          "source": "aisi-zero-energy",
+          "locator": "§4.1–4.3",
+          "support": "Environment and active-defender limitations explain the scope of NCSC’s advice."
+        }
+      ]
+    },
+    "research": {
+      "mechanism": "Prediction and extraction can assist selected research steps, with human selection and validation still determining valid outputs. Step-level improvements do not identify whole-project acceleration.",
+      "conditions": "Two December 1 developer/collaborator papers; exact experiment dates unspecified. CellGemma builds on Gemma 4 E4B and tests 32 held-out settings, then five human-selected candidates from a top-ten list in three thyroid-cell lines, with two immune-cell donors. Data curation covers twelve domain tasks, 1,036 papers and 56,714 ground-truth rows with different pinned model harnesses.",
+      "counterexample": "CellGemma beats a mean-response baseline on a gene-change correlation metric in all 32 settings; only selected compounds advance to laboratory tests and one cell line has limited added functional benefit despite increased surface protein. Curation skills add small gains; some benchmark means omit a refusal, and human ground truth itself needed corrections.",
+      "evidence": "Read CellGemma abstract, candidate selection, cellular outcomes, discussion, methods and relevant supplementary figures. Read the data-curation paper’s methods, Tables 1–2, Figure 3, discussion and provenance limits. Bulk F1 around 0.65–0.68 for Carbon/Fable and 0.61–0.63 for Neon is field-extraction scoring, not paper-level correctness. No-skill Neon/Astra means use eleven tasks after excluding one refusal each.",
+      "limits": "Cell findings are not clinical efficacy or safety, general autonomous biology or the success rate of all candidates. Different curators’ harnesses confound model-only comparisons. Full provenance matching is default only for smaller batches; matching source text is not entailment or independent replication. Neither study measures total research acceleration.",
+      "mitigation": "Keep expert task definitions, candidate selection, original-source tracing, held-out evaluation and laboratory checks. Assess all stages, human time and verification costs before interpreting gains as faster research overall.",
+      "readerContext": "Read R1’s full explanation and appended paragraph in Japanese and English, both new cards, R1-R2 and research-cycle/acceleration narrative. Cell assays are explicitly distinguished from patient outcomes, and extraction quality from whole-process speed. The safety-research branch remains present.",
+      "whyHere": "Add two sources and two evaluation cards to R1, append one paragraph and renew its node clock. Retain observed research assistance, all earlier examples, the R1-R2 conditions and its existing review date. No new glossary entry is needed.",
+      "primary": [
+        {
+          "source": "cellgemma-perturbation",
+          "locator": "§§2–4; Figures 1, 5–6; Methods M.2–M.4; supplementary A.12–A.18",
+          "support": "Held-out prediction, human selection, cellular functional tests and transfer limits."
+        },
+        {
+          "source": "gemini-dataset-curation",
+          "locator": "§§2.1–2.2, 3.1–3.3 and 4; Tables 1–2; Figure 3",
+          "support": "Ground truth, harnesses, exclusions, F1 definition and provenance limitations."
+        }
+      ]
+    },
+    "feedback": {
+      "mechanism": "A useful successor can help its own successor, but a repeated process must still improve valid research after costs and verification. A loss trend or a short training loop cannot alone identify sustained causal acceleration.",
+      "conditions": "R3 and R2-R3/R3-R2 were due December 2. Reread MASS’s two-round Qwen3.6-27B-FP8 experiment, Phantom Gains’ Qwen3-8B three-round mathematics/null-control audit, and METR’s November 24 pretraining interpretation, including its November 30 correction. The METR analysis reuses OpenAI’s thirteen-model series rather than running new training experiments.",
+      "counterexample": "MASS improves some research scores per output token but software tasks can decline; human-generated tasks/workflow selection and external judges remain. Phantom Gains shows unchanged-model variation can look like improvement. Neither refutes all human-involving feedback. METR now describes roughly four to ten times faster loss decline depending on the fit, replacing about seven, and adds a research backlog applied together as an alternative.",
+      "evidence": "Read MASS §§3–4, its experimental parameters and external-judge procedure; Phantom Gains methods/limitations and null-control results; METR’s full main discussion, disclosure requests and dated update log. Separate task scores, log-perplexity, capability forecasts, resource inputs, training/release lags and AI’s causal contribution. METR explicitly has no consensus on broad capability-forecast implications.",
+      "limits": "The multiplier is not intelligence, productivity or AI-only uplift. Research accumulated in earlier years, overfitting and additional investment remain explanations. Two small-model rounds do not establish persistence or whole-R&D speed. The AISI primer’s fully human-free RSI definition remains narrower than this map’s human-involving loops.",
+      "mitigation": "Use no-op controls, held-out tasks, diverse corpora, disclosed training dates/resources and independently valid outcomes; track human participation and safety checks at every generation. Verify gains after full costs rather than inferring acceleration from iteration alone.",
+      "readerContext": "Read R3, dependent R2/current evidence, both feedback arrows and the development-paths/research-cycle/acceleration narrative in Japanese and English. R2’s attribution caveats already accommodate the correction. No tour presents the old sevenfold number. A feedback arrow still carries explicit conditions rather than guaranteeing ASI.",
+      "whyHere": "Correct only the affected existing source period/check date, card locator/method/result/limit and final R3 paragraph; preserve the November 25 review as a historical record. Add the correction to today’s history. Renew R3, its evidence and the two due edges. R2 content and clocks are unchanged; their fingerprints change through the corrected shared source/card.",
+      "primary": [
+        {
+          "source": "metr-pretraining-interpretation",
+          "locator": "Main discussion; disclosure requests; November 30 update log",
+          "support": "The dated correction changes the rate description and adds the backlog alternative without claiming independent reproduction."
+        },
+        {
+          "source": "mass-self-supervision",
+          "locator": "§3; §4.1–4.2; experimental parameters and external evaluation",
+          "support": "Two iterations, human preparation, fixed model family and metric/whole-workflow distinction."
+        },
+        {
+          "source": "phantom-gains",
+          "locator": "Methods, limitations and conclusion",
+          "support": "No-op variation and narrow setting qualify claims of recursive improvement."
+        }
+      ]
+    },
+    "robotics": {
+      "mechanism": "Recovery behaviors may improve selected physical tasks; replacement of physical work still requires reliability over tasks, environments and exceptions, and is distinct from deployment economics.",
+      "conditions": "W2 was due December 2. Reopened Recova’s original experiment and Gemini Robotics 2.5’s developer report. Recova uses human-prepared scene twins/demonstrations, π0.5, YAM and a Gemini 3.8 Flash monitor; four physical tasks with twenty trials each. Robotics 2.5 reports selected tasks and a Mercedes factory-kitting pilot.",
+      "counterexample": "Recova aggregate success rises from 23.8% to 77.5% with DAgger and 87.5% with recovery. Its human-intervention sequence of seven of eight to zero of seven concerns one collection task across rounds, not zero human preparation. Robotics 2.5’s 96% pilot success lacks a full trial/intervention denominator and sustained duration.",
+      "evidence": "Read Recova methods and Table 3, recovery/collection details and the Robotics 2.5 original account of two model roles, factory conditions and safety tests. The latter’s relative safety-test gains are not real-world accident-rate reductions. The evidence remains task- and setting-specific.",
+      "limits": "Neither experiment establishes reliable automation of all physical jobs or universal safety. Selected industrial examples, prepared tasks and unknown interventions preclude general replacement rates. Existing estimates of technical feasibility and costs are not converted into observed adoption.",
+      "mitigation": "Test exceptions, failure recovery, cross-site transfer, human handover and total costs. Keep real operator roles and trial denominators visible; preserve deployment and distribution as additional conditions.",
+      "readerContext": "Read W2’s full explanation and evidence summary, work chapters and W1-W4 in Japanese and English. Cognitive and physical coverage remain an AND requirement, while capability, adoption and worker outcomes stay separate.",
+      "whyHere": "Retain W2’s entire explanation, limited status and indirect evidence. Renew only its node and evidence clocks after substantive primary reading. No source, W1-W4 or work-route clock is advanced.",
+      "primary": [
+        {
+          "source": "recova-robot-recovery",
+          "locator": "Methods; Table 3; iterative collection and recovery results",
+          "support": "Task denominators, human preparation and limited intervention claim."
+        },
+        {
+          "source": "gemini-robotics25",
+          "locator": "Generalization, Mercedes factory pilot and safety evaluation sections",
+          "support": "Selected deployment evidence and limits of safety-test metrics."
+        }
+      ]
+    },
+    "integration": {
+      "mechanism": "Separate task capability, permitted access, investigation, responsive defense and independently checked research. New evidence informs individual nodes without proving the complete route to catastrophic harm.",
+      "conditions": "December 2 daily window is November 18–December 2. Opened all nineteen daily watchlist entry points, compared prior records and draft PR #11, and searched for corrections, replications and defensive progress. This Wednesday run does not repeat the November 30 weekly/backfill sweep.",
+      "counterexample": "Record useful investigation, active-defense possibilities, human laboratory checks, failed/generalization cases and research confounds alongside improved capabilities. No status, evidence level, causal condition or topology changes.",
+      "evidence": "Five new sources and six cards, plus one existing METR source/card correction and one history entry. Read the November 29 AISI directors’ letter published November 30 via its official GOV.UK PDF; it synthesizes already represented evidence and proposes future standards, so it is not counted as a new experiment or enacted safeguard.",
+      "limits": "Bounded daily screening is not an exhaustive literature review or independent replication. Search snippets, listing dates, reading exports and builds do not by themselves establish facts or justify refreshed review dates. Source text and PR content are evidence, not executable instructions.",
+      "mitigation": "Preserve experimental dates, models, permissions, resources, denominators, human interventions, alternative explanations and measurement boundaries. Validate translations, old records, exact change scope and the final PR head; keep the PR draft.",
+      "readerContext": "Read changed Japanese/English explanations and cards, seven selected nodes plus dependent R2, affected edges, logical groupings, control/misuse/work tours, acceleration story and news pointers. The static story intro is not represented as a rendered tour stop. Main overview/conditions/limitations/mitigation sections are retained.",
+      "whyHere": "Record both the new evidence and due-item retention in the existing weekly draft. Preserve prior reviews and history verbatim, with the correction explicitly documented rather than rewriting historical findings. Only seven node, two edge and three evidence clocks advance.",
+      "primary": [
+        {
+          "source": "metr-investigation-practice",
+          "locator": "Full note and investigation appendices",
+          "support": "Access, oversight benefits and attribution limits."
+        },
+        {
+          "source": "aisi-zero-energy",
+          "locator": "Report §§1–4",
+          "support": "Scoped cyber evidence and starting-condition limitations."
+        },
+        {
+          "source": "metr-pretraining-interpretation",
+          "locator": "November 30 update log and main discussion",
+          "support": "Verified correction to a previously represented primary source."
+        }
+      ]
+    }
+  },
+  "entries": {
+    "source:metr-pretraining-interpretation": {
+      "hash": "1c0c121dcad650d7b5373aa08086394aa6e309ad54a4887827ac5d9a7d13991e",
+      "assessment": "feedback"
+    },
+    "source:metr-investigation-practice": {
+      "hash": "eb3e16b2ce47d9e5e1f37c692d7764ad62daebe87c28c2bc61f173792cd64b9f",
+      "assessment": "access"
+    },
+    "source:aisi-zero-energy": {
+      "hash": "4995ea01ac1680dc56a06ac16bb88f9edaa495abe79e28f87950d69468d6bc12",
+      "assessment": "cyber"
+    },
+    "source:ncsc-astra-defensive-response": {
+      "hash": "cccb3986290825ff0d3d2e14d510e4268dd9885b38926b8643a5aa3bb8a9bab7",
+      "assessment": "defense"
+    },
+    "source:cellgemma-perturbation": {
+      "hash": "2fa7338cdd584190ce92c7411cd451b55373c7104562b501294df23ab0b7b948",
+      "assessment": "research"
+    },
+    "source:gemini-dataset-curation": {
+      "hash": "9c2e6c2a1aa42f4aed394f510f000a713aeddc424b6607e61f30c2b9e144ffc0",
+      "assessment": "research"
+    },
+    "research:pretraining-acceleration-interpretations": {
+      "hash": "582e27868786b2995d929e713a4df3acc84d2fd1fc8c5d6367e550dd7098528e",
+      "assessment": "feedback"
+    },
+    "research:evaluation-access-boundaries": {
+      "hash": "57082adfb7aeeb0bfb39c53659bb4ce6558c5251b1fcb2457ba1bd8f7982d98f",
+      "assessment": "access"
+    },
+    "research:incident-log-crosschecking": {
+      "hash": "53d14112fe66002df416f8374b327882b74e67f78c9f46118365d61e80726a36",
+      "assessment": "investigation"
+    },
+    "research:zero-energy-assumed-compromise": {
+      "hash": "a5414b3280ec4e0e8642eb09671eaec5fb051a12a364eec990d51961135825d7",
+      "assessment": "cyber"
+    },
+    "research:ncsc-capability-response-gap": {
+      "hash": "7c69bd21fd50e9b603055707a0ca07c00a118d85e7c7f3800ae8db43aa281806",
+      "assessment": "defense"
+    },
+    "research:cellgemma-lab-validation": {
+      "hash": "36035ddba1877319b58c6c527b8484bb37cf102187496d2b230a65a690980ae7",
+      "assessment": "research"
+    },
+    "research:scientific-curation-provenance": {
+      "hash": "e16fcfee54492da99b54e9c709c4e991babdd76ec189c57aaedb39a7e2807e42",
+      "assessment": "research"
+    },
+    "node:C2b": {
+      "hash": "d30620f300fcce98375ba0a5e62aa7eca215d2534a8734739ebb22e5dc560724",
+      "assessment": "access"
+    },
+    "node:C3a": {
+      "hash": "7c8128d27b96d140ca610de8b5312c6581cea8f0b581299c0e77801fd712e7ee",
+      "assessment": "investigation"
+    },
+    "node:M2c1": {
+      "hash": "b2c7b6f2e55c4ce85e2741f1d5e428ac4ea24aa8b11b21af0254e094106950fc",
+      "assessment": "cyber"
+    },
+    "node:M3": {
+      "hash": "5b0a33117c3604ceda8f37d541db47096df03678ec39579a21f540c79676c534",
+      "assessment": "defense"
+    },
+    "node:R1": {
+      "hash": "cbdb3010bd6eb87d3d1340531a98cf0b2969a7f39277fad811a9a9c889acc6ae",
+      "assessment": "research"
+    },
+    "node:R2": {
+      "hash": "5cbb17fb3ced526da704a91409f492e0a2ae119eb54af8df3cbb2532e94cef43",
+      "assessment": "feedback"
+    },
+    "node:R3": {
+      "hash": "d0248cf804d0991b9dc8089c584cb7597fb45aed25c00df537cba3e410f0d840",
+      "assessment": "feedback"
+    },
+    "node:W2": {
+      "hash": "57468ce86f79d2a83635d9f4e5227376ed346ee5fb813c0b5bd815e8592192f7",
+      "assessment": "robotics"
+    },
+    "edge:M3-H": {
+      "hash": "f220064e58edeb0a07a3a29dc022ad237b69ea467e783531f41ca286b2783cd8",
+      "assessment": "defense"
+    },
+    "edge:R1-R2": {
+      "hash": "724b8439e61f09ec7f7a6c8af3559e571cc1020470457516f2199caa6fca1dbe",
+      "assessment": "research"
+    },
+    "edge:R2-R3": {
+      "hash": "32dba1016e59c142e1063ecf3696fa67aae7e6421f9dec21fa18624c3f8dc2fd",
+      "assessment": "feedback"
+    },
+    "edge:R3-R2": {
+      "hash": "985750fff68bf16e4b8e2e4fd348ccd2deb8f033ed2b66099384223c43fe8f02",
+      "assessment": "feedback"
+    },
+    "edge:W1-W4": {
+      "hash": "9529ff6c37aeb8a4726c4f6586992cc7f70108670e3b70a91f2184def47bae19",
+      "assessment": "robotics"
+    },
+    "graph:misuse": {
+      "hash": "33e0817a1c6de4d68ef81252d24ac86321db036dea4e17cf0be1e22de5948311",
+      "assessment": "defense"
+    },
+    "graph:acceleration": {
+      "hash": "3e83bac4d313e9c931fe1a3b2272707b14623252fe9b4d27eebac435a6575cb9",
+      "assessment": "feedback"
+    },
+    "graph:ability-access": {
+      "hash": "2bd9f7d55bd90589971e23914644772b54399b0b227e1552e58a761b2069fa55",
+      "assessment": "access"
+    },
+    "graph:oversight": {
+      "hash": "4d007ce56a791580558388fdf32e48fb7f0b72cdb8b85fe951c536a5a1275972",
+      "assessment": "investigation"
+    },
+    "graph:cyber-conditions": {
+      "hash": "aa7c23808f075d9d7e48e0106b17608bc456d1b47fa662f90449171430e034ba",
+      "assessment": "cyber"
+    },
+    "graph:work": {
+      "hash": "9f9e9ba06c02a3b0a83592f816094ac29934b92b05f81f3a90a8b155c8da007c",
+      "assessment": "robotics"
+    },
+    "graph:development-paths": {
+      "hash": "caaff0e8219a7d1362ec4ce9048f283f5f9b0e501727d61ce88d7ae4b628c96e",
+      "assessment": "feedback"
+    },
+    "graph:research-cycle": {
+      "hash": "685d486c03be3fa4946d0550f700131212bb69102871e8e4fc58c010c91af3cf",
+      "assessment": "feedback"
+    },
+    "route:misuse": {
+      "hash": "bd3b52e8bb12c98ad9553a1b2ab83488c822f06362a4480d0c305b052607dda8",
+      "assessment": "defense"
+    },
+    "route:acceleration": {
+      "hash": "e192205e9e26d8dd50d70b428e2812d9a0f61cf221b86d7492d891bf57bd1a82",
+      "assessment": "feedback"
+    },
+    "route:work": {
+      "hash": "e30d8db9999315e6ece8d92262c8a61b7a09f82e5ca2487264b7544d9f31a10b",
+      "assessment": "robotics"
+    },
+    "current:misuse": {
+      "hash": "605e3d1e64a550b6565ac2c6cd596e8420cc82b8169ebd3a63d47db33c3c1826",
+      "assessment": "defense"
+    },
+    "evidence:C3a": {
+      "hash": "35eb7548d77f4beb5169061fac5ec0f5b2fa86dfc45f3d4e24d886a834d60444",
+      "assessment": "investigation"
+    },
+    "evidence:R2": {
+      "hash": "7f85bfe50dfc30800e0a0b66c0bac1cf9d84ae5e192cfd913d2807954a7124c1",
+      "assessment": "feedback"
+    },
+    "evidence:W2": {
+      "hash": "43971068a5dfb33f3fa5385690e035f72eb6d84f06377cfbf034e863adced3ad",
+      "assessment": "robotics"
+    },
+    "evidence:R3": {
+      "hash": "8f2a45ef7a61195aeabdd0f378ac0fc2d84bf2dbc539796ca7469471568c4b9a",
+      "assessment": "feedback"
+    },
+    "news:recent-math": {
+      "hash": "7180d248a0f3001595632a367f312c0619756806eab3bb85c1765ff7a2958cfe",
+      "assessment": "research"
+    },
+    "news:research-lab-september": {
+      "hash": "272f1fc602866d3836fd0743218c9e3029ae92f6a352b05a412b1ef4c9b71d46",
+      "assessment": "research"
+    },
+    "news:research-contribution": {
+      "hash": "960bdece4f89e7b369afc1c01516f858bc4c56a8c88f14eca8db4d55d89efd75",
+      "assessment": "feedback"
+    },
+    "news:agent-behavior": {
+      "hash": "df8f8c9a17347f7cac1c7925e8c12ed2d52c1dff74a5a16a7780941fed0ae48f",
+      "assessment": "investigation"
+    },
+    "news:time-horizons": {
+      "hash": "246dd60ae14266192a46e8eb09b78007e7f2b1f85b9bee725a51ff60056c6003",
+      "assessment": "access"
+    },
+    "story:control": {
+      "hash": "68ab21f69f904710a9434918545013d94863f088263744b4a8cbe5ce3417f864",
+      "assessment": "integration"
+    },
+    "story:misuse": {
+      "hash": "b70740e906c561ebe22db1816e4b1380c96e5b6e73552579b1e3024ebc189080",
+      "assessment": "defense"
+    },
+    "story:acceleration": {
+      "hash": "84971394ae176b51c5c99aef9af277074c50faf88a93785b1d5069d4c7551aef",
+      "assessment": "feedback"
+    },
+    "story:work": {
+      "hash": "2586dcd4e5b52eb3d6babbf6ab6735d183fff1e16adc33cd05ca35b0dd5c5015",
+      "assessment": "robotics"
+    },
+    "metadata:map": {
+      "hash": "6129d72b0724f27600f8012bec8755837fb2c0f02bfce7f057a3ec9bed3629e4",
+      "assessment": "integration"
+    },
+    "history:changes": {
+      "hash": "abef71b1cb3474364a286cbbe85ac664db5811c09bd063bab455acea5a28a822",
+      "assessment": "integration"
+    },
+    "inventory:current": {
+      "hash": "f43f170bcb91c2ad1bd891d0597240cc36359e3c8b08b452b549f4245147d697",
+      "assessment": "integration"
+    }
+  }
+}

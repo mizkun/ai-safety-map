@@ -1,0 +1,329 @@
+{
+  "id": "2026-12-08-research-output-and-patch-accounting",
+  "version": 2,
+  "date": "2026-12-08",
+  "reviewer": "Codex — primary-source and bilingual editorial review",
+  "decision": "reviewed",
+  "assessments": {
+    "trial": {
+      "mechanism": "An offer of coding-agent access can change use and project initiation while other stages still constrain completed research.",
+      "conditions": "December 7 working paper; February–March recruitment, March 26 offers and follow-up through October 26. Department randomization yields 400 offered and 560 controls; 248 early adopters are observational. People retain research choices and controls can use AI.",
+      "counterexample": "At six months, more starts do not imply more papers out. A nonsignificant count difference does not prove zero or no later benefit; selected early adopters are not a randomized comparison.",
+      "evidence": "Add one source/card and paragraphs at R1/W3. Count models use 790 researchers: about 14% more starts, papers-out estimate +3.5% with 95% CI −6.4% to +14.5%. Retain R1 observed and W3 limited/indirect.",
+      "limits": "The offer bundles access and guidance. Voluntary recruitment, attrition, self-report and LLM paper grading limit interpretation. Treatment model version is unspecified; Opus 5.5 is the scorer. No general AI-R&D multiplier or independent replication is established.",
+      "mitigation": "Track access, actual use, task completion, quality, costs and human work separately; preserve adoption, supply and distribution conditions.",
+      "readerContext": "Both languages introduce the occupation and offered support before results. Papers out include working papers/submissions, not accepted publications. W3 gives same-wave use shares without treating the changed questionnaire as a comparable trend.",
+      "whyHere": "R1 concerns parts of research; W3 concerns actual adoption. The field intervention bears on both while leaving whole-development acceleration and whole-job replacement distinct.",
+      "primary": [
+        {
+          "source": "anthropic-social-science-rct",
+          "locator": "Sections 1–2 and 5; Materials and Methods S1–S9; Tables S2, S9 and S12",
+          "support": "Randomization, dates, outcomes, scoring, missingness and causal limits."
+        },
+        {
+          "source": "anthropic-working-with-ai",
+          "locator": "Summary; Introduction; workflow and sampling discussion",
+          "support": "Selected-company interview evidence is not representative causal adoption data."
+        },
+        {
+          "source": "census-adoption",
+          "locator": "Period, adoption units and outcomes",
+          "support": "Historical business-use measurements differ from current broad production."
+        }
+      ]
+    },
+    "cvd": {
+      "mechanism": "Finding candidates, human validation, reporting, released fixes and installed defenses are separate stages.",
+      "conditions": "December 5 01:38 UTC snapshot accessed December 8, default discovery window November 1, 2025–December 5, 2026. Multiple Claude models and human firms/maintainers; direct reports bypass the same external triage.",
+      "counterexample": "Review/validation/acknowledgment totals decreased because records were corrected and reassigned. Released fixes may not reach users; a missing ledger entry may be withdrawn rather than fixed.",
+      "evidence": "Update the existing two sources, card and M3 paragraph to 5,279 reports and 1,424 known released fixes, including 3,315 direct reports. Compare November 2 originals without rewriting their historical reviews.",
+      "limits": "Snapshots are not a fixed cohort. Validity among selected external reviews includes duplicates and will-not-fix findings; advisory identifiers can overlap. No unique unresolved count, defense-success rate or harm-reduction estimate follows.",
+      "mitigation": "Maintain validation capacity, timely fixes, deployment, detection, containment and recovery as distinct defensive requirements.",
+      "readerContext": "The M3 paragraph explains corrections and the patch/deployment distinction. M3-H still requires malicious purpose, effective assistance, failed defenses and broad unrecoverable impact together.",
+      "whyHere": "M3 asks whether defenses contain harm. Patch progress and corrected accounting belong here without declaring the entire global-harm pathway observed.",
+      "primary": [
+        {
+          "source": "anthropic-cvd-dashboard",
+          "locator": "December 5 overview/flowchart; November 2 archived snapshot",
+          "support": "Reports, review routes and released fixes under stated filters."
+        },
+        {
+          "source": "anthropic-cvd-methodology",
+          "locator": "Glossary; Changes to the data, November 2 and December 5",
+          "support": "Different corrections, ledger semantics, validation and installation limits."
+        }
+      ]
+    },
+    "development": {
+      "mechanism": "Partial research help changes development speed only if it relieves whole-process bottlenecks; successive gains must remain useful to continue the loop.",
+      "conditions": "Reopened METR November 30 pilot and AISI primer. Pilot analyzed seven developers per model with eight active hours, unequal compute and no concurrent AI-free control; AISI identifies human, sequential-experiment, compute and verification constraints.",
+      "counterexample": "More code or research starts can coexist with unchanged completed output. The new social-science trial is a cross-domain caution, not a measurement of AI-development speed or a refutation of reported frontier-lab progress.",
+      "evidence": "Retain R2 and R1-R2 prose and indirect classification, renewing only R2, its evidence and R1-R2. Both METR ratio intervals include one. Prior favorable and contrary company evidence remains visible.",
+      "limits": "The pilot is small and not representative of whole frontier research. Hybrid/autonomous conditions differ. AISI is an analytical primer, not a new intervention or measured safeguard effect; historical attached studies are not all independently revalidated today.",
+      "mitigation": "Record whole-process time, compute, output validity and human intervention; retain safety checks, permission boundaries and the beneficial safety-research branch.",
+      "readerContext": "Read R2, R1-R2, both feedback arrows, the research-cycle frame and acceleration chapters/outlook in both languages. Neither a cycle nor one success implies limitless self-improvement or ASI.",
+      "whyHere": "The due explanation distinguishes assistance from development acceleration; the dependency review prevents a social-science result from silently becoming a direct AI-R&D finding.",
+      "primary": [
+        {
+          "source": "metr-fixed-task-uplift",
+          "locator": "Methodology; Experimental setup; Hybrid runs; Expenditure analysis",
+          "support": "Bounded comparisons, uncertainty and no whole-process estimate."
+        },
+        {
+          "source": "aisi-rd-automation-primer",
+          "locator": "Is progress speeding up?; bottlenecks; oversight and reporting",
+          "support": "Alternative causes, continued human/compute constraints and proposed oversight."
+        },
+        {
+          "source": "anthropic-social-science-rct",
+          "locator": "Sections 2 and 5",
+          "support": "Starts versus completed output in a different research domain."
+        }
+      ]
+    },
+    "finance": {
+      "mechanism": "System-wide disruption requires consequential AI-linked operations and correlated losses or failures to outrun buffers and intervention.",
+      "conditions": "Revisited FSI original policy-analysis abstract and downloaded the FSB October 15 final PDF after web extraction failed. Practice 10 p.53 covers stop/fallback and accountability; practice 12 pp.63–64 covers shared dependencies and recovery exercises.",
+      "counterexample": "A shared outage or price shock can remain containable with liquidity, continuity and recovery. Cyber patches may help but do not measure banking-service continuity or capital buffers.",
+      "evidence": "Retain F4 hypothesis and the F1-F3 conjunction. Renew only the due F4 node clock. FSB recommendations support the relevance of safeguards, not an observed current success/failure rate.",
+      "limits": "Policy guidance is neither universal implementation nor causal evidence of reduced losses. Operational resilience, capital and liquidity remain distinct; no extrapolation from CVD totals to financial recovery.",
+      "mitigation": "Test permission withdrawal, fallback processes, accountability, common-provider outages and restoration of essential operations, alongside funding buffers.",
+      "readerContext": "Read F4, F1-F3, finance-conditions and the money narrative in Japanese and English. Distinguish temporary disruption, monetary breakdown and abundance; retained current-focus text is not a December observation.",
+      "whyHere": "F4 is an explicitly necessary part of the financial cascade hypothesis, making recovery counterexamples and unmeasured safeguard effectiveness central to its due review.",
+      "primary": [
+        {
+          "source": "fsi-cyber-resilience",
+          "locator": "Original abstract; financial-sector policy-response scope",
+          "support": "Critical services, shared dependencies, response and recovery are separate from prevention."
+        },
+        {
+          "source": "fsb-ai-practices-final",
+          "locator": "Practice 10 p.53; practice 12 pp.63–64",
+          "support": "Tested stopping, fallback, accountability and exercises for shared-provider disruption."
+        }
+      ]
+    },
+    "adoption_paths": {
+      "mechanism": "Technical feasibility, adoption, completed output and distribution create different downstream paths for livelihoods.",
+      "conditions": "The new field trial concerns selected university researchers and an offer of temporary access. Existing cost, supply, institutional, employment-access and distribution conditions remain necessary.",
+      "counterexample": "Greater use can fail to raise completed output in the observed period; even increased aggregate production need not provide income or essentials to someone who loses a job.",
+      "evidence": "Read W4-W3, W3-W5, W3-W7, W3-W9, the work graph/route/story and the adoption news pointer in both languages. Retain all conditions and arrow dates.",
+      "limits": "The field trial does not estimate society-wide adoption, job losses, universal automation or household gains. Survey forecasts and interviews remain distinct from observations and causal effects.",
+      "mitigation": "Assess sustained total costs, quality, transition opportunities and access to income/necessities rather than promoting tool uptake to universal benefit.",
+      "readerContext": "Work chapters explicitly explain adoption before distribution and retain continued employment, income loss and reduced need to work as coexisting possibilities.",
+      "whyHere": "These dependency checks keep the limited occupational trial attached to adoption without changing the meaning of the work scenario.",
+      "primary": [
+        {
+          "source": "anthropic-social-science-rct",
+          "locator": "Sections 1–2 and 5",
+          "support": "Access uptake and research-output limits in one occupation."
+        },
+        {
+          "source": "census-adoption",
+          "locator": "Business-use measures and observation period",
+          "support": "Adoption definitions and sampling differ from whole-occupation replacement."
+        }
+      ]
+    },
+    "editorial": {
+      "mechanism": "Source-version changes propagate to linked nodes, arrows and narratives; one history entry records the reason without replacing past reviews.",
+      "conditions": "Daily review on December 8 JST with 19 watchlist entry URLs and correction searches. Existing draft PR and isolated worktree already include latest origin/main. The December 7 weekly pass is retained as a separate record.",
+      "counterexample": "A recent index or roundup can summarize older experiments, and an inaccessible original cannot be verified by repeating its summary. The CVD snapshot date differs from this review access date.",
+      "evidence": "Add one source/card/history entry, update two existing CVD sources and one card, and change only three explanation sections. Renew five node, one edge and two evidence clocks after substantive comparison.",
+      "limits": "This is editorial source review, not independent replication, exhaustive literature coverage or rendered browser testing. AISI linked OpenReview methods were inaccessible and forthcoming work was not adopted from the roundup.",
+      "mitigation": "Preserve earlier records, bilingual history by stable ID, classifications and graph topology. Validate content/logic/build and retain draft-only publication for human review.",
+      "readerContext": "Generated actual tour-stop reading exports in both languages. Affected news pointers remain source-specific reading examples; unused story intros are not claimed as rendered stops.",
+      "whyHere": "Metadata, inventory and history coverage makes the delta auditable while avoiding duplicate PRs, silent clock resets or loss of older counterevidence.",
+      "primary": [
+        {
+          "source": "anthropic-social-science-rct",
+          "locator": "Publication page and original PDF",
+          "support": "One new trial with explicit dates and conditional interpretation."
+        },
+        {
+          "source": "anthropic-cvd-methodology",
+          "locator": "December 5 correction note and snapshot archive",
+          "support": "Versioned source update distinct from observation and review dates."
+        }
+      ]
+    }
+  },
+  "entries": {
+    "source:anthropic-cvd-dashboard": {
+      "hash": "b132e1664f5a41f44a4917bea74b919471f8c89d77d2675bf61cc04d5170587f",
+      "assessment": "cvd"
+    },
+    "source:anthropic-cvd-methodology": {
+      "hash": "1d463170aa4b85779bc1fe1e9654d00b574ddbf8d7d2b3e9d4a18cc6029e745f",
+      "assessment": "cvd"
+    },
+    "source:anthropic-social-science-rct": {
+      "hash": "51f821b728c059dd58a0e66410d84fef3285d025c03fc2720e841deca2e75ff3",
+      "assessment": "trial"
+    },
+    "research:vulnerability-disclosure-patching": {
+      "hash": "4bd63779ac8b2067efff9cbca771a85432a427799c1247f52319d84e05237cdc",
+      "assessment": "cvd"
+    },
+    "research:coding-agent-field-trial": {
+      "hash": "64948d67134ededd84b2bb6d0cdeb1de7b1eab171218ba2ca53c937a1f7b588e",
+      "assessment": "trial"
+    },
+    "node:F4": {
+      "hash": "1da84c1d370fb9e29784227355671ce7716414532e803e4c6bce20b68c24ae53",
+      "assessment": "finance"
+    },
+    "node:M3": {
+      "hash": "638becd945811a847087cd95d2a41aa85750596f092f5b80f0db6c035de8bea0",
+      "assessment": "cvd"
+    },
+    "node:R1": {
+      "hash": "a38d10a4fc8f7b320dd9af67fb96983be9d8077fa1a193117e4eebe9de36b761",
+      "assessment": "trial"
+    },
+    "node:R2": {
+      "hash": "cd215ec918b983f99833980f1c43d7de505118814b7806c391e458aeb92a12f7",
+      "assessment": "development"
+    },
+    "node:W3": {
+      "hash": "78e76c812d78fcc6979b88a0e895e8fa40f6e03b3d79665ed4f3aa7ee28bb3aa",
+      "assessment": "trial"
+    },
+    "edge:M3-H": {
+      "hash": "62374974e390fc80063b90f2e271014e4d63462378ab3097e2ebe3a9b20c8352",
+      "assessment": "cvd"
+    },
+    "edge:R1-R2": {
+      "hash": "877cb63a9f558e09b4ed7ca8deac74b6b770a83dfcf4b1429aadc14b14c6a635",
+      "assessment": "development"
+    },
+    "edge:R2-R3": {
+      "hash": "2809ca879c28846896ecf8711048ce14d52824779ab43dc95578dc428f710375",
+      "assessment": "development"
+    },
+    "edge:R3-R2": {
+      "hash": "18c822a8995bb90d2368281596ab6c3b8709eef23b96d37df06d5d012f9e49d1",
+      "assessment": "development"
+    },
+    "edge:F1-F3": {
+      "hash": "ff52cd065caf3d974338c6788b95501d734940b62a4e2f969ae78ca52775a067",
+      "assessment": "finance"
+    },
+    "edge:W3-W5": {
+      "hash": "5e4710367dbc53f07d6c58a1f7aafc5f191cdbdd1151acb938548fad013696db",
+      "assessment": "adoption_paths"
+    },
+    "edge:W4-W3": {
+      "hash": "84f18606413c05a7f783c88ad066a5947de4f2d7e88959cdbc7823633b91bbad",
+      "assessment": "adoption_paths"
+    },
+    "edge:W3-W7": {
+      "hash": "ef4bb80e12290b2cbd0521165ae9c27b1ebada2204148bdb9a9c840a8690372e",
+      "assessment": "adoption_paths"
+    },
+    "edge:W3-W9": {
+      "hash": "006d36e98036d01d7708653ee401a965323275363e8b863e17f91ca3d4839299",
+      "assessment": "adoption_paths"
+    },
+    "graph:misuse": {
+      "hash": "22ba5bdf42a81bdb2319c11e836b2974eab82636a9d81ff84b6e99338c7d724b",
+      "assessment": "cvd"
+    },
+    "graph:acceleration": {
+      "hash": "8138a831b7d7fd68969a05b77bd3bb361319c908ab250c030688a91a76bc2b9d",
+      "assessment": "development"
+    },
+    "graph:work": {
+      "hash": "111472bb130ed1c9316845e96ac1ba17a660fb8cad0e5a124ce27c87b910eaed",
+      "assessment": "adoption_paths"
+    },
+    "graph:money": {
+      "hash": "5cd6d219101834dd26600cb893a01844db326d854607c3aaecffae47858ebe9a",
+      "assessment": "finance"
+    },
+    "graph:finance-conditions": {
+      "hash": "31c6d32760346ef6799345a2dd7b3dd3ddcbdaef648aeef09702be347ac2ed9d",
+      "assessment": "finance"
+    },
+    "graph:research-cycle": {
+      "hash": "8769c52f7788271669e364595132fca1be415ea4aeaaa066aa8222c6e7a32af8",
+      "assessment": "development"
+    },
+    "route:misuse": {
+      "hash": "052c0863b27be9f3b23d2c61cd635d73862c90a72ad530a069a78f7c2e15f066",
+      "assessment": "cvd"
+    },
+    "route:acceleration": {
+      "hash": "9cd08aead6e7c98c2f9dda92a1f33a3390b70750ee07ae262e9d7391c7243826",
+      "assessment": "development"
+    },
+    "route:work": {
+      "hash": "162c4de26f3e4946809a0c49bf6c60db7243e0a2ac4a1c0f7dfd814e8278a4ef",
+      "assessment": "adoption_paths"
+    },
+    "route:money": {
+      "hash": "97a13d1658d97971f3ae34236a23e307124c741c29eecc406cd54535c9b42237",
+      "assessment": "finance"
+    },
+    "current:misuse": {
+      "hash": "d560a965cba2f03b29473922f1b0a4e95f007264ce77c523406ce2661ebf90a2",
+      "assessment": "cvd"
+    },
+    "current:money": {
+      "hash": "36cfad573677ee4d71a94f6bd8d9612d2e715a1a2e76a251910932ea917fbdfc",
+      "assessment": "finance"
+    },
+    "evidence:R2": {
+      "hash": "04527ea3506516716421ad45317f8a665c3abdfc9717ba1c40bfdee041ec6ffe",
+      "assessment": "development"
+    },
+    "evidence:W3": {
+      "hash": "c29143777d91b69f0b315df5bd96d7fea78156ec1b9437c9f6e8e1336331f59e",
+      "assessment": "trial"
+    },
+    "news:work-survey": {
+      "hash": "65cbcdca065c44563e805d86a947fcdd8822b76ba695bf1c84745162fdab0230",
+      "assessment": "adoption_paths"
+    },
+    "news:recent-math": {
+      "hash": "d95a9cecd97947e3c7f349f6d352c1946c40c79b65d02d9cd28a72451399b392",
+      "assessment": "development"
+    },
+    "news:research-lab-september": {
+      "hash": "7090e83db52d4ac9a9bb2da2f29418e0c23c455e3b5641ab6e532d5ef06e7760",
+      "assessment": "development"
+    },
+    "news:research-contribution": {
+      "hash": "3f2d0bd3a6c10243177d443fb245a6af8a30d5b4cc07c6c4c0208e8d087464a3",
+      "assessment": "development"
+    },
+    "story:misuse": {
+      "hash": "26137a381f817259460cdc9e360c84f5644f6e7742692519198ac3aa4ffc0a02",
+      "assessment": "cvd"
+    },
+    "story:acceleration": {
+      "hash": "df2a67585fabfe1a6ca56a63569e49c92314f87d4d6c96977948d572cd847bcd",
+      "assessment": "development"
+    },
+    "story:work": {
+      "hash": "b0359d12a697e18df0370e864402add2726a07ec5ff72c94e86f3070d152dcb9",
+      "assessment": "adoption_paths"
+    },
+    "story:money": {
+      "hash": "a83b373dc16d9cdc0e567595b22aa961a312d1b3ba484f9b442038ab8f7f1cf7",
+      "assessment": "finance"
+    },
+    "metadata:map": {
+      "hash": "5d9edcbe0e783efb49721617879c389684a71a961b47967f4682867374446f8c",
+      "assessment": "editorial"
+    },
+    "history:changes": {
+      "hash": "2d65bd5a4c07e3142a63ebeb576e088d4c3e0d5fec79021ec0f636b524b13456",
+      "assessment": "editorial"
+    },
+    "inventory:current": {
+      "hash": "e6a7567859ca4957dd993e46c8ac48231364b06589c65b617ff2729c644eb43f",
+      "assessment": "editorial"
+    }
+  }
+}

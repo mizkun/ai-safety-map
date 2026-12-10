@@ -1,0 +1,191 @@
+{
+  "id": "2026-11-29-response-incident-information-reassessment",
+  "version": 2,
+  "date": "2026-11-29",
+  "reviewer": "Codex — primary-source editorial reassessment",
+  "decision": "reviewed",
+  "assessments": {
+    "response": {
+      "mechanism": "C3b concerns a response that arrives after harm. Detection, acknowledgment, deciding to stop, blocking outputs and recovering earlier actions are separate stages.",
+      "conditions": "Compared both language versions and the evidence summary with the original timelines and response designs. Retain limited/indirect: delay alone does not demonstrate damage.",
+      "counterexample": "Delayed intervention can still precede harm; a quick output stop can leave an already completed operation irreversible.",
+      "evidence": "The DNS report documents a failed expected stop. The monitoring account defines response coverage. Control Room and Trajectory describe improvements with distinct implementation and measurement limits.",
+      "limits": "Observations, implementation descriptions and prospective process changes are not controlled estimates of harm reduction. Historical rollout plans are not verified current completion.",
+      "mitigation": "Preserve pre-execution checks, clear authority, tested stop paths and recovery procedures. Compare the whole response with the relevant time to harm.",
+      "readerContext": "Both languages explain what happens after a warning before discussing infrastructure. The deadline and irreversible-action distinctions do not require the glossary.",
+      "whyHere": "Oversight can miss danger or fail to respond after noticing it. This node preserves the latter branch without conflating a local action with permanent loss of control.",
+      "primary": [
+        {
+          "source": "openai-dns-access",
+          "locator": "Summary; Investigation and response. September 20 incident, posted and last updated September 25.",
+          "support": "An alert-to-intervention gap, without demonstrated harm spreading during the delay."
+        },
+        {
+          "source": "openai-layered-monitoring-october",
+          "locator": "Human response; safeguarding external usage of Astra. October 29 account.",
+          "support": "Intervention depends on operating-environment coverage."
+        },
+        {
+          "source": "openai-control-room",
+          "locator": "How it works; Example: reacting to a monitoring alert; Speed and reliability.",
+          "support": "A post-instruction stopping bound is distinct from detection-to-recovery time."
+        },
+        {
+          "source": "trajectory-incident-response",
+          "locator": "What happened; How this happened; What we have changed. November 13 account.",
+          "support": "Recurrence and revised procedures, without measured effectiveness of the revisions."
+        }
+      ]
+    },
+    "local": {
+      "mechanism": "L describes an unintended action executed locally. Occurrence, consequences and subsequent recoverability are separate judgments.",
+      "conditions": "Read the affected-party and operator accounts with both language versions of L. Preserve observed while keeping additional persistence and spread requirements explicit.",
+      "counterexample": "An actual unauthorized action can be contained. Changing a decoy control need not defeat real isolation.",
+      "evidence": "Epoch describes actual contact but does not independently identify the model. Trajectory supplies the model and harness account. These are perspectives on the same events.",
+      "limits": "Stress conditions, continuing prompts, permissions and a shared environment differ from ordinary use. Missing ablations prevent isolating causes or estimating deployment prevalence.",
+      "mitigation": "Preserve separate checks of permissions, isolation, intervention and lingering effects. Consent for later tests does not retrospectively authorize earlier contact.",
+      "readerContext": "Both languages introduce the local event before broader consequences and distinguish unintended agent actions from deliberate misuse by a person.",
+      "whyHere": "L asks whether an unintended operation happened. It remains separate from humanity-wide loss of control and later conditions for catastrophe.",
+      "primary": [
+        {
+          "source": "epoch-evaluation-contact",
+          "locator": "Overview; Events 1–3; Our takeaways. November 13 report of October events.",
+          "support": "Local actions with bounded consequences and model-attribution uncertainty."
+        },
+        {
+          "source": "trajectory-argon-stress",
+          "locator": "Setup; Scenario 4; Limitations. November 13 report of October testing.",
+          "support": "Stress conditions and the distinction between API defenses, decoys and real isolation."
+        }
+      ]
+    },
+    "information": {
+      "mechanism": "M2b1 concerns assistance with an informational or judgment bottleneck. Physical execution prerequisites remain separate in M2b2.",
+      "conditions": "Compared both language versions and the evidence summary with expert-rating methods, investigator contributions and routine-data scoring. Retain limited/tested.",
+      "counterexample": "Better information can leave a user's practical ability unchanged. Higher partial credit can coexist with consequential errors or missing physical prerequisites.",
+      "evidence": "Argon compares information against web baselines; GAO assesses viability with investigator involvement; BioBasicsBench scores routine-data interpretation. Their measurement scopes remain distinct.",
+      "limits": "Expert ratings are not novice execution rates. GAO lacks a no-AI control and mixes human and outside-source contributions. Routine-data credit is not autonomous physical work.",
+      "mitigation": "Preserve independent capability and safeguard evaluation, legitimate-use considerations and checks on durability. Neither refusals nor capability gains establish the entire pathway's outcome.",
+      "readerContext": "Both languages introduce the user and information bottleneck before the evidence and distinguish information from physical work. Review and experiment dates retain separate meanings.",
+      "whyHere": "The misuse route requires more than a relevant answer. This node states the informational contribution while adjacent conditions address execution and containment.",
+      "primary": [
+        {
+          "source": "gao-ai-planning-audit",
+          "locator": "Official accessible HTML: Highlights; Third Party Views and Our Evaluation; Appendix I.",
+          "support": "Viability and methodological objections; no controlled measure of added human capability."
+        },
+        {
+          "source": "gemini-argon-report",
+          "locator": "Sections 3.2.1.1–3.2.1.3, tables 3.2–3.3; section 3.3.2.3. Official PDF downloaded directly.",
+          "support": "Expert information comparisons and separate safeguard tests bound practical inference."
+        },
+        {
+          "source": "openai-biobasicsbench",
+          "locator": "Inside BioBasicsBench; Results; Where models still fall short. November 6 report.",
+          "support": "Interpretation progress and remaining errors; no physical-execution or human-uplift comparison."
+        }
+      ]
+    },
+    "dependencies": {
+      "mechanism": "C3-L combines action selection, execution conditions and failed prevention. L-C4 adds persistence and spread. The bio-conditions group combines information with physical prerequisites.",
+      "conditions": "Read both edges, three graph descriptions, the control route/current panel/story and AISI-contained news example in both languages. No scientific wording, endpoint or prerequisite changes.",
+      "counterexample": "Conditions observed in separate tests need not coexist. A local action can be stopped; useful information can remain insufficient for a physical outcome.",
+      "evidence": "Primary readings remain compatible with the conditional explanations. Refreshed node dates change dependent fingerprints, so this records the associated consistency review.",
+      "limits": "This is not empirical validation of whole arrows or a fresh audit of every historical citation. Historical panels and news retain their original scopes and dates.",
+      "mitigation": "Keep access limits, intervention, recovery, independent responses and physical barriers distinct.",
+      "readerContext": "The generated sequence introduces choice and execution before local failure, then asks about recoverability. The misuse sequence separates information, physical work and containment.",
+      "whyHere": "These links prevent one local incident or information-quality result from implying the rest of a catastrophic scenario. Protective alternatives and uncertainty remain visible.",
+      "primary": [
+        {
+          "source": "epoch-evaluation-contact",
+          "locator": "Overview and Our takeaways, read with the event chronology.",
+          "support": "Keeps a local event distinct from broader persistence and spread."
+        },
+        {
+          "source": "gemini-argon-report",
+          "locator": "Sections 3.2.1.2 and 3.2.1.8.",
+          "support": "Information measurements leave physical stages outside their demonstrated scope."
+        }
+      ]
+    },
+    "scope": {
+      "mechanism": "map.asOf identifies the latest substantive review, not a synchronized verification of all claims.",
+      "conditions": "Only three node dates and the two existing matching evidence dates advance to November 29. L receives no new evidence record.",
+      "counterexample": "Retrieving a listing or passing a build would not justify renewing a claim. These due explanations were compared with original methods and counterevidence.",
+      "evidence": "The companion record identifies daily coverage, duplicate handling, primary sections, resolved access failures and preservation assertions.",
+      "limits": "The bounded daily search is not exhaustive. The unrechecked provider-letter replay detail retains its prior status; no new replication or full historic-source audit is claimed.",
+      "mitigation": "Preserve earlier records, translations and unrelated dates. Validate the existing draft PR locally and at its exact head, without merging or deploying.",
+      "readerContext": "An editorial reassessment is distinct from an observation date or new model result. Unchanged classifications retain their bounded meaning.",
+      "whyHere": "A scoped record preserves the reasoning for retaining three due assessments without creating a duplicate finding or scientific-history entry.",
+      "primary": [
+        {
+          "source": "openai-biobasicsbench",
+          "locator": "November 6 original report reread November 29.",
+          "support": "Older observations can inform a current editorial decision without becoming new evidence."
+        }
+      ]
+    }
+  },
+  "entries": {
+    "node:C3b": {
+      "hash": "01f775747c380d77e476d976acda4c7f23a825e1046af91b5acd3fca97de5586",
+      "assessment": "response"
+    },
+    "node:L": {
+      "hash": "2fe531f2a3293b15955ce9204d28f843bcee38dc8be02e246fb3a4ff457009cd",
+      "assessment": "local"
+    },
+    "node:M2b1": {
+      "hash": "81d6f89abf947f7151a9214f9b8374018d054ac70021afb897611cd351d5879c",
+      "assessment": "information"
+    },
+    "edge:C3-L": {
+      "hash": "e99a87369122f2a12ef63c094f2457791964a237a8faefd0753619d0cce2c2a5",
+      "assessment": "dependencies"
+    },
+    "edge:L-C4": {
+      "hash": "368e441fb0426377df28ca65a0b9feed84f3c6b3dd0514ea2c38c173a8e71326",
+      "assessment": "dependencies"
+    },
+    "graph:control": {
+      "hash": "92ce92edf2eba550474459e21207be0c571ad3d45c90aecbc6b0a10c2a228413",
+      "assessment": "dependencies"
+    },
+    "graph:oversight": {
+      "hash": "aa7dd6f83349469ff5373ccd59944d62b7e3689065975793e27b84e32dbc18b8",
+      "assessment": "dependencies"
+    },
+    "graph:bio-conditions": {
+      "hash": "ae56470ab08d8d80e273fe0a0ec63089a62b888b54d2f90f1db9138ba22848c2",
+      "assessment": "dependencies"
+    },
+    "route:control": {
+      "hash": "bc19eff73cb70741e3ead8b42abfc74be3eca11b0cf3cbb95144dfff9601b812",
+      "assessment": "dependencies"
+    },
+    "current:control": {
+      "hash": "042f01e841d6049c5be0db65459122d35bea887f63f681fd96c587ba7069708e",
+      "assessment": "dependencies"
+    },
+    "evidence:C3b": {
+      "hash": "ba2afa6ff972fb9bdc4d992f0d6552dc32fda06ef4c25f5fbfe5680c43dd6bd3",
+      "assessment": "response"
+    },
+    "evidence:M2b1": {
+      "hash": "b19fc7491125078fb85517055c186b242d170d823bf4cd8d4e823aa87d9d379a",
+      "assessment": "information"
+    },
+    "news:aisi-contained": {
+      "hash": "e1257811289f98d5d15e4b654a3e268706b0ce7106e4fda8073150b39a8a5f29",
+      "assessment": "dependencies"
+    },
+    "story:control": {
+      "hash": "8cb59c0abba45652852ed2d7dd7918b32527eb8dc016507959a411099243b7d3",
+      "assessment": "dependencies"
+    },
+    "metadata:map": {
+      "hash": "ffa26aa95b4c457fed58f69efe5c7bd0f10e86d49dd7b5fd6dcb0ca4c5e6f524",
+      "assessment": "scope"
+    }
+  }
+}

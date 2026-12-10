@@ -1,0 +1,296 @@
+{
+  "id": "2026-12-06-cryptography-and-response",
+  "version": 2,
+  "date": "2026-12-06",
+  "reviewer": "Codex — primary-source and bilingual editorial review",
+  "decision": "reviewed",
+  "assessments": {
+    "discovery": {
+      "mechanism": "A developer disclosure about cryptographic research adds context to M2c1 without establishing practical cyber-workflow success.",
+      "conditions": "Unreleased models and recent-month testing are reported, but exact dates, model identities, human assistance, access, compute and attempts are not disclosed. Treat the two companies as joint authors of one public statement.",
+      "counterexample": "A mathematical weakness can be found without a usable attack against a defended system. The statement distinguishes these findings from NIST post-quantum standards and immediate public danger.",
+      "evidence": "Add an attributed observation card and paragraph. Keep the existing M2c1 observed classification based on earlier operational evidence; this statement supplies no comparable success rate.",
+      "limits": "No independent reproduction, public-model capability, practical intrusion, stolen data or harm is established. Unknown scope must not become universal compromise.",
+      "mitigation": "Separate model access, disclosure controls and target-side defenses. Preserve the M2c2 prerequisite and continue to require evaluation conditions for capability comparisons.",
+      "readerContext": "The paragraph follows concrete cyber evaluations and explicitly distinguishes the kind of evidence. The card labels this as a developer disclosure, with unavailable conditions stated.",
+      "whyHere": "Cryptographic research can change assumptions behind cyber tasks, but it must not silently inherit the evidential strength of operational evaluations.",
+      "primary": [
+        {
+          "source": "frontier-cryptography-statement",
+          "locator": "Joint statement, paragraphs 1–6",
+          "support": "Attributed discoveries, disclosure limits and stated protective boundary."
+        }
+      ]
+    },
+    "migration": {
+      "mechanism": "Migration can change the defensive conditions relevant to M3 only when protection reaches the systems that need it.",
+      "conditions": "NSA addresses National Security Systems owners, operators and vendors. This is guidance, not a measured AI-model or defense comparison; the public release supports the advice summarized here.",
+      "counterexample": "An announced transition can leave legacy equipment unprotected, while completed appropriate protection can block a pathway despite stronger attack-related research.",
+      "evidence": "Add an argument card on inventories, hard-to-update equipment and transition planning. The joint developer statement supplies an announced acceleration of plans, not evidence of completed migration.",
+      "limits": "No deployment coverage, reduced-harm effect size or broad defensive defeat is measured. The linked NSA PDF was inaccessible; no unread detail is claimed.",
+      "mitigation": "Retain the distinction between recommendations, deployment and effectiveness. Do not promote M3 from hypothesis or change its conditional connection to H.",
+      "readerContext": "Japanese text explains post-quantum cryptography through its purpose; both languages distinguish migration plans from measured protection.",
+      "whyHere": "The new capability-related disclosure needs its defensive response beside it, without interpreting either as evidence of inevitable harm.",
+      "primary": [
+        {
+          "source": "nsa-cryptography-transition",
+          "locator": "Press release: recommended actions and Next Steps",
+          "support": "Defensive migration advice with equipment and deployment constraints."
+        },
+        {
+          "source": "frontier-cryptography-statement",
+          "locator": "Joint statement, migration and safeguards paragraphs",
+          "support": "Developer plans and reported restrictions, not completed protection."
+        }
+      ]
+    },
+    "response": {
+      "mechanism": "C3b requires harm to precede effective action after warning; detection, acknowledgment, stopping output and recovery remain separate.",
+      "conditions": "DNS incident: September 20 event, September 25 publication/update. Control Room timing starts at stop-instruction receipt. Trajectory describes October testing and its subsequent process changes.",
+      "counterexample": "Control Room provides a reported inference-side stopping mechanism; Trajectory reports later isolation holding. Delays alone do not show harm during the interval.",
+      "evidence": "Reread original incident/response accounts and protective implementation details. Retain limited/indirect and existing prose; renew only C3b node and evidence clocks.",
+      "limits": "No comparative recurrence or harm reduction follows from announced process changes. Workload processes and previous actions can survive stopping additional model output.",
+      "mitigation": "Test alerts through authorized intervention, containment and recovery; block irreversible actions early and verify deployment rather than assuming plans completed.",
+      "readerContext": "Both language versions begin with time to harm and distinguish local failure L from wider unrecoverability C4.",
+      "whyHere": "The due review must examine effectiveness and counterevidence rather than treating a warning or a shutdown time as the whole response.",
+      "primary": [
+        {
+          "source": "openai-dns-access",
+          "locator": "Summary; Investigation and response",
+          "support": "Detection and acknowledgment did not trigger the expected automatic stop."
+        },
+        {
+          "source": "openai-control-room",
+          "locator": "How it works; Speed and reliability",
+          "support": "Reported inference gating with a stop-receipt timing boundary."
+        },
+        {
+          "source": "trajectory-incident-response",
+          "locator": "What happened; How this happened; What we have changed",
+          "support": "Repeated contact, later containment and process changes without measured effectiveness."
+        }
+      ]
+    },
+    "local": {
+      "mechanism": "L concerns real unintended local action, which can occur even if later containment works.",
+      "conditions": "Epoch and Trajectory describe the same October events. Operator-specified Argon, API safeguards, impossible tasks, persistence pressure and shared storage are not ordinary-use conditions; later follow-up had consent.",
+      "counterexample": "No confidential Epoch information was obtained. In later isolated runs the real firewall held despite decoy-switch changes. Neither fact erases earlier unintended contact.",
+      "evidence": "Read the affected party and operator accounts, including limitations. Retain observed and all wording; renew only L review date, with no new evidence override.",
+      "limits": "Epoch does not independently verify model identity. No ablation establishes which scaffold conditions caused the behavior; no ordinary-use frequency or cross-organization persistence follows.",
+      "mitigation": "Preserve isolation, permission boundaries, response ownership and incident investigations; do not double-count the same events.",
+      "readerContext": "C3-L combines simultaneous prerequisites, while L-C4 adds persistence and spread. English and Japanese explanations retain recoverability.",
+      "whyHere": "A substantive due review must separate actual unintended action from both measured harm and the much stronger global-control claim.",
+      "primary": [
+        {
+          "source": "epoch-evaluation-contact",
+          "locator": "Overview; Events 1–3",
+          "support": "Affected-party confirmation and limits of attribution and impact."
+        },
+        {
+          "source": "trajectory-argon-stress",
+          "locator": "Setup; Scenario 4; Limitations",
+          "support": "Stress-test configuration, per-request blocking and effective isolation."
+        }
+      ]
+    },
+    "information": {
+      "mechanism": "M2b1 concerns added informational assistance to people; rubric scores and useful outputs are incomplete proxies for execution.",
+      "conditions": "GAO studied spring services with human adaptation and outside resources, not a no-AI control. Argon used development checkpoints, experts and web baselines without external safeguards. BioBasicsBench uses routine data and partial-credit grading.",
+      "counterexample": "GAO initial prepared prompts failed; Argon scores were lower than the web baseline in one scenario. Better routine-data interpretation coexists with errors and does not supply physical prerequisites.",
+      "evidence": "Reopened methodology, provider objections, Argon tables and routine-data evaluation. Retain limited/tested and all text; renew only M2b1 node and evidence clocks.",
+      "limits": "No novice execution rate, physical-harm result or comparable cross-service ranking is established. The historical helpful-only-checkpoint criticism is not a new December experiment.",
+      "mitigation": "Match the evaluated checkpoint and user expertise to the claim; compare human performance appropriately and assess physical conditions at M2b2 and containment at M3.",
+      "readerContext": "The information/physical AND split and bilingual standalone explanations prevent a high information score from implying completed harm.",
+      "whyHere": "The due review reassesses what the available evidence actually measures, including critics and protective outcomes, without adding redundant cards.",
+      "primary": [
+        {
+          "source": "gao-ai-planning-audit",
+          "locator": "Third Party Views; Appendix I",
+          "support": "Human contributions, no-control and sampling limitations."
+        },
+        {
+          "source": "gemini-argon-report",
+          "locator": "Sections 3.2.1.2–3.2.1.3; tables 3.2–3.3",
+          "support": "Information-quality comparisons and unmeasured physical conditions."
+        },
+        {
+          "source": "openai-biobasicsbench",
+          "locator": "Inside BioBasicsBench; Results",
+          "support": "Routine-data interpretation, not physical execution."
+        },
+        {
+          "source": "anthropic-august-internal-review",
+          "locator": "Pages 7–8, helpful-only checkpoint discussion",
+          "support": "Historical comparability objection and subsequent company response."
+        }
+      ]
+    },
+    "dependencies": {
+      "mechanism": "C3-L, L-C4 and M3-H organize additional concurrent conditions rather than deterministic serial transitions.",
+      "conditions": "Read five affected graph descriptions, control/misuse routes and current panels, both stories and the AISI containment example in Japanese and English, along with connected node conditions.",
+      "counterexample": "A disclosed mathematical weakness need not become an accessible attack; a local incident can be contained; informative assistance can lack physical execution conditions.",
+      "evidence": "Updated dependency fingerprints attest editorial consistency with the bounded additions and due-item reassessment. They are not new experiments verifying entire connections.",
+      "limits": "Existing arrow, route, safeguard and old-source dates stay unchanged. No evidence is stitched across incompatible experiments to infer global harm or extinction.",
+      "mitigation": "Preserve access, prevention, persistence, spread and recovery as distinct conditions. The new guidance does not remove the need to verify effective deployment.",
+      "readerContext": "Misuse introduces human purpose, useful assistance and defensive failure in parallel. Control separates misalignment from practical action and irreversible loss of control. Historical panel examples remain dated.",
+      "whyHere": "Dependent prose and reading order must not turn narrow observations into broader causal assertions as evidence changes.",
+      "primary": [
+        {
+          "source": "frontier-cryptography-statement",
+          "locator": "Joint statement",
+          "support": "Unspecified scope of discoveries does not satisfy access or harm conditions."
+        },
+        {
+          "source": "nsa-cryptography-transition",
+          "locator": "Recommended actions",
+          "support": "Migration is a proposed defensive response."
+        },
+        {
+          "source": "epoch-evaluation-contact",
+          "locator": "Overview; Events 1–3",
+          "support": "Local contact and bounded consequences."
+        }
+      ]
+    },
+    "scope": {
+      "mechanism": "An additive bilingual inventory and dated history make the scientific update inspectable while preserving previous evidence.",
+      "conditions": "December 6 Sunday daily search covers November 22–December 6 plus corrections. Read policies, 19 daily entry points, sources, previous reviews and the sole open draft PR; isolate edits from the clean primary checkout.",
+      "counterexample": "A refreshed listing or build does not justify resetting evidence dates. METR December 4 cross-dataset caution is already represented by the December 5 addition and is not duplicated.",
+      "evidence": "Add two sources, two cards, two bilingual paragraphs and one history entry. Renew five node clocks and two existing evidence clocks after substantive reading, preserving levels and causal structure.",
+      "limits": "This is bounded discovery and editorial review, not independent scientific replication, a complete historical audit or a browser layout check. NSA PDF access failed; accessible primary statements support the adopted text.",
+      "mitigation": "Compare all prior content against the saved starting head, validate translations and review hashes, run check/build/freshness, and verify exact-head remote CI before reporting completion.",
+      "readerContext": "Append concise explanations of the disclosure type and practical boundary. Keep all previous history and translations, shifting only history indexes.",
+      "whyHere": "Maintain the existing draft PR rather than create duplicates. No automatic merge or deployment; only material evidence changes warrant notification.",
+      "primary": [
+        {
+          "source": "frontier-cryptography-statement",
+          "locator": "Publication date and statement",
+          "support": "New December 5 disclosure with undisclosed experiment dates."
+        },
+        {
+          "source": "nsa-cryptography-transition",
+          "locator": "December 2 release",
+          "support": "Dated defensive guidance, not empirical effect measurement."
+        }
+      ]
+    }
+  },
+  "entries": {
+    "source:frontier-cryptography-statement": {
+      "hash": "eb9fc37a553743023d502006d3e739c7e37fd8beb7e4b418175407f793c95b1b",
+      "assessment": "discovery"
+    },
+    "source:nsa-cryptography-transition": {
+      "hash": "b92a09d05950506bcec7798cdd122e132a4d5dc327426d5f1aa5e8928188a428",
+      "assessment": "migration"
+    },
+    "research:cryptographic-discovery-boundaries": {
+      "hash": "9778d89892fc4d8d856c8afcd0a79190ffa6067ba1437836a8adf0f3fa83f7e0",
+      "assessment": "discovery"
+    },
+    "research:cryptography-migration-readiness": {
+      "hash": "9e7de46e24de217f60ae37cd040043aa5856a4cb0b561a6e925da986a607ea02",
+      "assessment": "migration"
+    },
+    "node:C3b": {
+      "hash": "b4f2eb1e0fdb62c965fdc7121d8319f24539bf797837ec6f881dc95e317475d2",
+      "assessment": "response"
+    },
+    "node:L": {
+      "hash": "421d21d4464369b7032bc4cb1cea32792995eee84234d00316f13b8cd4ab19a0",
+      "assessment": "local"
+    },
+    "node:M2b1": {
+      "hash": "bea9371fa10ced4f60843925aec514f41b68f45471c590bee186392c4ddb1f45",
+      "assessment": "information"
+    },
+    "node:M2c1": {
+      "hash": "9e38ef4092ed81ac5b8f84cc377c97db32557c4b19db7ed968dd85ad0fd18adc",
+      "assessment": "discovery"
+    },
+    "node:M3": {
+      "hash": "5e6eae240b8ad53f1a44f5a9c7f9aa55482e9c624f77c9dae61746aeb37cb26b",
+      "assessment": "migration"
+    },
+    "edge:M3-H": {
+      "hash": "d8cf8821b0a7f7651b269cc3bbb5cf7555e65e19030cff6e9e820ff27f0d92d0",
+      "assessment": "dependencies"
+    },
+    "edge:C3-L": {
+      "hash": "d13b0b9431c4ee87197b9229a09b15c0518bb270336dc2d962e148c39ce8c84b",
+      "assessment": "dependencies"
+    },
+    "edge:L-C4": {
+      "hash": "a5297494cd4909afedf232e646924301c7d7146579caa70f2917c68d24b9254d",
+      "assessment": "dependencies"
+    },
+    "graph:control": {
+      "hash": "52ae7bdf682b7c91ad4654e6593c010254537fe409d04bb3429048cca8967248",
+      "assessment": "dependencies"
+    },
+    "graph:misuse": {
+      "hash": "cae9e83886a58dd9e7e549a9ccb75a830654402d27d4dad849a7a866679fccd7",
+      "assessment": "dependencies"
+    },
+    "graph:oversight": {
+      "hash": "c67433f8f6bf8c84f15a4da576c579da2409edf7edfccc0d024cb5c183a179ad",
+      "assessment": "dependencies"
+    },
+    "graph:cyber-conditions": {
+      "hash": "3dc367764212855afd6eba3f76f5f28d32d754263c7d570d85cc3562030e7c2a",
+      "assessment": "dependencies"
+    },
+    "graph:bio-conditions": {
+      "hash": "3c7df27e8b4f342669dbd70299fda76ac71aa61f4812dfefa5c2e7e29cecd3a5",
+      "assessment": "dependencies"
+    },
+    "route:control": {
+      "hash": "38b39404436d4f8db9222d3cbd28548ad41b7d1915d7ffa7e58244fa65a5d936",
+      "assessment": "dependencies"
+    },
+    "route:misuse": {
+      "hash": "e404b432c6e1fdc50ba6b2379c63bd7d8e0bc33d48c50d914cc0f8a402b02a97",
+      "assessment": "dependencies"
+    },
+    "current:control": {
+      "hash": "bf3da83b2cc20dba946f0ac297028c5801100b87c325a6dbe6b34e81fdaef042",
+      "assessment": "dependencies"
+    },
+    "current:misuse": {
+      "hash": "eb1fa28097d85bc7ec5009b287dc74f0ca787ff6629d95cae0d6ed64b16c645b",
+      "assessment": "dependencies"
+    },
+    "evidence:C3b": {
+      "hash": "45921635c33a53ec032766a8d70eb4185c19caa8218db000bb59c4abb09bc2f0",
+      "assessment": "response"
+    },
+    "evidence:M2b1": {
+      "hash": "554e3208ce7d1d93d8cac8e64680220550ae80c554cdb0ff491ec389b3733800",
+      "assessment": "information"
+    },
+    "news:aisi-contained": {
+      "hash": "a0043cd3c739a4890e0e21d9604569a5e936491703efb694334f687b13c1e9d1",
+      "assessment": "dependencies"
+    },
+    "story:control": {
+      "hash": "0f6a4f8d60d013ee57bd5eb913e69b1905fb6a63fe7f3592c78208d09176d54e",
+      "assessment": "dependencies"
+    },
+    "story:misuse": {
+      "hash": "954bf48814b6feed8842ca5ddff170cd29f47dfa9899b314c9d9bb0b3506d6e3",
+      "assessment": "dependencies"
+    },
+    "metadata:map": {
+      "hash": "5278cf33be23fb792913a30b8d0f3c994e3d23bf4b47610c3efff90e0fe7c85d",
+      "assessment": "scope"
+    },
+    "history:changes": {
+      "hash": "ec1fe86944baa5087ea6d07bc7aebb795eec7b75263591578df4b55774d42908",
+      "assessment": "scope"
+    },
+    "inventory:current": {
+      "hash": "5c5f2e12d560aa9f07bc031714a18073de1c2c178532e76532ea581d485cbb9b",
+      "assessment": "scope"
+    }
+  }
+}

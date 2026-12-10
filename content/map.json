@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-09-24",
+  "asOf": "2026-12-10",
   "routes": [
     {
       "id": "control",
@@ -507,7 +507,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -539,7 +539,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-11",
+        "checkedAt": "2026-12-10",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -575,7 +575,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-11",
+        "checkedAt": "2026-12-10",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -604,7 +604,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -633,7 +633,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -659,20 +659,26 @@
       "sources": [
         "openai-rd",
         "discovery",
-        "anthropic-rsi"
+        "anthropic-rsi",
+        "metr-anthropic-rd-assessment",
+        "metr-fixed-task-uplift",
+        "aisi-rd-automation-primer"
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-20",
+        "checkedAt": "2026-12-08",
         "intervalDays": 7,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
       "research": [
         "rd-use",
         "discoveries",
-        "anthropic-rd-progress"
+        "anthropic-rd-progress",
+        "metr-rd-acceleration-october",
+        "fixed-task-research-uplift",
+        "rd-bottlenecks-and-oversight"
       ],
-      "current": "OpenAIとAnthropicは開発へのAIの関与の増加を報告しています。コード量や自己推定の出力量を、開発全体の加速率へ読み替えることはできません。"
+      "current": "開発へのAIの関与に加え、METRはAnthropicの進歩の加速を評価しています。ただし、非公開の根拠やAIの寄与に不確かさがあり、工程全体の難所がどう変わったかを引き続き確かめます。 11月30日のMETRの予備実験は、同じ課題でAIを使う条件を比較しますが、研究全体の加速率は測っていません。AISIの解説も、人の判断や実験・検証が制約になり得ると整理しています。"
     },
     "R2-R3": {
       "id": "R2-R3",
@@ -691,11 +697,13 @@
         "openai-rd",
         "gemini-safety",
         "anthropic-rsi",
-        "pace-frontier"
+        "pace-frontier",
+        "mass-self-supervision",
+        "anthropic-fable52-system"
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-20",
+        "checkedAt": "2026-12-09",
         "intervalDays": 7,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -703,9 +711,11 @@
         "rd-use",
         "gemini-safety",
         "anthropic-rd-progress",
-        "frontier-pacing"
+        "frontier-pacing",
+        "mass-two-rounds",
+        "mythos52-rd-assessment"
       ],
-      "current": "AmodeiはRSIが始まりつつあると述べています。Anthropicの業務分析は部分的な寄与を報告していますが、後継AIの完全自律開発や反復で強まる加速の実証ではありません。"
+      "current": "MASSでは、改良後のモデルを次の改良にも使う循環を2回試し、一部の研究課題で改善を報告しています。1系列の小規模な実験であり、研究開発全体の加速や、長期間の持続を確かめたものではありません。"
     },
     "R3-R2": {
       "id": "R3-R2",
@@ -723,20 +733,24 @@
       "sources": [
         "openai-rd",
         "pace-frontier",
-        "anthropic-rsi"
+        "anthropic-rsi",
+        "mass-self-supervision",
+        "anthropic-fable52-system"
       ],
-      "basis": "自己改善という仮説のフィードバックを示す整理。反復する効果の実測は別に必要です。",
+      "basis": "自己改善のフィードバックを示す整理。限られた実験の結果を、研究開発全体の持続的な加速へ一般化するには別の検証が必要です。",
       "review": {
-        "checkedAt": "2026-09-20",
+        "checkedAt": "2026-12-09",
         "intervalDays": 7,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
       "research": [
         "rd-use",
         "frontier-pacing",
-        "anthropic-rd-progress"
+        "anthropic-rd-progress",
+        "mass-two-rounds",
+        "mythos52-rd-assessment"
       ],
-      "current": "開発者から循環が始まりつつあるという判断は示されています。世代ごとの改善幅、持続、人間や計算資源の寄与を分けた公開の検証は、今回の資料では確認できません。"
+      "current": "MASSの2回の循環では改善する課題と改善しない課題がありました。出力トークン当たりの得点は、探索・学習・人の準備を含む開発全体の速度とは異なります。世代を重ねた加速の強さと持続は、引き続き未確認です。"
     },
     "C3-L": {
       "id": "C3-L",
@@ -759,7 +773,7 @@
         "control-paper"
       ],
       "review": {
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -788,14 +802,14 @@
         "停止を試みても、活動を抑えきれない（C4a）",
         "独立した組織を含め、対処の失敗が広がる（C4b）"
       ],
-      "limitation": "METRの2〜3月の評価は、この強い持続能力を観測された範囲の外としました。9月の上限には固定しません。",
+      "limitation": "METRの2〜3月の評価は、この強い持続能力を観測された範囲の外としました。現在の能力の上限には固定しません。",
       "safeguards": "調査と停止の手段を維持し、独立した対応を組み合わせます。",
       "sources": [
         "frontier",
         "incident"
       ],
       "review": {
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -825,17 +839,19 @@
       "limitation": "どんな大災害からも回復できるという保証ではありません。生存者がいることだけでは再建を示せず、この分岐の時期や確率も推定していません。",
       "safeguards": "被害を広げない仕組みと、被害後に生活を維持し回復する備えを、それぞれ検討します。",
       "sources": [
-        "rand-extinction"
+        "rand-extinction",
+        "food-system-resilience"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "被害後の生存・回復の条件と、対策の有効性を区別して再確認するため。"
       },
       "research": [
-        "extinction"
+        "extinction",
+        "food-system-resilience"
       ],
-      "current": "探索的なシナリオ分析は生存・対応の余地を検討しています。全ての災害で回復できるという実測や保証ではありません。"
+      "current": "過去の食料供給のデータは、備えと被害後の生活の関係を調べる手がかりです。世界規模のAI災害からの生存・再建を確かめた研究ではありません。"
     },
     "H-T": {
       "id": "H-T",
@@ -855,7 +871,7 @@
         "rand-extinction"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -882,7 +898,7 @@
         "power"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -907,18 +923,20 @@
       "safeguards": "代替手段を維持・検証します。",
       "sources": [
         "census-adoption",
-        "gradual"
+        "gradual",
+        "metacognitive-feedback"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
       "research": [
         "adoption",
-        "gradual"
+        "gradual",
+        "metacognitive-feedback"
       ],
-      "current": "AI利用は観測されています。利用率は、人間の技能や代替手段の長期的な喪失の指標ではありません。"
+      "current": "短時間の学習実験では、AIの使い方を振り返る介入に改善の兆しがあります。長期の技能や、組織全体の代替能力の喪失・維持は別に検証する必要があります。"
     },
     "D2-D3": {
       "id": "D2-D3",
@@ -938,7 +956,7 @@
         "gradual"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -966,7 +984,7 @@
         "power"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -992,18 +1010,21 @@
       "safeguards": "独立した検証と、影響を切り離せる設計を検討します。",
       "sources": [
         "fsb-ai",
-        "framework"
+        "framework",
+        "anthropic-multi-agent-governance"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-10",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
       "research": [
         "finance-risk",
-        "risk-framework"
+        "risk-framework",
+        "shared-resource-quotas",
+        "agent-information-cascades"
       ],
-      "current": "共通依存のリスクは分析されています。社会全体への伝播の実証ではなく、金融での知見を他分野へ一般化する限界もあります。"
+      "current": "共通依存のリスクは分析されています。社会全体への伝播の実証ではなく、金融での知見を他分野へ一般化する限界もあります。 12月9日のAnthropicの社内事例と模擬実験は、共有資源の使い過ぎや誤った情報を通じて、他のAIの作業や判断へ影響が伝わる例を補います。人が設計した運用ルールによる改善もあり、社会全体への連鎖とは区別します。"
     },
     "A2-A3": {
       "id": "A2-A3",
@@ -1024,7 +1045,7 @@
         "framework"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -1053,7 +1074,7 @@
         "framework"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "接続を支える能力・権限・防壁について、新しい証拠や反論を確認するため。"
       },
@@ -1084,7 +1105,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
@@ -1118,7 +1139,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
@@ -1152,7 +1173,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
@@ -1181,7 +1202,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
@@ -1209,7 +1230,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
@@ -1240,11 +1261,13 @@
       "sources": [
         "finance-survey",
         "fsb-ai",
-        "fsb-monitoring"
+        "fsb-monitoring",
+        "boe-fca-ai-2026",
+        "boe-fsr-nov2026"
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-11-30",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
@@ -1256,7 +1279,9 @@
       "research": [
         "finance-use",
         "finance-risk",
-        "finance-monitor"
+        "finance-monitor",
+        "finance-autonomy-2026",
+        "finance-resilience-nov2026"
       ],
       "current": "利用の調査と脆弱性の原分析があります。各条件の資料を合わせても、AIによる金融全体の危機の実証にはなりません。"
     },
@@ -1274,18 +1299,20 @@
       "limitation": "限定的な評価改善は、一般的なアライメントの解決を意味しません。",
       "safeguards": "研究用の評価とは別の課題と実際の利用でも、対策の効果を検証します。研究者役のAI自身が作った採点だけに頼らない確認を行います。",
       "sources": [
-        "automated-alignment"
+        "automated-alignment",
+        "anthropic-pretraining-misalignment"
       ],
       "basis": "対策が失敗を減らすという関係。指定された評価での実験と、実運用への一般化を分けて示します。",
       "review": {
-        "checkedAt": "2026-09-11",
+        "checkedAt": "2026-12-10",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
       "research": [
-        "alignment-research"
+        "alignment-research",
+        "pretraining-filtering-boundaries"
       ],
-      "current": "指定されたアライメント評価を改善した実験があります。未知の運用での長期的な効果と、AI自身による評価の信頼性は追加の論点です。"
+      "current": "指定されたアライメント評価を改善した実験があります。未知の運用での長期的な効果と、AI自身による評価の信頼性は追加の論点です。 12月9日の事前学習データの除去実験では、対象とした出力の失敗は減りましたが、別の破壊的操作や報酬の抜け道の評価では一貫した改善がありませんでした。"
     },
     "H-G1": {
       "id": "H-G1",
@@ -1305,7 +1332,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
@@ -1334,7 +1361,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
@@ -1368,7 +1395,7 @@
         "econ-scenarios"
       ],
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "能力と導入の隔たりを継続して確認するため。"
       },
@@ -1406,7 +1433,7 @@
       "current": "一次資料は個別の制度や観測を示します。この将来のつながり全体が実証されたという意味ではありません。",
       "basis": "編集上の条件付きシナリオ。追加条件と反例を明示し、前の状態だけから結果を決めません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "追加条件と、反対の結果を生む制度を継続して点検するため。"
       }
@@ -1435,7 +1462,7 @@
       "current": "引用した時間配分の研究は、韓国の就業者のAI利用と、仕事中の時間の使い方を調べています。生活のための就労が不要になった後の時間の使い方は、直接検証していません。自由に使える時間や活動の機会が増えるかは、別に確かめる必要があります。",
       "basis": "編集上の条件付きシナリオ。追加条件と反例を明示し、前の状態だけから結果を決めません。",
       "review": {
-        "checkedAt": "2026-09-11",
+        "checkedAt": "2026-12-10",
         "intervalDays": 30,
         "reason": "追加条件と、反対の結果を生む制度を継続して点検するため。"
       }
@@ -1464,7 +1491,7 @@
       "current": "一次資料は個別の制度や観測を示します。この将来のつながり全体が実証されたという意味ではありません。",
       "basis": "編集上の条件付きシナリオ。追加条件と反例を明示し、前の状態だけから結果を決めません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "追加条件と、反対の結果を生む制度を継続して点検するため。"
       }
@@ -1493,7 +1520,7 @@
       "current": "一次資料は個別の制度や観測を示します。この将来のつながり全体が実証されたという意味ではありません。",
       "basis": "編集上の条件付きシナリオ。追加条件と反例を明示し、前の状態だけから結果を決めません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "追加条件と、反対の結果を生む制度を継続して点検するため。"
       }
@@ -1513,16 +1540,18 @@
       "safeguards": "必需サービスの優先復旧、非常時の供給、独立した決済手段、資金繰りの支援、取引記録の保全を検討します。",
       "sources": [
         "payment-resilience",
-        "monetary-trust"
+        "monetary-trust",
+        "food-system-resilience"
       ],
       "research": [
         "payment-resilience",
-        "monetary-trust"
+        "monetary-trust",
+        "food-system-resilience"
       ],
-      "current": "一次資料は個別の制度や観測を示します。この将来のつながり全体が実証されたという意味ではありません。",
+      "current": "過去の食料供給の観測は、備えや制度が結果に関わると示唆します。AIによる決済停止と必需品不足の接続を直接実証したものではありません。",
       "basis": "編集上の条件付きシナリオ。追加条件と反例を明示し、前の状態だけから結果を決めません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "追加条件と、反対の結果を生む制度を継続して点検するため。"
       }
@@ -1551,7 +1580,7 @@
       "current": "一次資料は個別の制度や観測を示します。この将来のつながり全体が実証されたという意味ではありません。",
       "basis": "編集上の条件付きシナリオ。追加条件と反例を明示し、前の状態だけから結果を決めません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "追加条件と、反対の結果を生む制度を継続して点検するため。"
       }
@@ -1580,7 +1609,7 @@
       "current": "補助としての利用例はあります。社会全体の将来の雇用は、能力だけでなく導入の仕方と労働市場の条件に依存する仮説です。",
       "basis": "編集上の条件付きシナリオ。経済モデルと利用の観測を区別し、経路全体の実証とは扱いません。",
       "review": {
-        "checkedAt": "2026-09-10",
+        "checkedAt": "2026-12-09",
         "intervalDays": 30,
         "reason": "雇用の継続と職業移動に必要な条件を点検するため。"
       }
@@ -1607,7 +1636,7 @@
         "horizon"
       ],
       "review": {
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "能力や対策の変化を一次資料で確認するため。"
       }
@@ -1634,7 +1663,7 @@
         "horizon"
       ],
       "review": {
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "能力や対策の変化を一次資料で確認するため。"
       }
@@ -1662,7 +1691,7 @@
         "horizon"
       ],
       "review": {
-        "checkedAt": "2026-09-24",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "能力や対策の変化を一次資料で確認するため。"
       }
@@ -1691,7 +1720,7 @@
         "frontier-pacing"
       ],
       "review": {
-        "checkedAt": "2026-09-20",
+        "checkedAt": "2026-12-07",
         "intervalDays": 7,
         "reason": "能力や対策の変化を一次資料で確認するため。"
       }
@@ -1715,7 +1744,7 @@
       ],
       "basis": "編集上の条件付き仮説。下の一次資料は、個別の能力・行動・仕組みを支持します。矢印全体の成立を実証したものではありません。",
       "review": {
-        "checkedAt": "2026-09-13",
+        "checkedAt": "2026-11-12",
         "intervalDays": 30,
         "reason": "能力の変化と、現実の導入・制度の追加証拠を確認するため。"
       },
