@@ -19,13 +19,14 @@
     "epoch-evaluation-contact",
     "trajectory-argon-stress",
     "anthropic-siren",
-    "metr-investigation-practice"
+    "metr-investigation-practice",
+    "anthropic-pretraining-misalignment"
   ],
   "questions": [],
   "related": [],
   "terms": [],
   "review": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "intervalDays": 7,
     "reason": "能力・行動・対策の評価は短期間で変わり得るため。"
   },
@@ -49,7 +50,8 @@
     "epoch-live-site-contact",
     "argon-safeguards-and-isolation",
     "siren-boundary-propensity",
-    "evaluation-access-boundaries"
+    "evaluation-access-boundaries",
+    "external-url-token-exposure"
   ],
   "shortTitle": "現実への接点・権限"
 }

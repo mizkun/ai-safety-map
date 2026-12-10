@@ -4,7 +4,8 @@
   "explanation": "A2.md",
   "sources": [
     "framework",
-    "fsb-ai"
+    "fsb-ai",
+    "anthropic-multi-agent-governance"
   ],
   "questions": [],
   "related": [],
@@ -13,7 +14,7 @@
   ],
   "watch": [],
   "review": {
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "intervalDays": 30,
     "reason": "経路を支える前提、反論、防壁の有効性に変化がないか確認するため。"
   },
@@ -23,7 +24,8 @@
   "status": "hypothesis",
   "research": [
     "risk-framework",
-    "finance-risk"
+    "finance-risk",
+    "agent-information-cascades"
   ],
   "shortTitle": "システム障害が連鎖"
 }

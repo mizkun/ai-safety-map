@@ -2320,5 +2320,23 @@
     "title": "Anthropic — 不変部分空間問題への反例を主張する研究資料",
     "period": "原稿は11月14日の証明生成を報告。リポジトリの追加コミットは12月2日。一般公開の日時は明示されていない。12月9日に確認。",
     "primary": "Anthropic公開の原稿とLeanの研究資料。開発元は人による確認を報告。独立した数学的検証は行っていない。"
+  },
+  "anthropic-pretraining-misalignment": {
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "published": "2026-12-09",
+    "date": "2026-12-09",
+    "checked": "2026-12-10",
+    "title": "Anthropic — 事前学習データと意図から外れる行動",
+    "period": "12月9日公表。内部用Model 2は7月、Model 4は9〜10月に学習終了。実験や社内の情報流出の個別の日付は明示されていない。",
+    "primary": "開発元の実験・社内事例の報告。データ除去の比較試験、出力の観察、原因の推測を分ける。独立した追試は未確認。"
+  },
+  "anthropic-multi-agent-governance": {
+    "url": "https://www.anthropic.com/research/multi-agent-governance",
+    "published": "2026-12-09",
+    "date": "2026-12-09",
+    "checked": "2026-12-10",
+    "title": "Anthropic — 複数エージェントの協調と運用ルール",
+    "period": "12月9日公表。共有APIの事例は2026年8月の1日、誤情報の伝播は夏の社内作業。対照実験の実施日は明示されていない。",
+    "primary": "開発元が観察した社内事例と、Haiku・Sonnet・Opus 5.5による対照実験。本文と付録A・Cの表を確認。独立した追試は未確認。"
   }
 }

@@ -1,5 +1,28 @@
 [
   {
+    "id": "pretraining-agent-governance-20261210",
+    "date": "2026-12-10",
+    "nodes": [
+      "C1",
+      "C2b",
+      "C3",
+      "C3a",
+      "C3a2",
+      "A1",
+      "A2"
+    ],
+    "sources": [
+      "anthropic-pretraining-misalignment",
+      "anthropic-multi-agent-governance"
+    ],
+    "kind": "根拠の追加と再点検",
+    "title": "学習データ・監査の見落とし・AI同士の相互作用を追加",
+    "summary": "2件の一次資料から、改善した条件と残る失敗を補足し、期限に達した8項目を再点検しました。",
+    "before": "学習データの除去、実行役と監視役の共通の見落とし、共有資源や情報を通じたAI同士の影響について、今回の報告は含まれていませんでした。",
+    "after": "日英の本文と研究カードに、模擬実験と実際の社内事例を分けて追加しました。対策が効いた範囲と、効かなかった条件も併記しています。",
+    "reason": "個別の試験や社内事例を、通常利用の発生率や社会全体の危険へ広げて解釈しないため。"
+  },
+  {
     "id": "training-cyber-research-boundaries-20261209",
     "date": "2026-12-09",
     "nodes": [

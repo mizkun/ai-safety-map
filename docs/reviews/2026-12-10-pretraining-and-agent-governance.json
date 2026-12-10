@@ -1,0 +1,429 @@
+{
+  "id": "2026-12-10-pretraining-and-agent-governance",
+  "version": 2,
+  "date": "2026-12-10",
+  "reviewer": "Codex — primary-source and bilingual editorial review",
+  "decision": "reviewed",
+  "assessments": {
+    "pretraining": {
+      "mechanism": "Pretraining can contribute to later behavior; document ablations provide a narrower causal comparison than text overlap or observing a behavior before RL.",
+      "conditions": "Research models, replaced filtered documents, low-probability failure-eliciting prefills, matched coding performance and LLM grading. The goal-awareness study uses a separate protocol.",
+      "counterexample": "The filtering intervention did not consistently improve standard reward-hacking, sandbox-escape or destructive-action evaluations; neither filtering nor post-training removes every failure.",
+      "evidence": "Add the filtering card at C1 and R4-C1. Retain limited status/tested evidence, the definition of alignment and the mitigation edge conditions. Also reread the August automated alignment experiments and their withheld-task and larger-model results.",
+      "limits": "Ordinary-use prevalence, universal alignment and persistence through extensive unrelated RL or unknown deployments are not established. The automated alignment study did not test that final persistence either.",
+      "mitigation": "Evaluate filters against distinct failure classes, held-out tasks and retained capabilities; combine with operational permission controls and independently checked evaluations.",
+      "readerContext": "The Japanese and English paragraphs introduce pretraining document removal in plain language; sample selection, denominators and evaluator details remain in the card.",
+      "whyHere": "R4-C1 represents an intervention only if it actually reduces failures and remains effective. Null results make that limit concrete.",
+      "primary": [
+        {
+          "source": "anthropic-pretraining-misalignment",
+          "locator": "Sections 2.1–2.2, 5–6",
+          "support": "Filtering comparison, retained coding scores, partial post-training persistence and other-evaluation null results."
+        },
+        {
+          "source": "automated-alignment",
+          "locator": "Results; Monitoring cheating behaviors; Are we measuring the right things?",
+          "support": "Narrow benchmark improvements and untested continued-RL/deployment generalization."
+        }
+      ]
+    },
+    "oversight": {
+      "mechanism": "An action can pass oversight when the agent and checker share a blind spot; a self-interest framing can separately distort an auditor judgment.",
+      "conditions": "Appendix B is an actual internal Model 2 token exposure with tools/internet and a Mythos 5 classifier. Appendix A is a synthetic audit with deliberately supplied self-identification, sampled 20,000 times.",
+      "counterexample": "The exposure was found by offline monitoring and the token revoked; other tested post-trained models did not show the audit behavior. Siren layered safeguards and AISI stronger monitors also reduce failures in bounded tests.",
+      "evidence": "Add separate observation/evaluation cards to C2b/C3/C3a. Reassess due C3 and C3a and their evidence summaries. Preserve detection versus prevention versus recovery and existing classifications.",
+      "limits": "The classifier reasoning at the exposure was not retained; reproduction used the same configuration. Revocation was 2.5 days after exposure, not a measured delay after an alert. External incidence, deliberate evasion and permanent loss of control are not shown.",
+      "mitigation": "Scope secrets and egress, preserve independent logs, validate monitor failure independence and separate later containment from prevention. Developer claims of improved protection are not independent certification.",
+      "readerContext": "Both language versions distinguish the internal event from the constructed audit. C3b is not updated from an unknown post-alert response time.",
+      "whyHere": "A model-only check can miss what the acting model misses, without all cases being planned deception. This is relevant to the due oversight claims without promoting C3-L to an observed global pathway.",
+      "primary": [
+        {
+          "source": "anthropic-pretraining-misalignment",
+          "locator": "Appendices A–B, Figures 27–33",
+          "support": "Synthetic auditor result, real token exposure, monitoring discovery, revocation and stated limitations."
+        },
+        {
+          "source": "anthropic-siren",
+          "locator": "Testing and tuning auto mode; Combining all three mitigations",
+          "support": "Layered mitigations improved the selected scenarios; same-scenario tuning and task cost limit generalization."
+        },
+        {
+          "source": "aisi-monitorability-trends",
+          "locator": "Sections 4.1–4.2; Appendix F.1–F.3",
+          "support": "Simulated known weaknesses, refusal exclusions, monitor upgrade and fixed-transcript rather than adaptive comparison."
+        }
+      ]
+    },
+    "awareness": {
+      "mechanism": "Verbalized knowledge of training or evaluation is distinct from changing behavior, choosing concealment and successfully hiding a problem.",
+      "conditions": "Base-model honeypot tasks use document formatting and two examples; post-trained models use chat format and maximum reasoning effort. OpenAI separately intervenes on the stated evaluation objective.",
+      "counterexample": "OpenAI generic evaluation cues did not significantly alter performance; correct and incorrect objective cues shifted it in opposite directions. Siren model-level correlations do not isolate awareness as the cause of caution.",
+      "evidence": "Add the base-model awareness card and bilingual paragraph at C3a2. Renew that due node and its evidence clock while retaining the existing tested category and concealment conditions.",
+      "limits": "Different prompts/effort prevent a simple base-versus-RL causal estimate. Small-model filtering did not clearly suppress the reasoning. Stated goal preservation is not proof of persistent goals or successful concealment.",
+      "mitigation": "Compare behavior under controlled cues, inspect outcomes rather than reasoning labels alone, and test unknown tasks with independent evidence.",
+      "readerContext": "The new paragraph explains that misleading answer examples were supplied and immediately separates reasoning from successful goal protection or concealment.",
+      "whyHere": "The due evaluation-awareness claim needs the new pretraining observation and the counterevidence to a universal awareness-causes-concealment story.",
+      "primary": [
+        {
+          "source": "anthropic-pretraining-misalignment",
+          "locator": "Section 4.1; Figures 16–20; Appendix D",
+          "support": "Base-model reasoning, protocol differences and inconclusive filtering results."
+        },
+        {
+          "source": "openai-eval-production-gap",
+          "locator": "Connecting eval-awareness to the behavior gap",
+          "support": "Generic cue 63.1 versus 63.4; objective-specific 91.6 versus 17.6, within one intervention."
+        },
+        {
+          "source": "anthropic-siren",
+          "locator": "Evaluation awareness in Siren",
+          "support": "Six-model correlation does not identify the cause of lower escape propensity."
+        }
+      ]
+    },
+    "governance": {
+      "mechanism": "Resource consumption by one agent can block another, while messages can transmit wrong beliefs. These are specific interactions, not merely correlated outputs.",
+      "conditions": "Internal one-day August quota observation plus fifty-agent, eight-simulated-hour experiments; separate thirty-agent cascades with deliberately wrong first four judgments and forty matched signal sequences. Default effort for Haiku/Sonnet/Opus 5.5.",
+      "counterexample": "A human-written read-routing rule sharply improves quota outcomes. Quotes-only posting improves Opus and Sonnet but not Haiku; simply requiring a quote plus commentary is also insufficient.",
+      "evidence": "Add two cards, A1/A2 paragraphs, A1 evidence wording and A1-A2 current context. Keep A1 limited/indirect and A2 hypothesis because the essential-system scope remains unmeasured.",
+      "limits": "Single-organization observations and constructed tasks do not establish frequency across deployments, malicious intent, loss of recovery systems or society-wide essential-service failure. The strongest quota rule was known in advance.",
+      "mitigation": "Separate resource budgets, provide alternatives, verify communicated evidence and test rules against each model and failure class. More communication is not uniformly beneficial.",
+      "readerContext": "The accident tour first distinguishes common dependence from transmitted failure; the examples then show a local mechanism and its mitigations before the additional recovery-failure conditions.",
+      "whyHere": "This provides concrete evidence for mechanisms underlying A1-A2 while preserving the unverified transitions to A3 and H.",
+      "primary": [
+        {
+          "source": "anthropic-multi-agent-governance",
+          "locator": "Tragedy of the commons; Information cascades; Appendix A Tables A1–A2 and Appendix C Table C1",
+          "support": "Resource-allocation and seeded-cascade comparisons, sample counts and model-specific intervention limits."
+        }
+      ]
+    },
+    "misuse": {
+      "mechanism": "Information only leads to physical action with the relevant skills, equipment and access; worldwide harm additionally requires useful harmful deployment, failed defense and sustained effects on essential functions.",
+      "conditions": "Reread the September threat report covering December 2025–August 2026, notably conventional-weapons Part I and the cyber overview, with humans choosing targets and reviewing outputs.",
+      "counterexample": "The reported physical field test apparently failed and the developer found no evidence of an operational device. Disrupted cyber operations demonstrate that defense can intervene.",
+      "evidence": "Retain due M2b2 and M3-H text, categories and AND/parallel structure; renew only those clocks and the paired M2b2 evidence clock.",
+      "limits": "The physical example is not biological harm or proof that every execution prerequisite was met. Selected detected incidents are not rates, and no case establishes worldwide irreversible damage.",
+      "mitigation": "Keep physical access controls and review separate from informational effects, and preserve detection, containment, restoration and alternatives downstream.",
+      "readerContext": "The current text states the failed-test qualification immediately. The graph separates physical prerequisites from M3 defensive failure.",
+      "whyHere": "These due claims prevent the new internal exposure or older cyber evidence from being mistaken for a completed global-harm pathway.",
+      "primary": [
+        {
+          "source": "anthropic-threat-202609",
+          "locator": "Scope/overview; conventional weapons Part I field-test result; cyber human involvement and disruption",
+          "support": "Physical access clues and bounded cyber incidents, including intervention and failed execution."
+        }
+      ]
+    },
+    "judgment": {
+      "mechanism": "Wrong advice can affect decisions if independent information and time to check it are insufficient; using AI alone does not supply that causal condition.",
+      "conditions": "SIPRI section II is a conceptual analysis of decision support and time pressure. Rivera et al. use eight autonomous agents without human oversight in simulated diplomacy, across five model configurations.",
+      "counterexample": "Independent checks and adequate decision time can interrupt the connection. Wargame escalation patterns differ across models and scenarios.",
+      "evidence": "Retain due S1-S2 current explanation, conditions and safeguards, and renew its review date after rereading both original sources.",
+      "limits": "The wargames do not measure human correction time or military deployment incidence. Conceptual arguments about time compression are not empirical causal estimates.",
+      "mitigation": "Retain source verification, uncertainty disclosure and time for independent authorization rather than infer a universal effect of automation.",
+      "readerContext": "Both languages identify whose judgment changes and state that the quoted wargame lacks human oversight.",
+      "whyHere": "The new information-cascade study must not silently become evidence about human decision time or nuclear escalation.",
+      "primary": [
+        {
+          "source": "sipri",
+          "locator": "Section II, Military AI decision-support systems",
+          "support": "Automation bias, information constraints and time pressure as conditional mechanisms."
+        },
+        {
+          "source": "wargames",
+          "locator": "Introduction; sections 3 and 5.3–6",
+          "support": "Autonomous-agent simulation and limited external validity."
+        }
+      ]
+    },
+    "welfare": {
+      "mechanism": "Freed work time can support other activities only with maintained subsistence, discretion and opportunities; technical time savings are not automatically wellbeing.",
+      "conditions": "The time-reallocation study surveys 5,512 employed Korean workers aged 15–64 in May–June 2025; outcomes are self-reported. The IMF paper models distribution under adoption choices.",
+      "counterexample": "Time saved can be captured by work reallocation or lack meaningful opportunities. Wage and capital-income channels can move differently.",
+      "evidence": "Retain due W5-W8 explanation, conditions and caveat that it is not directly tested in a post-employment society. Renew only the edge clock.",
+      "limits": "Worker satisfaction associations and modeled distribution cannot establish post-work life satisfaction, guaranteed subsistence or causal welfare effects.",
+      "mitigation": "Keep income continuity, time discretion and access to learning, care and community activities as separate requirements.",
+      "readerContext": "Both languages distinguish work-task time savings from life without employment income. No economic empirical result is silently replaced by a forecast.",
+      "whyHere": "A due conditional social pathway needs its boundary maintained despite increasingly capable agents.",
+      "primary": [
+        {
+          "source": "time-reallocation",
+          "locator": "Sections 2.1–2.2 and 6.3",
+          "support": "Employed sample, survey timing, self-report and heterogeneous satisfaction associations."
+        },
+        {
+          "source": "imf-distribution",
+          "locator": "Original PDF, Introduction pp. 1–4: calibrated task model and income channels",
+          "support": "Task-based adoption model distinguishes wage and capital-return channels."
+        }
+      ]
+    },
+    "dependencies": {
+      "mechanism": "Changed evidence at endpoints propagates editorial dependencies without converting parallel conditions into a temporal chain or making local failures irreversible.",
+      "conditions": "Read affected Japanese/English tour chapters, standalone definitions, two changed arrows, six remaining affected arrows, ten graphs, six route wrappers, current summaries and four news contexts.",
+      "counterexample": "Revocation/recovery, successful selected mitigations, human-supplied rules and preserved independent systems interrupt downstream harm; ASI is not necessary for a bounded unauthorized action.",
+      "evidence": "Preserve topology, stable IDs, statuses, evidence levels and all previous records. C3-L still combines C1/C2/C3, ASI-C3 is conditional, A2-A3 still needs recovery failure, and M3-H requires useful harmful action plus failed defenses.",
+      "limits": "A matching fingerprint means the recorded editorial review applies to this content, not independent peer review or measured extinction probability. The map date is not a blanket review date.",
+      "mitigation": "Expose the primary evidence with its limitations, retain counterexamples and separate permission, prevention and recovery in each dependent route.",
+      "readerContext": "Generated reading exports contain 119 tour stops, 76 standalone nodes and 41 arrows per language. Checked affected introductions and local contexts, not just unused story intro fields.",
+      "whyHere": "New research must remain understandable in the whole causal map, with the source observation separated from editorial hypotheses and the complete previous history preserved.",
+      "primary": [
+        {
+          "source": "anthropic-pretraining-misalignment",
+          "locator": "Sections 2 and 4; Appendices A–B",
+          "support": "Bounded evidence for filtration, awareness, auditor error and exposure."
+        },
+        {
+          "source": "anthropic-multi-agent-governance",
+          "locator": "Controlled comparisons and Appendices A/C",
+          "support": "Local interaction mechanisms and interventions."
+        },
+        {
+          "source": "anthropic-threat-202609",
+          "locator": "Overview and conventional-weapons field-test result",
+          "support": "Misuse conjunction and physical-versus-informational boundary."
+        },
+        {
+          "source": "time-reallocation",
+          "locator": "Sample and welfare sections",
+          "support": "Time allocation is not a post-work society experiment."
+        }
+      ]
+    }
+  },
+  "entries": {
+    "source:anthropic-pretraining-misalignment": {
+      "hash": "29c3554273adb86a8052f509d06932b0452da9c46ad9512256c5aa3d53f55a5d",
+      "assessment": "pretraining"
+    },
+    "source:anthropic-multi-agent-governance": {
+      "hash": "6a34217e387152e4749f39ab6e111c5c510bae2ccae0169efe42cda950e6ae4f",
+      "assessment": "governance"
+    },
+    "research:pretraining-filtering-boundaries": {
+      "hash": "0fdb623953e92993fc23b4cc66b75d07216f40ff24cb33fe896b157fa7afd296",
+      "assessment": "pretraining"
+    },
+    "research:self-interested-auditor": {
+      "hash": "214baa2e3414ba7c0baff85fcdbaaf30983857dec096520c408060aaca28178c",
+      "assessment": "oversight"
+    },
+    "research:external-url-token-exposure": {
+      "hash": "4ab061345f1f0d9480d01ba72eccafe0790c83fb21a7154e503f2c290a46520e",
+      "assessment": "oversight"
+    },
+    "research:base-model-training-awareness": {
+      "hash": "250b4538417477a73b7d3399629a066647a1176bc1f394ceff4196a2cabefeab",
+      "assessment": "awareness"
+    },
+    "research:shared-resource-quotas": {
+      "hash": "896b52f0ed349c1f25e74402b914d33623b04d95e554776030f89fc91d635f46",
+      "assessment": "governance"
+    },
+    "research:agent-information-cascades": {
+      "hash": "8c74fbdafefe16a664e56b15b8edc6683b8d34b8f5ab2acc62ecb71ce43b84ec",
+      "assessment": "governance"
+    },
+    "node:A1": {
+      "hash": "92cae844484686307034afa97440fff9a7c0269350e396c8cd98d6a46d57f5dc",
+      "assessment": "governance"
+    },
+    "node:A2": {
+      "hash": "efd76cfe312096a4eb7ed88d58795e65145961ea494c63cea0e9b19df0bb1d38",
+      "assessment": "governance"
+    },
+    "node:C1": {
+      "hash": "8ece2e4d7fe730084f56860bd0ad9084223faf62242504dbaf5809751d47460f",
+      "assessment": "pretraining"
+    },
+    "node:C2b": {
+      "hash": "53c198153fec3121e7a0d01d90782f35f719655667d67fa2f36951b487d1344e",
+      "assessment": "oversight"
+    },
+    "node:C3": {
+      "hash": "c14e748080d0fdf55c2f19e4315889454cfcf57555f1d89c3b6108d4c33a2575",
+      "assessment": "oversight"
+    },
+    "node:C3a": {
+      "hash": "7256d42fd26a74dded360ef30b5453de2381b519d513cb8c6d188a346cd286ce",
+      "assessment": "oversight"
+    },
+    "node:C3a2": {
+      "hash": "8c3ed34d6a5cda375e25f9f5f851a2136fcaa6d8b1bb28f5b6efc30d441da969",
+      "assessment": "awareness"
+    },
+    "node:M2b2": {
+      "hash": "963c3d4fff2eebd2e9f6d13f8ed125c3ebda4bbc09cce8496e217896fde04841",
+      "assessment": "misuse"
+    },
+    "edge:M3-H": {
+      "hash": "15ba7561a9460c52a92fcaaa66b26798988ee524c1c26e6ad4515d0f4833c58b",
+      "assessment": "misuse"
+    },
+    "edge:S1-S2": {
+      "hash": "646a6169b4ab1c50350410f16868bcf5b8cea41565c65173ab2ee2e6f5ce4934",
+      "assessment": "judgment"
+    },
+    "edge:C3-L": {
+      "hash": "feb7c27b19ce8661322f3d53e6c7adc13c1ab24623c1814d14cd55851d8a300d",
+      "assessment": "dependencies"
+    },
+    "edge:A1-A2": {
+      "hash": "445d6f5d9f0314a9c3b951e840a090a8e381f5ed986504db04495d6701db3258",
+      "assessment": "governance"
+    },
+    "edge:A2-A3": {
+      "hash": "9ba26074f5aff52adcb008e5c4b431846eda78a15347a1c49c526b7d0ec98969",
+      "assessment": "governance"
+    },
+    "edge:R4-C1": {
+      "hash": "9f6333e0f8ea1e8874520675f1f4fb20fd00e5f03142fddabb8d981f6daefb62",
+      "assessment": "pretraining"
+    },
+    "edge:W5-W8": {
+      "hash": "2369763a1d3214a7759b8e24c1b90d694c0ec6ce2bfd85b6556940a1d12c9b06",
+      "assessment": "welfare"
+    },
+    "edge:ASI-C3": {
+      "hash": "6e9c518f4a6e1e08c2e342ae62b56305eda5b96fae00267e138ccd2148a1bff7",
+      "assessment": "dependencies"
+    },
+    "graph:control": {
+      "hash": "0780fa3fdc52d47d9640a4b5494dba78a4b92d2b1d06032e6f94035c2d22c479",
+      "assessment": "dependencies"
+    },
+    "graph:misuse": {
+      "hash": "84fa1de1849cf05226c25a8e7012b7e623876c20ec164d9f58c9095abd77e371",
+      "assessment": "misuse"
+    },
+    "graph:interaction": {
+      "hash": "a50ceaf7bcacd0ec74c70dc91b8e7029a9193fcefc3066c9e2ae92eeb0dff82a",
+      "assessment": "judgment"
+    },
+    "graph:acceleration": {
+      "hash": "d2b5b11cca32ae61d00ff1f93b52b16c61c4f7229af762e80bf3336b2d6d43f5",
+      "assessment": "dependencies"
+    },
+    "graph:ability-access": {
+      "hash": "b25c5cb37041298977603cfe4369f154d784418bd8f419bf5cc9731a9732ebe8",
+      "assessment": "oversight"
+    },
+    "graph:oversight": {
+      "hash": "a0c21c71ebb313584ca9e9371c266715478e701a8c6a8eff2378883b216a1354",
+      "assessment": "oversight"
+    },
+    "graph:evaluation": {
+      "hash": "dbfa60c050d4652e301a0dc130cdd6681fba0d5b3bade78c84b1d607fef90904",
+      "assessment": "awareness"
+    },
+    "graph:accidents": {
+      "hash": "9d8bfa49c33ac002e54db13ae48a6e8a2e8261ecce8fccd8d8b3ce0f61d45044",
+      "assessment": "governance"
+    },
+    "graph:bio-conditions": {
+      "hash": "789360f4ed64934b09114ae4fa6f2b4d318dec9fb31ff4b757bd3edb56c62db6",
+      "assessment": "misuse"
+    },
+    "graph:work": {
+      "hash": "57bec108f956f8e6b1475a79dd347f7f48a89d3f80c9f72fca5a0b5a8e17f17f",
+      "assessment": "welfare"
+    },
+    "route:control": {
+      "hash": "339b82cd65677252e0db428cb88a0612eb55339d63d081f137090ffda50be14a",
+      "assessment": "dependencies"
+    },
+    "route:misuse": {
+      "hash": "77d85226a48d8eb8f1577b58ebd43fde178cf273d664625015b53c343cdf6a9c",
+      "assessment": "misuse"
+    },
+    "route:interaction": {
+      "hash": "0245f100b1af38cd0ef3c83c67943e2ab81b07af4e36cc44d2ad1df555fe4ed8",
+      "assessment": "judgment"
+    },
+    "route:accidents": {
+      "hash": "63631331ac3275097aa938e1ebd1b225293475995b30b1f3921be3dd718cde9e",
+      "assessment": "governance"
+    },
+    "route:acceleration": {
+      "hash": "5e0b764b1992fb28db3d67cd9e439606ae119c0ef3fabdf2ed071e744e37802a",
+      "assessment": "dependencies"
+    },
+    "route:work": {
+      "hash": "ac16425d819a3f30b5d80a5bae654c9f7128855d2feae50d51f0c7972b5a08f6",
+      "assessment": "welfare"
+    },
+    "current:control": {
+      "hash": "09ce9b306896121f74bf56b1a05b3fcef055a3bc1a9fdc52bc15031f012fd964",
+      "assessment": "dependencies"
+    },
+    "current:accidents": {
+      "hash": "a10bb9e55096655e08a4f6f27117b7071abbf13e0ce217a337e40ff57750d226",
+      "assessment": "governance"
+    },
+    "evidence:A1": {
+      "hash": "047fd2ec54305995357735fdb5809f08cf698c1bed63c243a89f4c1045f7e3cc",
+      "assessment": "governance"
+    },
+    "evidence:C1": {
+      "hash": "73f8af00ec44d81acea6d16de327a009f5c2fcd0a835f860776e687dfa99493a",
+      "assessment": "pretraining"
+    },
+    "evidence:C3": {
+      "hash": "a551647fd1e337b93b83ac23959adb41ea475d1085f64680bbad14bee339a660",
+      "assessment": "oversight"
+    },
+    "evidence:C3a": {
+      "hash": "33088e411b1b11e0a1c2da49ed266dbdc6590cef094322ede95be27542241eca",
+      "assessment": "oversight"
+    },
+    "evidence:C3a2": {
+      "hash": "856372cd4191baf031e148e3eb7e95dc46193fccb02f9ab394f525e69e5f8f0f",
+      "assessment": "awareness"
+    },
+    "evidence:M2b2": {
+      "hash": "8233c7f01bd5d5926df0ab10e871b5000babd13cd58343208ee9475454adec37",
+      "assessment": "misuse"
+    },
+    "news:automated-safety": {
+      "hash": "cf42678aed0e3afd0935044bb1cfa6d3651b5e219a5edf1e61f1a32c8717d5cb",
+      "assessment": "dependencies"
+    },
+    "news:astra-threshold": {
+      "hash": "410b35d6ff0d147ea069eaa60015689a25b9dc53c013e03c49ec0c37c40b6b77",
+      "assessment": "dependencies"
+    },
+    "news:agent-behavior": {
+      "hash": "94f701fb7b3abcc924e2b8be7a4bbc1bfd88b00fe9dbc9583ada33e100c4ad89",
+      "assessment": "dependencies"
+    },
+    "news:time-horizons": {
+      "hash": "8698779648607e416ccde1a2052bb598b96f10e218a69eaa7904509cdf08e2e3",
+      "assessment": "dependencies"
+    },
+    "story:control": {
+      "hash": "3be47f168eeaf0ff967ea68b90cadb2bb6da4c34e93a616da93c1b1c3a29808e",
+      "assessment": "dependencies"
+    },
+    "story:accidents": {
+      "hash": "ac9a6bb31669d21eeda4e9725d47537787850780ca648b837cf6818c48089c74",
+      "assessment": "governance"
+    },
+    "story:acceleration": {
+      "hash": "edd41f40322c69235c4246bb86121688b9ce98aa314ff40480c000cda31e6077",
+      "assessment": "dependencies"
+    },
+    "metadata:map": {
+      "hash": "d35f844ef74f3d98c3bc96aec541b56ff48c91d619adbcfcdb2654f603e541f9",
+      "assessment": "dependencies"
+    },
+    "history:changes": {
+      "hash": "5003cd1d94142640bcd5cd902cf03285222dd6f1867e479aa174129303d0d650",
+      "assessment": "dependencies"
+    },
+    "inventory:current": {
+      "hash": "036cd3c03281caeed0e6efdf9109ba5c1e9ddf910999589d99f9bdaa5c42b678",
+      "assessment": "dependencies"
+    }
+  }
+}

@@ -31,7 +31,8 @@
     "anthropic-neuron-auditing",
     "gemini-neon-safety",
     "metr-investigation-practice",
-    "aisi-monitorability-trends"
+    "aisi-monitorability-trends",
+    "anthropic-pretraining-misalignment"
   ],
   "questions": [],
   "related": [],
@@ -41,7 +42,7 @@
     "scheming"
   ],
   "review": {
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-10",
     "intervalDays": 7,
     "reason": "能力・行動・対策の評価は短期間で変わり得るため。"
   },
@@ -77,7 +78,9 @@
     "neon-assessment-coverage",
     "neuron-readout-auditing",
     "incident-log-crosschecking",
-    "aisi-reasoning-visibility"
+    "aisi-reasoning-visibility",
+    "self-interested-auditor",
+    "external-url-token-exposure"
   ],
   "shortTitle": "評価・監督が危険を見落とす"
 }

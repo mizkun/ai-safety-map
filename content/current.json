@@ -125,13 +125,14 @@
   "evidence": {
     "A1": {
       "level": "indirect",
-      "summary": "金融でのAI利用や集中依存が手がかりです。社会の重要な仕組みが同じAIに依存する範囲までは測れていません。",
+      "summary": "金融での集中依存や、社内のAIが共有資源を使い切る事例が手がかりです。社会の重要な仕組み全体の依存までは測れていません。",
       "research": [
         "finance-use",
-        "finance-risk"
+        "finance-risk",
+        "shared-resource-quotas"
       ],
       "review": {
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-10",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -156,10 +157,11 @@
         "carbon-alignment-evaluation",
         "multi-user-coordination",
         "email-compaction-diversion",
-        "hydrogen-coding-replay"
+        "hydrogen-coding-replay",
+        "pretraining-filtering-boundaries"
       ],
       "review": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-10",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -245,10 +247,11 @@
         "siren-offline-blocking",
         "siren-layered-mitigations",
         "aisi-simulated-escape-monitors",
-        "dots-plus-authorization"
+        "dots-plus-authorization",
+        "external-url-token-exposure"
       ],
       "review": {
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-10",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -283,10 +286,12 @@
         "neon-assessment-coverage",
         "neuron-readout-auditing",
         "incident-log-crosschecking",
-        "aisi-reasoning-visibility"
+        "aisi-reasoning-visibility",
+        "self-interested-auditor",
+        "external-url-token-exposure"
       ],
       "review": {
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-10",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -334,10 +339,11 @@
         "mythos52-prompted-sandbagging",
         "gpt62-eval-awareness",
         "neon-monitoring-awareness",
-        "siren-eval-awareness"
+        "siren-eval-awareness",
+        "base-model-training-awareness"
       ],
       "review": {
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-10",
         "intervalDays": 7,
         "reason": "既存の根拠がカードの条件をどこまで直接確かめているかを分類しています。根拠の更新時に見直します。"
       }
@@ -655,7 +661,7 @@
         "threat-bio-sep26"
       ],
       "review": {
-        "checkedAt": "2026-11-10",
+        "checkedAt": "2026-12-10",
         "intervalDays": 7,
         "reason": "報告された利用・試験と、カードの条件全体の成立を分けて見直すため。"
       }
